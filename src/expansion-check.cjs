@@ -1,0 +1,11 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const cards=JSON.parse(fs.readFileSync('src/card-set/cards.json')),old=JSON.parse(fs.readFileSync('src/legacy-card-order.json')),code=fs.readFileSync('src/game.js','utf8');
+assert.equal(cards.length,60);assert.deepEqual(cards.slice(0,40).map(c=>c.number),old);assert.equal(new Set(cards.map(c=>c.uid)).size,60);
+const ctx={CARDS:cards,model:{profiles:[]},M:()=>ctx.model.match,nameKey:s=>s.toLowerCase(),tr:s=>s,window:{Mable:{round:{start(){}}}},commit(){},render(){},audio:{startMusic(){}},Date,Math,hostRound:false,view:'home',detail:null,entryStamp:''};vm.createContext(ctx);
+for(const name of ['rand','startMatch','valid']){const text=code.split('\n').find(l=>l.startsWith('function '+name+'('));vm.runInContext(text,ctx)}
+const seen=new Set();for(let i=0;i<1000;i++){ctx.Date={now:()=>1234567+i*9871};ctx.startMatch('Alex','Riley');const m=ctx.model.match;assert.deepEqual(m.hands.map(a=>a.length),[20,20]);assert.equal(new Set(m.hands.flat()).size,40);m.hands.flat().forEach(x=>seen.add(x));ctx.model.v=2;ctx.model.history=[];assert(ctx.valid(ctx.model));}
+assert.equal(seen.size,60);
+const legacy=JSON.parse(JSON.stringify(ctx.model));legacy.match.hands=[Array.from({length:20},(_,i)=>i),Array.from({length:20},(_,i)=>i+20)];assert(ctx.valid(legacy));legacy.match.hands[1][19]=60;assert(!ctx.valid(legacy));
+const palette=JSON.parse(fs.readFileSync('src/card-examples/palette.json')),cries=JSON.parse(fs.readFileSync('src/audio/cries/replacements.json')),trainer=fs.readFileSync('src/trainer.js','utf8');
+for(const c of cards){assert(fs.existsSync(c.artPath));assert.equal(c.stats.Total,['HP','Attack','Defense','Sp. Atk','Sp. Def','Speed'].reduce((s,k)=>s+c.stats[k],0));assert(cries[c.number]);for(const m of Object.values(c.moves))assert(palette.types[m.type]);for(let p=0;p<2;p++){assert(trainer.includes('trainer'+p+'_name_'+c.number));for(const m of Object.values(c.moves))assert(trainer.includes('trainer'+p+'_move_'+m.name.toLowerCase().replace(/[^a-z0-9]+/g,'_')))}}
+console.log(JSON.stringify({cards:60,oldIdsPreserved:40,randomDeals:1000,allCardsEligible:seen.size,legacySaveAccepted:true,outOfRangeRejected:true,statTotals:true,typeIcons:true,trainerMappings:true,cryMappings:true}));

@@ -1,0 +1,12 @@
+/* Show the complete square illustration; the frame follows the artwork. */
+:root{--portrait-matte:#090e14;--portrait-line:#52655f;--portrait-detail:320px;--portrait-gap:6px;--portrait-small:48px}
+.card-detail .detail-art{display:block;width:min(100%,var(--portrait-detail));height:auto;aspect-ratio:1;object-fit:contain;object-position:center;margin:var(--sp-3) auto;padding:var(--portrait-gap);background:var(--portrait-matte);border:2px solid var(--portrait-line);border-radius:var(--r-panel);box-shadow:0 4px 0 var(--c-panel-edge)}
+.strategy-card .strategy-art,.trade-comparison .strategy-art,.compact .strategy-art{width:100%;height:auto;aspect-ratio:1;background:var(--portrait-matte);border:1px solid var(--portrait-line);padding:var(--portrait-gap);border-radius:var(--r-btn)}
+.strategy-art img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;border-radius:4px}
+.active-art{background:var(--portrait-matte);border:1px solid var(--portrait-line)}.active-art img,.compact .active-art img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;padding:var(--portrait-gap)}
+.lobby-cards>div{background:var(--portrait-matte);border-color:var(--portrait-line)}.lobby-cards img{height:auto;width:100%;aspect-ratio:1;object-fit:contain;padding:var(--sp-1)}
+.slot-art{background:var(--portrait-matte);width:100%;padding:var(--sp-1)}.slot-art img{object-fit:contain;object-position:center;height:100%;width:100%}
+.rail-card img,.draft-own .rail-card img{width:var(--portrait-small);height:var(--portrait-small);aspect-ratio:1;object-fit:contain;background:var(--portrait-matte);border:1px solid var(--portrait-line);border-radius:var(--r-btn);padding:2px;flex:none}
+.trade-cards img,.compact-tray .trade-cards img,.roster-cards img{object-fit:contain;object-position:center;background:var(--portrait-matte);border-radius:var(--r-btn);padding:var(--sp-1)}
+.cinema-actor img{mask-image:none;-webkit-mask-image:none;object-fit:contain;object-position:center;padding:var(--sp-5) var(--sp-1) var(--sp-1);border-radius:var(--r-panel)}
+.compact{--portrait-detail:280px;--portrait-small:40px}

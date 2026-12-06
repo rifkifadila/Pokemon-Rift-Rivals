@@ -1,0 +1,109 @@
+#,Name,Type 1,Type 2,Total,HP,Attack,Defense,Sp. Atk,Sp. Def,Speed,Generation,Legendary
+810,Grookey,Grass,,310,50,65,50,40,40,65,8,False
+811,Thwackey,Grass,,420,70,85,70,55,60,80,8,False
+812,Rillaboom,Grass,,530,100,125,90,60,70,85,8,False
+813,Scorbunny,Fire,,310,50,71,40,40,40,69,8,False
+814,Raboot,Fire,,420,65,86,60,55,60,94,8,False
+815,Cinderace,Fire,,530,80,116,75,65,75,119,8,False
+816,Sobble,Water,,310,50,40,40,70,40,70,8,False
+817,Drizzile,Water,,420,65,60,55,95,55,90,8,False
+818,Inteleon,Water,,530,70,85,65,125,65,120,8,False
+819,Skwovet,Normal,,275,70,55,55,35,35,25,8,False
+820,Greedent,Normal,,460,120,95,95,55,75,20,8,False
+821,Rookidee,Flying,,245,38,47,35,33,35,57,8,False
+822,Corvisquire,Flying,,365,68,67,55,43,55,77,8,False
+823,Corviknight,Flying,Steel,495,98,87,105,53,85,67,8,False
+824,Blipbug,Bug,,180,25,20,20,25,45,45,8,False
+825,Dottler,Bug,Psychic,335,50,35,80,50,90,30,8,False
+826,Orbeetle,Bug,Psychic,505,60,45,110,80,120,90,8,False
+827,Nickit,Dark,,245,40,28,28,47,52,50,8,False
+828,Thievul,Dark,,455,70,58,58,87,92,90,8,False
+829,Gossifleur,Grass,,250,40,40,60,40,60,10,8,False
+830,Eldegoss,Grass,,460,60,50,90,80,120,60,8,False
+831,Wooloo,Normal,,270,42,40,55,40,45,48,8,False
+832,Dubwool,Normal,,490,72,80,100,60,90,88,8,False
+833,Chewtle,Water,,284,50,64,50,38,38,44,8,False
+834,Drednaw,Water,Rock,485,90,115,90,48,68,74,8,False
+835,Yamper,Electric,,270,59,45,50,40,50,26,8,False
+836,Boltund,Electric,,490,69,90,60,90,60,121,8,False
+837,Rolycoly,Rock,,240,30,40,50,40,50,30,8,False
+838,Carkol,Rock,Fire,410,80,60,90,60,70,50,8,False
+839,Coalossal,Rock,Fire,510,110,80,120,80,90,30,8,False
+840,Applin,Grass,Dragon,260,40,40,80,40,40,20,8,False
+841,Flapple,Grass,Dragon,485,70,110,80,95,60,70,8,False
+842,Appletun,Grass,Dragon,485,110,85,80,100,80,30,8,False
+843,Silicobra,Ground,,315,52,57,75,35,50,46,8,False
+844,Sandaconda,Ground,,510,72,107,125,65,70,71,8,False
+845,Cramorant,Flying,Water,475,70,85,55,85,95,85,8,False
+846,Arrokuda,Water,,280,41,63,40,40,30,66,8,False
+847,Barraskewda,Water,,490,61,123,60,60,50,136,8,False
+848,Toxel,Electric,Poison,242,40,38,35,54,35,40,8,False
+849,ToxtricityAmped Form,Electric,Poison,502,75,98,70,114,70,75,8,False
+849,ToxtricityLow Key Form,Electric,Poison,502,75,98,70,114,70,75,8,False
+850,Sizzlipede,Fire,Bug,305,50,65,45,50,50,45,8,False
+851,Centiskorch,Fire,Bug,525,100,115,65,90,90,65,8,False
+852,Clobbopus,Fighting,,310,50,68,60,50,50,32,8,False
+853,Grapploct,Fighting,,480,80,118,90,70,80,42,8,False
+854,Sinistea,Ghost,,308,40,45,45,74,54,50,8,False
+855,Polteageist,Ghost,,508,60,65,65,134,114,70,8,False
+856,Hatenna,Psychic,,265,42,30,45,56,53,39,8,False
+857,Hattrem,Psychic,,370,57,40,65,86,73,49,8,False
+858,Hatterene,Psychic,Fairy,510,57,90,95,136,103,29,8,False
+859,Impidimp,Dark,Fairy,265,45,45,30,55,40,50,8,False
+860,Morgrem,Dark,Fairy,370,65,60,45,75,55,70,8,False
+861,Grimmsnarl,Dark,Fairy,510,95,120,65,95,75,60,8,False
+862,Obstagoon,Dark,Normal,520,93,90,101,60,81,95,8,False
+863,Perrserker,Steel,,440,70,110,100,50,60,50,8,False
+864,Cursola,Ghost,,510,60,95,50,145,130,30,8,False
+865,Sirfetch'd,Fighting,,507,62,135,95,68,82,65,8,False
+866,Mr. Rime,Ice,Psychic,520,80,85,75,110,100,70,8,False
+867,Runerigus,Ground,Ghost,483,58,95,145,50,105,30,8,False
+868,Milcery,Fairy,,270,45,40,40,50,61,34,8,False
+869,Alcremie,Fairy,,495,65,60,75,110,121,64,8,False
+870,Falinks,Fighting,,470,65,100,100,70,60,75,8,False
+871,Pincurchin,Electric,,435,48,101,95,91,85,15,8,False
+872,Snom,Ice,Bug,185,30,25,35,45,30,20,8,False
+873,Frosmoth,Ice,Bug,475,70,65,60,125,90,65,8,False
+874,Stonjourner,Rock,,470,100,125,135,20,20,70,8,False
+875,EiscueIce Face,Ice,,470,75,80,110,65,90,50,8,False
+875,EiscueNoice Face,Ice,,470,75,80,70,65,50,130,8,False
+876,IndeedeeMale,Psychic,Normal,475,60,65,55,105,95,95,8,False
+876,IndeedeeFemale,Psychic,Normal,475,70,55,65,95,105,85,8,False
+877,MorpekoFull Belly Mode,Electric,Dark,436,58,95,58,70,58,97,8,False
+877,MorpekoHangry Mode,Electric,Dark,436,58,95,58,70,58,97,8,False
+878,Cufant,Steel,,330,72,80,49,40,49,40,8,False
+879,Copperajah,Steel,,500,122,130,69,80,69,30,8,False
+880,Dracozolt,Electric,Dragon,505,90,100,90,80,70,75,8,False
+881,Arctozolt,Electric,Ice,505,90,100,90,90,80,55,8,False
+882,Dracovish,Water,Dragon,505,90,90,100,70,80,75,8,False
+883,Arctovish,Water,Ice,505,90,90,100,80,90,55,8,False
+884,Duraludon,Steel,Dragon,535,70,95,115,120,50,85,8,False
+885,Dreepy,Dragon,Ghost,270,28,60,30,40,30,82,8,False
+886,Drakloak,Dragon,Ghost,410,68,80,50,60,50,102,8,False
+887,Dragapult,Dragon,Ghost,600,88,120,75,100,75,142,8,False
+888,ZacianHero of Many Battles,Fairy,,660,92,120,115,80,115,138,8,True
+888,ZacianCrowned Sword,Fairy,Steel,700,92,150,115,80,115,148,8,True
+889,ZamazentaHero of Many Battles,Fighting,,660,92,120,115,80,115,138,8,True
+889,ZamazentaCrowned Shield,Fighting,Steel,700,92,120,140,80,140,128,8,True
+890,Eternatus,Poison,Dragon,690,140,85,95,145,95,130,8,True
+890,EternatusEternamax,Poison,Dragon,1125,255,115,250,125,250,130,8,True
+891,Kubfu,Fighting,,385,60,90,60,53,50,72,8,True
+892,UrshifuSingle Strike Style,Fighting,Dark,550,100,130,100,63,60,97,8,True
+892,UrshifuRapid Strike Style,Fighting,Water,550,100,130,100,63,60,97,8,True
+893,Zarude,Dark,Grass,600,105,120,105,70,95,105,8,True
+894,Regieleki,Electric,,580,80,100,50,100,50,200,8,True
+895,Regidrago,Dragon,,580,200,100,50,100,50,80,8,True
+896,Glastrier,Ice,,580,100,145,130,65,110,30,8,True
+897,Spectrier,Ghost,,580,100,65,60,145,80,130,8,True
+898,Calyrex,Psychic,Grass,500,100,80,80,80,80,80,8,True
+898,CalyrexIce Rider,Psychic,Ice,680,100,165,150,85,130,50,8,True
+898,CalyrexShadow Rider,Psychic,Ghost,680,100,85,80,165,100,150,8,True
+899,Wyrdeer,Normal,Psychic,525,103,105,72,105,75,65,8,False
+900,Kleavor,Bug,Rock,500,70,135,95,45,70,85,8,False
+901,Ursaluna,Ground,Normal,550,130,140,105,45,80,50,8,False
+902,BasculegionMale,Water,Ghost,530,120,112,65,80,75,78,8,False
+902,BasculegionFemale,Water,Ghost,530,120,92,65,100,75,78,8,False
+903,Sneasler,Fighting,Poison,510,80,130,60,40,80,120,8,False
+904,Overqwil,Dark,Poison,510,85,115,95,65,65,85,8,False
+905,EnamorusIncarnate Forme,Fairy,Flying,580,74,115,70,135,80,106,8,True
+905,EnamorusTherian Forme,Fairy,Flying,580,74,115,110,135,100,46,8,True

@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Mewtwo",
+    "dataName": "Mewtwo",
+    "number": 150,
+    "selectedBy": "user",
+    "artId": "card_art_mewtwo",
+    "artPath": "src/card-set/art/mewtwo.png",
+    "cardPath": "src/card-set/cards/mewtwo.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Mew",
+    "dataName": "Mew",
+    "number": 151,
+    "selectedBy": "user",
+    "artId": "deck40_mew",
+    "artPath": "src/card-set/art/mew.png",
+    "cardPath": "src/card-set/cards/mew.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Ho-Oh",
+    "dataName": "Ho-oh",
+    "number": 250,
+    "selectedBy": "user",
+    "artId": "deck40_hooh",
+    "artPath": "src/card-set/art/hooh.png",
+    "cardPath": "src/card-set/cards/hooh.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Lugia",
+    "dataName": "Lugia",
+    "number": 249,
+    "selectedBy": "user",
+    "artId": "card_art_lugia",
+    "artPath": "src/card-set/art/lugia.png",
+    "cardPath": "src/card-set/cards/lugia.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Celebi",
+    "dataName": "Celebi",
+    "number": 251,
+    "selectedBy": "user",
+    "artId": "deck40_celebi",
+    "artPath": "src/card-set/art/celebi.png",
+    "cardPath": "src/card-set/cards/celebi.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Rayquaza",
+    "dataName": "Rayquaza",
+    "number": 384,
+    "selectedBy": "user",
+    "artId": "card_art_rayquaza",
+    "artPath": "src/card-set/art/rayquaza.png",
+    "cardPath": "src/card-set/cards/rayquaza.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Groudon",
+    "dataName": "Groudon",
+    "number": 383,
+    "selectedBy": "user",
+    "artId": "deck40_groudon",
+    "artPath": "src/card-set/art/groudon.png",
+    "cardPath": "src/card-set/cards/groudon.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Kyogre",
+    "dataName": "Kyogre",
+    "number": 382,
+    "selectedBy": "user",
+    "artId": "deck40_kyogre",
+    "artPath": "src/card-set/art/kyogre.png",
+    "cardPath": "src/card-set/cards/kyogre.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Jirachi",
+    "dataName": "Jirachi",
+    "number": 385,
+    "selectedBy": "user",
+    "artId": "deck40_jirachi",
+    "artPath": "src/card-set/art/jirachi.png",
+    "cardPath": "src/card-set/cards/jirachi.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Dialga",
+    "dataName": "Dialga",
+    "number": 483,
+    "selectedBy": "user",
+    "artId": "deck40_dialga",
+    "artPath": "src/card-set/art/dialga.png",
+    "cardPath": "src/card-set/cards/dialga.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Palkia",
+    "dataName": "Palkia",
+    "number": 484,
+    "selectedBy": "user",
+    "artId": "deck40_palkia",
+    "artPath": "src/card-set/art/palkia.png",
+    "cardPath": "src/card-set/cards/palkia.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Giratina",
+    "dataName": "GiratinaAltered Forme",
+    "number": 487,
+    "selectedBy": "user",
+    "artId": "deck40_giratina",
+    "artPath": "src/card-set/art/giratina.png",
+    "cardPath": "src/card-set/cards/giratina.png",
+    "form": "Altered"
+  },
+  {
+    "name": "Arceus",
+    "dataName": "Arceus",
+    "number": 493,
+    "selectedBy": "user",
+    "artId": "deck40_arceus",
+    "artPath": "src/card-set/art/arceus.png",
+    "cardPath": "src/card-set/cards/arceus.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Reshiram",
+    "dataName": "Reshiram",
+    "number": 643,
+    "selectedBy": "user",
+    "artId": "deck40_reshiram",
+    "artPath": "src/card-set/art/reshiram.png",
+    "cardPath": "src/card-set/cards/reshiram.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Zekrom",
+    "dataName": "Zekrom",
+    "number": 644,
+    "selectedBy": "user",
+    "artId": "deck40_zekrom",
+    "artPath": "src/card-set/art/zekrom.png",
+    "cardPath": "src/card-set/cards/zekrom.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Kyurem",
+    "dataName": "Kyurem",
+    "number": 646,
+    "selectedBy": "user",
+    "artId": "deck40_kyurem",
+    "artPath": "src/card-set/art/kyurem.png",
+    "cardPath": "src/card-set/cards/kyurem.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Keldeo",
+    "dataName": "KeldeoOrdinary Forme",
+    "number": 647,
+    "selectedBy": "user",
+    "artId": "deck40_keldeo",
+    "artPath": "src/card-set/art/keldeo.png",
+    "cardPath": "src/card-set/cards/keldeo.png",
+    "form": "Ordinary"
+  },
+  {
+    "name": "Volcanion",
+    "dataName": "Volcanion",
+    "number": 721,
+    "selectedBy": "user",
+    "artId": "deck40_volcanion",
+    "artPath": "src/card-set/art/volcanion.png",
+    "cardPath": "src/card-set/cards/volcanion.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Xerneas",
+    "dataName": "Xerneas",
+    "number": 716,
+    "selectedBy": "user",
+    "artId": "deck40_xerneas",
+    "artPath": "src/card-set/art/xerneas.png",
+    "cardPath": "src/card-set/cards/xerneas.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Lunala",
+    "dataName": "Lunala",
+    "number": 792,
+    "selectedBy": "user",
+    "artId": "deck40_lunala",
+    "artPath": "src/card-set/art/lunala.png",
+    "cardPath": "src/card-set/cards/lunala.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Zeraora",
+    "dataName": "Zeraora",
+    "number": 807,
+    "selectedBy": "user",
+    "artId": "deck40_zeraora",
+    "artPath": "src/card-set/art/zeraora.png",
+    "cardPath": "src/card-set/cards/zeraora.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Zacian",
+    "dataName": "ZacianHero of Many Battles",
+    "number": 888,
+    "selectedBy": "user",
+    "artId": "deck40_zacian",
+    "artPath": "src/card-set/art/zacian.png",
+    "cardPath": "src/card-set/cards/zacian.png",
+    "form": "Hero of Many Battles"
+  },
+  {
+    "name": "Zamazenta",
+    "dataName": "ZamazentaHero of Many Battles",
+    "number": 889,
+    "selectedBy": "user",
+    "artId": "deck40_zamazenta",
+    "artPath": "src/card-set/art/zamazenta.png",
+    "cardPath": "src/card-set/cards/zamazenta.png",
+    "form": "Hero of Many Battles"
+  },
+  {
+    "name": "Regieleki",
+    "dataName": "Regieleki",
+    "number": 894,
+    "selectedBy": "user",
+    "artId": "deck40_regieleki",
+    "artPath": "src/card-set/art/regieleki.png",
+    "cardPath": "src/card-set/cards/regieleki.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Koraidon",
+    "dataName": "Koraidon",
+    "number": 1007,
+    "selectedBy": "user",
+    "artId": "deck40_koraidon",
+    "artPath": "src/card-set/art/koraidon.png",
+    "cardPath": "src/card-set/cards/koraidon.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Miraidon",
+    "dataName": "Miraidon",
+    "number": 1008,
+    "selectedBy": "user",
+    "artId": "deck40_miraidon",
+    "artPath": "src/card-set/art/miraidon.png",
+    "cardPath": "src/card-set/cards/miraidon.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Terapagos",
+    "dataName": "TerapagosTerastal Form",
+    "number": 1024,
+    "selectedBy": "user",
+    "artId": "deck40_terapagos",
+    "artPath": "src/card-set/art/terapagos.png",
+    "cardPath": "src/card-set/cards/terapagos.png",
+    "form": "Terastal"
+  },
+  {
+    "name": "Articuno",
+    "dataName": "Articuno",
+    "number": 144,
+    "selectedBy": "user",
+    "artId": "deck40_articuno",
+    "artPath": "src/card-set/art/articuno.png",
+    "cardPath": "src/card-set/cards/articuno.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Zapdos",
+    "dataName": "Zapdos",
+    "number": 145,
+    "selectedBy": "user",
+    "artId": "deck40_zapdos",
+    "artPath": "src/card-set/art/zapdos.png",
+    "cardPath": "src/card-set/cards/zapdos.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Moltres",
+    "dataName": "Moltres",
+    "number": 146,
+    "selectedBy": "user",
+    "artId": "deck40_moltres",
+    "artPath": "src/card-set/art/moltres.png",
+    "cardPath": "src/card-set/cards/moltres.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Raikou",
+    "dataName": "Raikou",
+    "number": 243,
+    "selectedBy": "user",
+    "artId": "deck40_raikou",
+    "artPath": "src/card-set/art/raikou.png",
+    "cardPath": "src/card-set/cards/raikou.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Entei",
+    "dataName": "Entei",
+    "number": 244,
+    "selectedBy": "user",
+    "artId": "deck40_entei",
+    "artPath": "src/card-set/art/entei.png",
+    "cardPath": "src/card-set/cards/entei.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Suicune",
+    "dataName": "Suicune",
+    "number": 245,
+    "selectedBy": "user",
+    "artId": "deck40_suicune",
+    "artPath": "src/card-set/art/suicune.png",
+    "cardPath": "src/card-set/cards/suicune.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Darkrai",
+    "dataName": "Darkrai",
+    "number": 491,
+    "selectedBy": "user",
+    "artId": "deck40_darkrai",
+    "artPath": "src/card-set/art/darkrai.png",
+    "cardPath": "src/card-set/cards/darkrai.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Latias",
+    "dataName": "Latias",
+    "number": 380,
+    "selectedBy": "assistant",
+    "artId": "deck40_latias",
+    "artPath": "src/card-set/art/latias.png",
+    "cardPath": "src/card-set/cards/latias.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Latios",
+    "dataName": "Latios",
+    "number": 381,
+    "selectedBy": "assistant",
+    "artId": "deck40_latios",
+    "artPath": "src/card-set/art/latios.png",
+    "cardPath": "src/card-set/cards/latios.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Deoxys",
+    "dataName": "DeoxysNormal Forme",
+    "number": 386,
+    "selectedBy": "assistant",
+    "artId": "deck40_deoxys",
+    "artPath": "src/card-set/art/deoxys.png",
+    "cardPath": "src/card-set/cards/deoxys.png",
+    "form": "Normal"
+  },
+  {
+    "name": "Yveltal",
+    "dataName": "Yveltal",
+    "number": 717,
+    "selectedBy": "assistant",
+    "artId": "deck40_yveltal",
+    "artPath": "src/card-set/art/yveltal.png",
+    "cardPath": "src/card-set/cards/yveltal.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Solgaleo",
+    "dataName": "Solgaleo",
+    "number": 791,
+    "selectedBy": "assistant",
+    "artId": "deck40_solgaleo",
+    "artPath": "src/card-set/art/solgaleo.png",
+    "cardPath": "src/card-set/cards/solgaleo.png",
+    "form": "Standard"
+  },
+  {
+    "name": "Necrozma",
+    "dataName": "Necrozma",
+    "number": 800,
+    "selectedBy": "assistant",
+    "artId": "deck40_necrozma",
+    "artPath": "src/card-set/art/necrozma.png",
+    "cardPath": "src/card-set/cards/necrozma.png",
+    "form": "Standard"
+  }
+]

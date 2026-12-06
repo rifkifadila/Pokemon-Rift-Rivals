@@ -1,0 +1,3 @@
+
+:root{--card-back-blue:#122b70}
+.card-back,.roster-cards .card-back{position:relative;isolation:isolate;background:var(--card-back-blue);border:0;box-shadow:0 3px 0 var(--c-ink);overflow:hidden;color:transparent!important}.card-back .pokemon-back-art{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;border-radius:inherit}.flying-card.card-back{border:0;box-shadow:0 3px 0 var(--c-ink)}

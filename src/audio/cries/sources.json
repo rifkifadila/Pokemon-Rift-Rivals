@@ -1,0 +1,165 @@
+{
+  "origin": "Original generated creature vocalizations; not official Pok\u00e9mon cries.",
+  "recordings": [
+    {
+      "number": 144,
+      "assetId": "arena_cry_avian"
+    },
+    {
+      "number": 145,
+      "assetId": "arena_cry_avian"
+    },
+    {
+      "number": 146,
+      "assetId": "arena_cry_avian"
+    },
+    {
+      "number": 249,
+      "assetId": "arena_cry_avian"
+    },
+    {
+      "number": 250,
+      "assetId": "arena_cry_avian"
+    },
+    {
+      "number": 717,
+      "assetId": "arena_cry_avian"
+    },
+    {
+      "number": 380,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 381,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 384,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 483,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 484,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 643,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 644,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 646,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 1007,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 1008,
+      "assetId": "arena_cry_dragon"
+    },
+    {
+      "number": 243,
+      "assetId": "arena_cry_beast"
+    },
+    {
+      "number": 244,
+      "assetId": "arena_cry_beast"
+    },
+    {
+      "number": 245,
+      "assetId": "arena_cry_beast"
+    },
+    {
+      "number": 647,
+      "assetId": "arena_cry_beast"
+    },
+    {
+      "number": 791,
+      "assetId": "arena_cry_beast"
+    },
+    {
+      "number": 807,
+      "assetId": "arena_cry_beast"
+    },
+    {
+      "number": 888,
+      "assetId": "arena_cry_beast"
+    },
+    {
+      "number": 889,
+      "assetId": "arena_cry_beast"
+    },
+    {
+      "number": 151,
+      "assetId": "arena_cry_spirit"
+    },
+    {
+      "number": 251,
+      "assetId": "arena_cry_spirit"
+    },
+    {
+      "number": 385,
+      "assetId": "arena_cry_spirit"
+    },
+    {
+      "number": 716,
+      "assetId": "arena_cry_spirit"
+    },
+    {
+      "number": 382,
+      "assetId": "arena_cry_titan"
+    },
+    {
+      "number": 383,
+      "assetId": "arena_cry_titan"
+    },
+    {
+      "number": 493,
+      "assetId": "arena_cry_titan"
+    },
+    {
+      "number": 721,
+      "assetId": "arena_cry_titan"
+    },
+    {
+      "number": 800,
+      "assetId": "arena_cry_titan"
+    },
+    {
+      "number": 894,
+      "assetId": "arena_cry_titan"
+    },
+    {
+      "number": 1024,
+      "assetId": "arena_cry_titan"
+    },
+    {
+      "number": 150,
+      "assetId": "arena_cry_spectral"
+    },
+    {
+      "number": 386,
+      "assetId": "arena_cry_spectral"
+    },
+    {
+      "number": 487,
+      "assetId": "arena_cry_spectral"
+    },
+    {
+      "number": 491,
+      "assetId": "arena_cry_spectral"
+    },
+    {
+      "number": 792,
+      "assetId": "arena_cry_spectral"
+    }
+  ]
+}

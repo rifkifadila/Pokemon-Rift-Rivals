@@ -1,0 +1,4445 @@
+[
+  {
+    "name": "Mewtwo",
+    "dataName": "Mewtwo",
+    "number": 150,
+    "selectedBy": "user",
+    "artId": "card_art_mewtwo",
+    "artPath": "src/card-set/art/mewtwo.png",
+    "cardPath": "src/card-set/cards-en/mewtwo.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 106,
+      "Attack": 110,
+      "Defense": 90,
+      "Sp. Atk": 154,
+      "Sp. Def": 90,
+      "Speed": 130,
+      "Total": 680
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 1,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Psycho Cut",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psystrike",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/mewtwo/moves/9",
+    "originalCardPath": "src/card-set/cards/mewtwo.png",
+    "uid": "150:standard"
+  },
+  {
+    "name": "Mew",
+    "dataName": "Mew",
+    "number": 151,
+    "selectedBy": "user",
+    "artId": "deck40_mew",
+    "artPath": "src/card-set/art/mew.png",
+    "cardPath": "src/card-set/cards-en/mew.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 100,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 100,
+      "Speed": 100,
+      "Total": 600
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 1,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/mew/moves/9",
+    "originalCardPath": "src/card-set/cards/mew.png",
+    "uid": "151:standard"
+  },
+  {
+    "name": "Ho-Oh",
+    "dataName": "Ho-oh",
+    "number": 250,
+    "selectedBy": "user",
+    "artId": "deck40_hooh",
+    "artPath": "src/card-set/art/hooh.png",
+    "cardPath": "src/card-set/cards-en/hooh.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 106,
+      "Attack": 130,
+      "Defense": 90,
+      "Sp. Atk": 110,
+      "Sp. Def": 154,
+      "Speed": 90,
+      "Total": 680
+    },
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "generation": 2,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Sacred Fire",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Extrasensory",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/ho-oh/moves/9",
+    "originalCardPath": "src/card-set/cards/hooh.png",
+    "uid": "250:standard"
+  },
+  {
+    "name": "Lugia",
+    "dataName": "Lugia",
+    "number": 249,
+    "selectedBy": "user",
+    "artId": "card_art_lugia",
+    "artPath": "src/card-set/art/lugia.png",
+    "cardPath": "src/card-set/cards-en/lugia.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 106,
+      "Attack": 90,
+      "Defense": 130,
+      "Sp. Atk": 90,
+      "Sp. Def": 154,
+      "Speed": 110,
+      "Total": 680
+    },
+    "types": [
+      "Psychic",
+      "Flying"
+    ],
+    "generation": 2,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Dragon Rush",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Aeroblast",
+        "type": "Flying"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/lugia/moves/9",
+    "originalCardPath": "src/card-set/cards/lugia.png",
+    "uid": "249:standard"
+  },
+  {
+    "name": "Celebi",
+    "dataName": "Celebi",
+    "number": 251,
+    "selectedBy": "user",
+    "artId": "deck40_celebi",
+    "artPath": "src/card-set/art/celebi.png",
+    "cardPath": "src/card-set/cards-en/celebi.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 100,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 100,
+      "Speed": 100,
+      "Total": 600
+    },
+    "types": [
+      "Psychic",
+      "Grass"
+    ],
+    "generation": 2,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Seed Bomb",
+        "type": "Grass"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/celebi/moves/8",
+    "originalCardPath": "src/card-set/cards/celebi.png",
+    "uid": "251:standard"
+  },
+  {
+    "name": "Rayquaza",
+    "dataName": "Rayquaza",
+    "number": 384,
+    "selectedBy": "user",
+    "artId": "card_art_rayquaza",
+    "artPath": "src/card-set/art/rayquaza.png",
+    "cardPath": "src/card-set/cards-en/rayquaza.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 105,
+      "Attack": 150,
+      "Defense": 90,
+      "Sp. Atk": 150,
+      "Sp. Def": 90,
+      "Speed": 95,
+      "Total": 680
+    },
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "generation": 3,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Dragon Ascent",
+        "type": "Flying"
+      },
+      "special": {
+        "name": "Dragon Pulse",
+        "type": "Dragon"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/rayquaza/moves/9",
+    "originalCardPath": "src/card-set/cards/rayquaza.png",
+    "uid": "384:standard"
+  },
+  {
+    "name": "Groudon",
+    "dataName": "Groudon",
+    "number": 383,
+    "selectedBy": "user",
+    "artId": "deck40_groudon",
+    "artPath": "src/card-set/art/groudon.png",
+    "cardPath": "src/card-set/cards-en/groudon.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 150,
+      "Defense": 140,
+      "Sp. Atk": 100,
+      "Sp. Def": 90,
+      "Speed": 90,
+      "Total": 670
+    },
+    "types": [
+      "Ground"
+    ],
+    "generation": 3,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Precipice Blades",
+        "type": "Ground"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/groudon/moves/9",
+    "originalCardPath": "src/card-set/cards/groudon.png",
+    "uid": "383:standard"
+  },
+  {
+    "name": "Kyogre",
+    "dataName": "Kyogre",
+    "number": 382,
+    "selectedBy": "user",
+    "artId": "deck40_kyogre",
+    "artPath": "src/card-set/art/kyogre.png",
+    "cardPath": "src/card-set/cards-en/kyogre.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 100,
+      "Defense": 90,
+      "Sp. Atk": 150,
+      "Sp. Def": 140,
+      "Speed": 90,
+      "Total": 670
+    },
+    "types": [
+      "Water"
+    ],
+    "generation": 3,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Aqua Tail",
+        "type": "Water"
+      },
+      "special": {
+        "name": "Origin Pulse",
+        "type": "Water"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/kyogre/moves/9",
+    "originalCardPath": "src/card-set/cards/kyogre.png",
+    "uid": "382:standard"
+  },
+  {
+    "name": "Jirachi",
+    "dataName": "Jirachi",
+    "number": 385,
+    "selectedBy": "user",
+    "artId": "deck40_jirachi",
+    "artPath": "src/card-set/art/jirachi.png",
+    "cardPath": "src/card-set/cards-en/jirachi.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 100,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 100,
+      "Speed": 100,
+      "Total": 600
+    },
+    "types": [
+      "Steel",
+      "Psychic"
+    ],
+    "generation": 3,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Iron Head",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/jirachi/moves/9",
+    "originalCardPath": "src/card-set/cards/jirachi.png",
+    "uid": "385:standard"
+  },
+  {
+    "name": "Dialga",
+    "dataName": "Dialga",
+    "number": 483,
+    "selectedBy": "user",
+    "artId": "deck40_dialga",
+    "artPath": "src/card-set/art/dialga.png",
+    "cardPath": "src/card-set/cards-en/dialga.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 120,
+      "Defense": 120,
+      "Sp. Atk": 150,
+      "Sp. Def": 100,
+      "Speed": 90,
+      "Total": 680
+    },
+    "types": [
+      "Steel",
+      "Dragon"
+    ],
+    "generation": 4,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Iron Tail",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Roar of Time",
+        "type": "Dragon"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/dialga/moves/9",
+    "originalCardPath": "src/card-set/cards/dialga.png",
+    "uid": "483:standard"
+  },
+  {
+    "name": "Palkia",
+    "dataName": "Palkia",
+    "number": 484,
+    "selectedBy": "user",
+    "artId": "deck40_palkia",
+    "artPath": "src/card-set/art/palkia.png",
+    "cardPath": "src/card-set/cards-en/palkia.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 90,
+      "Attack": 120,
+      "Defense": 100,
+      "Sp. Atk": 150,
+      "Sp. Def": 120,
+      "Speed": 100,
+      "Total": 680
+    },
+    "types": [
+      "Water",
+      "Dragon"
+    ],
+    "generation": 4,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Aqua Tail",
+        "type": "Water"
+      },
+      "special": {
+        "name": "Spacial Rend",
+        "type": "Dragon"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/palkia/moves/9",
+    "originalCardPath": "src/card-set/cards/palkia.png",
+    "uid": "484:standard"
+  },
+  {
+    "name": "Giratina",
+    "dataName": "GiratinaAltered Forme",
+    "number": 487,
+    "selectedBy": "user",
+    "artId": "deck40_giratina",
+    "artPath": "src/card-set/art/giratina.png",
+    "cardPath": "src/card-set/cards-en/giratina.png",
+    "form": "Altered",
+    "stats": {
+      "HP": 150,
+      "Attack": 100,
+      "Defense": 120,
+      "Sp. Atk": 100,
+      "Sp. Def": 120,
+      "Speed": 90,
+      "Total": 680
+    },
+    "types": [
+      "Ghost",
+      "Dragon"
+    ],
+    "generation": 4,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Shadow Force",
+        "type": "Ghost"
+      },
+      "special": {
+        "name": "Aura Sphere",
+        "type": "Fighting"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/giratina/moves/9",
+    "originalCardPath": "src/card-set/cards/giratina.png",
+    "uid": "487:altered"
+  },
+  {
+    "name": "Arceus",
+    "dataName": "Arceus",
+    "number": 493,
+    "selectedBy": "user",
+    "artId": "deck40_arceus",
+    "artPath": "src/card-set/art/arceus.png",
+    "cardPath": "src/card-set/cards-en/arceus.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 120,
+      "Attack": 120,
+      "Defense": 120,
+      "Sp. Atk": 120,
+      "Sp. Def": 120,
+      "Speed": 120,
+      "Total": 720
+    },
+    "types": [
+      "Normal"
+    ],
+    "generation": 4,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Extreme Speed",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Judgment",
+        "type": "Normal"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/arceus/moves/9",
+    "originalCardPath": "src/card-set/cards/arceus.png",
+    "uid": "493:standard"
+  },
+  {
+    "name": "Reshiram",
+    "dataName": "Reshiram",
+    "number": 643,
+    "selectedBy": "user",
+    "artId": "deck40_reshiram",
+    "artPath": "src/card-set/art/reshiram.png",
+    "cardPath": "src/card-set/cards-en/reshiram.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 120,
+      "Defense": 100,
+      "Sp. Atk": 150,
+      "Sp. Def": 120,
+      "Speed": 90,
+      "Total": 680
+    },
+    "types": [
+      "Dragon",
+      "Fire"
+    ],
+    "generation": 5,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Dragon Claw",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Blue Flare",
+        "type": "Fire"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/reshiram/moves/9",
+    "originalCardPath": "src/card-set/cards/reshiram.png",
+    "uid": "643:standard"
+  },
+  {
+    "name": "Zekrom",
+    "dataName": "Zekrom",
+    "number": 644,
+    "selectedBy": "user",
+    "artId": "deck40_zekrom",
+    "artPath": "src/card-set/art/zekrom.png",
+    "cardPath": "src/card-set/cards-en/zekrom.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 150,
+      "Defense": 120,
+      "Sp. Atk": 120,
+      "Sp. Def": 100,
+      "Speed": 90,
+      "Total": 680
+    },
+    "types": [
+      "Dragon",
+      "Electric"
+    ],
+    "generation": 5,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Bolt Strike",
+        "type": "Electric"
+      },
+      "special": {
+        "name": "Dragon Pulse",
+        "type": "Dragon"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/zekrom/moves/9",
+    "originalCardPath": "src/card-set/cards/zekrom.png",
+    "uid": "644:standard"
+  },
+  {
+    "name": "Kyurem",
+    "dataName": "Kyurem",
+    "number": 646,
+    "selectedBy": "user",
+    "artId": "deck40_kyurem",
+    "artPath": "src/card-set/art/kyurem.png",
+    "cardPath": "src/card-set/cards-en/kyurem.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 125,
+      "Attack": 130,
+      "Defense": 90,
+      "Sp. Atk": 130,
+      "Sp. Def": 90,
+      "Speed": 95,
+      "Total": 660
+    },
+    "types": [
+      "Dragon",
+      "Ice"
+    ],
+    "generation": 5,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Dragon Claw",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Glaciate",
+        "type": "Ice"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/kyurem/moves/9",
+    "originalCardPath": "src/card-set/cards/kyurem.png",
+    "uid": "646:standard"
+  },
+  {
+    "name": "Keldeo",
+    "dataName": "KeldeoOrdinary Forme",
+    "number": 647,
+    "selectedBy": "user",
+    "artId": "deck40_keldeo",
+    "artPath": "src/card-set/art/keldeo.png",
+    "cardPath": "src/card-set/cards-en/keldeo.png",
+    "form": "Ordinary",
+    "stats": {
+      "HP": 91,
+      "Attack": 72,
+      "Defense": 90,
+      "Sp. Atk": 129,
+      "Sp. Def": 90,
+      "Speed": 108,
+      "Total": 580
+    },
+    "types": [
+      "Water",
+      "Fighting"
+    ],
+    "generation": 5,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Sacred Sword",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Secret Sword",
+        "type": "Fighting"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/keldeo/moves/9",
+    "originalCardPath": "src/card-set/cards/keldeo.png",
+    "uid": "647:ordinary"
+  },
+  {
+    "name": "Volcanion",
+    "dataName": "Volcanion",
+    "number": 721,
+    "selectedBy": "user",
+    "artId": "deck40_volcanion",
+    "artPath": "src/card-set/art/volcanion.png",
+    "cardPath": "src/card-set/cards-en/volcanion.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 110,
+      "Defense": 120,
+      "Sp. Atk": 130,
+      "Sp. Def": 90,
+      "Speed": 70,
+      "Total": 600
+    },
+    "types": [
+      "Fire",
+      "Water"
+    ],
+    "generation": 6,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Flare Blitz",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Steam Eruption",
+        "type": "Water"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/volcanion/moves/9",
+    "originalCardPath": "src/card-set/cards/volcanion.png",
+    "uid": "721:standard"
+  },
+  {
+    "name": "Xerneas",
+    "dataName": "Xerneas",
+    "number": 716,
+    "selectedBy": "user",
+    "artId": "deck40_xerneas",
+    "artPath": "src/card-set/art/xerneas.png",
+    "cardPath": "src/card-set/cards-en/xerneas.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 126,
+      "Attack": 131,
+      "Defense": 95,
+      "Sp. Atk": 131,
+      "Sp. Def": 98,
+      "Speed": 99,
+      "Total": 680
+    },
+    "types": [
+      "Fairy"
+    ],
+    "generation": 6,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Horn Leech",
+        "type": "Grass"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/xerneas/moves/8",
+    "originalCardPath": "src/card-set/cards/xerneas.png",
+    "uid": "716:standard"
+  },
+  {
+    "name": "Lunala",
+    "dataName": "Lunala",
+    "number": 792,
+    "selectedBy": "user",
+    "artId": "deck40_lunala",
+    "artPath": "src/card-set/art/lunala.png",
+    "cardPath": "src/card-set/cards-en/lunala.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 137,
+      "Attack": 113,
+      "Defense": 89,
+      "Sp. Atk": 137,
+      "Sp. Def": 107,
+      "Speed": 97,
+      "Total": 680
+    },
+    "types": [
+      "Psychic",
+      "Ghost"
+    ],
+    "generation": 7,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Phantom Force",
+        "type": "Ghost"
+      },
+      "special": {
+        "name": "Moongeist Beam",
+        "type": "Ghost"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/lunala/moves/9",
+    "originalCardPath": "src/card-set/cards/lunala.png",
+    "uid": "792:standard"
+  },
+  {
+    "name": "Zeraora",
+    "dataName": "Zeraora",
+    "number": 807,
+    "selectedBy": "user",
+    "artId": "deck40_zeraora",
+    "artPath": "src/card-set/art/zeraora.png",
+    "cardPath": "src/card-set/cards-en/zeraora.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 88,
+      "Attack": 112,
+      "Defense": 75,
+      "Sp. Atk": 102,
+      "Sp. Def": 80,
+      "Speed": 143,
+      "Total": 600
+    },
+    "types": [
+      "Electric"
+    ],
+    "generation": 7,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Plasma Fists",
+        "type": "Electric"
+      },
+      "special": {
+        "name": "Thunderbolt",
+        "type": "Electric"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/zeraora/moves/8",
+    "originalCardPath": "src/card-set/cards/zeraora.png",
+    "uid": "807:standard"
+  },
+  {
+    "name": "Zacian",
+    "dataName": "ZacianHero of Many Battles",
+    "number": 888,
+    "selectedBy": "user",
+    "artId": "deck40_zacian",
+    "artPath": "src/card-set/art/zacian.png",
+    "cardPath": "src/card-set/cards-en/zacian.png",
+    "form": "Hero of Many Battles",
+    "stats": {
+      "HP": 92,
+      "Attack": 120,
+      "Defense": 115,
+      "Sp. Atk": 80,
+      "Sp. Def": 115,
+      "Speed": 138,
+      "Total": 660
+    },
+    "types": [
+      "Fairy"
+    ],
+    "generation": 8,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Sacred Sword",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/zacian/moves/9",
+    "originalCardPath": "src/card-set/cards/zacian.png",
+    "uid": "888:hero-of-many-battles"
+  },
+  {
+    "name": "Zamazenta",
+    "dataName": "ZamazentaHero of Many Battles",
+    "number": 889,
+    "selectedBy": "user",
+    "artId": "deck40_zamazenta",
+    "artPath": "src/card-set/art/zamazenta.png",
+    "cardPath": "src/card-set/cards-en/zamazenta.png",
+    "form": "Hero of Many Battles",
+    "stats": {
+      "HP": 92,
+      "Attack": 120,
+      "Defense": 115,
+      "Sp. Atk": 80,
+      "Sp. Def": 115,
+      "Speed": 138,
+      "Total": 660
+    },
+    "types": [
+      "Fighting"
+    ],
+    "generation": 8,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Close Combat",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/zamazenta/moves/9",
+    "originalCardPath": "src/card-set/cards/zamazenta.png",
+    "uid": "889:hero-of-many-battles"
+  },
+  {
+    "name": "Regieleki",
+    "dataName": "Regieleki",
+    "number": 894,
+    "selectedBy": "user",
+    "artId": "deck40_regieleki",
+    "artPath": "src/card-set/art/regieleki.png",
+    "cardPath": "src/card-set/cards-en/regieleki.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 100,
+      "Defense": 50,
+      "Sp. Atk": 100,
+      "Sp. Def": 50,
+      "Speed": 200,
+      "Total": 580
+    },
+    "types": [
+      "Electric"
+    ],
+    "generation": 8,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Wild Charge",
+        "type": "Electric"
+      },
+      "special": {
+        "name": "Thunder Cage",
+        "type": "Electric"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/regieleki/moves/9",
+    "originalCardPath": "src/card-set/cards/regieleki.png",
+    "uid": "894:standard"
+  },
+  {
+    "name": "Koraidon",
+    "dataName": "Koraidon",
+    "number": 1007,
+    "selectedBy": "user",
+    "artId": "deck40_koraidon",
+    "artPath": "src/card-set/art/koraidon.png",
+    "cardPath": "src/card-set/cards-en/koraidon.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 135,
+      "Defense": 115,
+      "Sp. Atk": 85,
+      "Sp. Def": 100,
+      "Speed": 135,
+      "Total": 670
+    },
+    "types": [
+      "Fighting",
+      "Dragon"
+    ],
+    "generation": 9,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Collision Course",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Dragon Pulse",
+        "type": "Dragon"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/koraidon/moves/9",
+    "originalCardPath": "src/card-set/cards/koraidon.png",
+    "uid": "1007:standard"
+  },
+  {
+    "name": "Miraidon",
+    "dataName": "Miraidon",
+    "number": 1008,
+    "selectedBy": "user",
+    "artId": "deck40_miraidon",
+    "artPath": "src/card-set/art/miraidon.png",
+    "cardPath": "src/card-set/cards-en/miraidon.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 85,
+      "Defense": 100,
+      "Sp. Atk": 135,
+      "Sp. Def": 115,
+      "Speed": 135,
+      "Total": 670
+    },
+    "types": [
+      "Electric",
+      "Dragon"
+    ],
+    "generation": 9,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Outrage",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Electro Drift",
+        "type": "Electric"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/miraidon/moves/9",
+    "originalCardPath": "src/card-set/cards/miraidon.png",
+    "uid": "1008:standard"
+  },
+  {
+    "name": "Terapagos",
+    "dataName": "TerapagosTerastal Form",
+    "number": 1024,
+    "selectedBy": "user",
+    "artId": "deck40_terapagos",
+    "artPath": "src/card-set/art/terapagos.png",
+    "cardPath": "src/card-set/cards-en/terapagos.png",
+    "form": "Terastal",
+    "stats": {
+      "HP": 95,
+      "Attack": 95,
+      "Defense": 110,
+      "Sp. Atk": 105,
+      "Sp. Def": 110,
+      "Speed": 85,
+      "Total": 600
+    },
+    "types": [
+      "Normal"
+    ],
+    "generation": 9,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Tera Starstorm",
+        "type": "Normal"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/terapagos/moves/9",
+    "originalCardPath": "src/card-set/cards/terapagos.png",
+    "uid": "1024:terastal"
+  },
+  {
+    "name": "Articuno",
+    "dataName": "Articuno",
+    "number": 144,
+    "selectedBy": "user",
+    "artId": "deck40_articuno",
+    "artPath": "src/card-set/art/articuno.png",
+    "cardPath": "src/card-set/cards-en/articuno.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 90,
+      "Attack": 85,
+      "Defense": 100,
+      "Sp. Atk": 95,
+      "Sp. Def": 125,
+      "Speed": 85,
+      "Total": 580
+    },
+    "types": [
+      "Ice",
+      "Flying"
+    ],
+    "generation": 1,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Ice Shard",
+        "type": "Ice"
+      },
+      "special": {
+        "name": "Ice Beam",
+        "type": "Ice"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/articuno/moves/9",
+    "originalCardPath": "src/card-set/cards/articuno.png",
+    "uid": "144:standard"
+  },
+  {
+    "name": "Zapdos",
+    "dataName": "Zapdos",
+    "number": 145,
+    "selectedBy": "user",
+    "artId": "deck40_zapdos",
+    "artPath": "src/card-set/art/zapdos.png",
+    "cardPath": "src/card-set/cards-en/zapdos.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 90,
+      "Attack": 90,
+      "Defense": 85,
+      "Sp. Atk": 125,
+      "Sp. Def": 90,
+      "Speed": 100,
+      "Total": 580
+    },
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "generation": 1,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Drill Peck",
+        "type": "Flying"
+      },
+      "special": {
+        "name": "Thunderbolt",
+        "type": "Electric"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/zapdos/moves/9",
+    "originalCardPath": "src/card-set/cards/zapdos.png",
+    "uid": "145:standard"
+  },
+  {
+    "name": "Moltres",
+    "dataName": "Moltres",
+    "number": 146,
+    "selectedBy": "user",
+    "artId": "deck40_moltres",
+    "artPath": "src/card-set/art/moltres.png",
+    "cardPath": "src/card-set/cards-en/moltres.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 90,
+      "Attack": 100,
+      "Defense": 90,
+      "Sp. Atk": 125,
+      "Sp. Def": 85,
+      "Speed": 90,
+      "Total": 580
+    },
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "generation": 1,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Sky Attack",
+        "type": "Flying"
+      },
+      "special": {
+        "name": "Flamethrower",
+        "type": "Fire"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/moltres/moves/9",
+    "originalCardPath": "src/card-set/cards/moltres.png",
+    "uid": "146:standard"
+  },
+  {
+    "name": "Raikou",
+    "dataName": "Raikou",
+    "number": 243,
+    "selectedBy": "user",
+    "artId": "deck40_raikou",
+    "artPath": "src/card-set/art/raikou.png",
+    "cardPath": "src/card-set/cards-en/raikou.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 90,
+      "Attack": 85,
+      "Defense": 75,
+      "Sp. Atk": 115,
+      "Sp. Def": 100,
+      "Speed": 115,
+      "Total": 580
+    },
+    "types": [
+      "Electric"
+    ],
+    "generation": 2,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Thunder Fang",
+        "type": "Electric"
+      },
+      "special": {
+        "name": "Extrasensory",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/raikou/moves/9",
+    "originalCardPath": "src/card-set/cards/raikou.png",
+    "uid": "243:standard"
+  },
+  {
+    "name": "Entei",
+    "dataName": "Entei",
+    "number": 244,
+    "selectedBy": "user",
+    "artId": "deck40_entei",
+    "artPath": "src/card-set/art/entei.png",
+    "cardPath": "src/card-set/cards-en/entei.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 115,
+      "Attack": 115,
+      "Defense": 85,
+      "Sp. Atk": 90,
+      "Sp. Def": 75,
+      "Speed": 100,
+      "Total": 580
+    },
+    "types": [
+      "Fire"
+    ],
+    "generation": 2,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Sacred Fire",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Flamethrower",
+        "type": "Fire"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/entei/moves/9",
+    "originalCardPath": "src/card-set/cards/entei.png",
+    "uid": "244:standard"
+  },
+  {
+    "name": "Suicune",
+    "dataName": "Suicune",
+    "number": 245,
+    "selectedBy": "user",
+    "artId": "deck40_suicune",
+    "artPath": "src/card-set/art/suicune.png",
+    "cardPath": "src/card-set/cards-en/suicune.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 75,
+      "Defense": 115,
+      "Sp. Atk": 90,
+      "Sp. Def": 115,
+      "Speed": 85,
+      "Total": 580
+    },
+    "types": [
+      "Water"
+    ],
+    "generation": 2,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Ice Fang",
+        "type": "Ice"
+      },
+      "special": {
+        "name": "Hydro Pump",
+        "type": "Water"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/suicune/moves/9",
+    "originalCardPath": "src/card-set/cards/suicune.png",
+    "uid": "245:standard"
+  },
+  {
+    "name": "Darkrai",
+    "dataName": "Darkrai",
+    "number": 491,
+    "selectedBy": "user",
+    "artId": "deck40_darkrai",
+    "artPath": "src/card-set/art/darkrai.png",
+    "cardPath": "src/card-set/cards-en/darkrai.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 70,
+      "Attack": 90,
+      "Defense": 90,
+      "Sp. Atk": 135,
+      "Sp. Def": 90,
+      "Speed": 125,
+      "Total": 600
+    },
+    "types": [
+      "Dark"
+    ],
+    "generation": 4,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Sucker Punch",
+        "type": "Dark"
+      },
+      "special": {
+        "name": "Dark Pulse",
+        "type": "Dark"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/darkrai/moves/9",
+    "originalCardPath": "src/card-set/cards/darkrai.png",
+    "uid": "491:standard"
+  },
+  {
+    "name": "Latias",
+    "dataName": "Latias",
+    "number": 380,
+    "selectedBy": "assistant",
+    "artId": "deck40_latias",
+    "artPath": "src/card-set/art/latias.png",
+    "cardPath": "src/card-set/cards-en/latias.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 80,
+      "Defense": 90,
+      "Sp. Atk": 110,
+      "Sp. Def": 130,
+      "Speed": 110,
+      "Total": 600
+    },
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "generation": 3,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Mist Ball",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/latias/moves/9",
+    "originalCardPath": "src/card-set/cards/latias.png",
+    "uid": "380:standard"
+  },
+  {
+    "name": "Latios",
+    "dataName": "Latios",
+    "number": 381,
+    "selectedBy": "assistant",
+    "artId": "deck40_latios",
+    "artPath": "src/card-set/art/latios.png",
+    "cardPath": "src/card-set/cards-en/latios.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 90,
+      "Defense": 80,
+      "Sp. Atk": 130,
+      "Sp. Def": 110,
+      "Speed": 110,
+      "Total": 600
+    },
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "generation": 3,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Dragon Claw",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Luster Purge",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/latios/moves/9",
+    "originalCardPath": "src/card-set/cards/latios.png",
+    "uid": "381:standard"
+  },
+  {
+    "name": "Deoxys",
+    "dataName": "DeoxysNormal Forme",
+    "number": 386,
+    "selectedBy": "assistant",
+    "artId": "deck40_deoxys",
+    "artPath": "src/card-set/art/deoxys.png",
+    "cardPath": "src/card-set/cards-en/deoxys.png",
+    "form": "Normal",
+    "stats": {
+      "HP": 50,
+      "Attack": 150,
+      "Defense": 50,
+      "Sp. Atk": 150,
+      "Sp. Def": 50,
+      "Speed": 150,
+      "Total": 600
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 3,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psycho Boost",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/deoxys/moves/9",
+    "originalCardPath": "src/card-set/cards/deoxys.png",
+    "uid": "386:normal"
+  },
+  {
+    "name": "Yveltal",
+    "dataName": "Yveltal",
+    "number": 717,
+    "selectedBy": "assistant",
+    "artId": "deck40_yveltal",
+    "artPath": "src/card-set/art/yveltal.png",
+    "cardPath": "src/card-set/cards-en/yveltal.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 126,
+      "Attack": 131,
+      "Defense": 95,
+      "Sp. Atk": 131,
+      "Sp. Def": 98,
+      "Speed": 99,
+      "Total": 680
+    },
+    "types": [
+      "Dark",
+      "Flying"
+    ],
+    "generation": 6,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Sucker Punch",
+        "type": "Dark"
+      },
+      "special": {
+        "name": "Oblivion Wing",
+        "type": "Flying"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/yveltal/moves/8",
+    "originalCardPath": "src/card-set/cards/yveltal.png",
+    "uid": "717:standard"
+  },
+  {
+    "name": "Solgaleo",
+    "dataName": "Solgaleo",
+    "number": 791,
+    "selectedBy": "assistant",
+    "artId": "deck40_solgaleo",
+    "artPath": "src/card-set/art/solgaleo.png",
+    "cardPath": "src/card-set/cards-en/solgaleo.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 137,
+      "Attack": 137,
+      "Defense": 107,
+      "Sp. Atk": 113,
+      "Sp. Def": 89,
+      "Speed": 97,
+      "Total": 680
+    },
+    "types": [
+      "Psychic",
+      "Steel"
+    ],
+    "generation": 7,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Sunsteel Strike",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Solar Beam",
+        "type": "Grass"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/solgaleo/moves/9",
+    "originalCardPath": "src/card-set/cards/solgaleo.png",
+    "uid": "791:standard"
+  },
+  {
+    "name": "Necrozma",
+    "dataName": "Necrozma",
+    "number": 800,
+    "selectedBy": "assistant",
+    "artId": "deck40_necrozma",
+    "artPath": "src/card-set/art/necrozma.png",
+    "cardPath": "src/card-set/cards-en/necrozma.png",
+    "form": "Standard",
+    "stats": {
+      "HP": 97,
+      "Attack": 107,
+      "Defense": 101,
+      "Sp. Atk": 127,
+      "Sp. Def": 89,
+      "Speed": 79,
+      "Total": 600
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 7,
+    "status": "rendered",
+    "moves": {
+      "physical": {
+        "name": "Psycho Cut",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Power Gem",
+        "type": "Rock"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/necrozma/moves/9",
+    "originalCardPath": "src/card-set/cards/necrozma.png",
+    "uid": "800:standard"
+  },
+  {
+    "name": "Regirock",
+    "number": 377,
+    "dataName": "Regirock",
+    "selectedBy": "assistant",
+    "artId": "legend60_regirock_accurate",
+    "artPath": "src/card-set/art/regirock.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 100,
+      "Defense": 200,
+      "Sp. Atk": 50,
+      "Sp. Def": 100,
+      "Speed": 50,
+      "Total": 580
+    },
+    "types": [
+      "Rock"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/regirock/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "377:standard"
+  },
+  {
+    "name": "Regice",
+    "number": 378,
+    "dataName": "Regice",
+    "selectedBy": "assistant",
+    "artId": "legend60_regice_accurate",
+    "artPath": "src/card-set/art/regice.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 50,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 200,
+      "Speed": 50,
+      "Total": 580
+    },
+    "types": [
+      "Ice"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Ice Punch",
+        "type": "Ice"
+      },
+      "special": {
+        "name": "Ice Beam",
+        "type": "Ice"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/regice/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "378:standard"
+  },
+  {
+    "name": "Registeel",
+    "number": 379,
+    "dataName": "Registeel",
+    "selectedBy": "assistant",
+    "artId": "legend60_registeel_accurate",
+    "artPath": "src/card-set/art/registeel.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 75,
+      "Defense": 150,
+      "Sp. Atk": 75,
+      "Sp. Def": 150,
+      "Speed": 50,
+      "Total": 580
+    },
+    "types": [
+      "Steel"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Iron Head",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/registeel/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "379:standard"
+  },
+  {
+    "name": "Uxie",
+    "number": 480,
+    "dataName": "Uxie",
+    "selectedBy": "assistant",
+    "artId": "legend60_uxie_accurate",
+    "artPath": "src/card-set/art/uxie.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 75,
+      "Attack": 75,
+      "Defense": 130,
+      "Sp. Atk": 75,
+      "Sp. Def": 130,
+      "Speed": 95,
+      "Total": 580
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Extrasensory",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/uxie/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "480:standard"
+  },
+  {
+    "name": "Mesprit",
+    "number": 481,
+    "dataName": "Mesprit",
+    "selectedBy": "assistant",
+    "artId": "legend60_mesprit_accurate",
+    "artPath": "src/card-set/art/mesprit.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 105,
+      "Defense": 105,
+      "Sp. Atk": 105,
+      "Sp. Def": 105,
+      "Speed": 80,
+      "Total": 580
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/mesprit/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "481:standard"
+  },
+  {
+    "name": "Azelf",
+    "number": 482,
+    "dataName": "Azelf",
+    "selectedBy": "assistant",
+    "artId": "legend60_azelf_accurate",
+    "artPath": "src/card-set/art/azelf.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 75,
+      "Attack": 125,
+      "Defense": 70,
+      "Sp. Atk": 125,
+      "Sp. Def": 70,
+      "Speed": 115,
+      "Total": 580
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Flamethrower",
+        "type": "Fire"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/azelf/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "482:standard"
+  },
+  {
+    "name": "Heatran",
+    "number": 485,
+    "dataName": "Heatran",
+    "selectedBy": "assistant",
+    "artId": "legend60_heatran_accurate",
+    "artPath": "src/card-set/art/heatran.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 91,
+      "Attack": 90,
+      "Defense": 106,
+      "Sp. Atk": 130,
+      "Sp. Def": 106,
+      "Speed": 77,
+      "Total": 600
+    },
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Iron Head",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/heatran/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "485:standard"
+  },
+  {
+    "name": "Regigigas",
+    "number": 486,
+    "dataName": "Regigigas",
+    "selectedBy": "assistant",
+    "artId": "legend60_regigigas_accurate",
+    "artPath": "src/card-set/art/regigigas.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 110,
+      "Attack": 160,
+      "Defense": 110,
+      "Sp. Atk": 80,
+      "Sp. Def": 110,
+      "Speed": 100,
+      "Total": 670
+    },
+    "types": [
+      "Normal"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Thunderbolt",
+        "type": "Electric"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/regigigas/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "486:standard"
+  },
+  {
+    "name": "Cresselia",
+    "number": 488,
+    "dataName": "Cresselia",
+    "selectedBy": "assistant",
+    "artId": "legend60_cresselia",
+    "artPath": "src/card-set/art/cresselia.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 120,
+      "Attack": 70,
+      "Defense": 120,
+      "Sp. Atk": 75,
+      "Sp. Def": 130,
+      "Speed": 85,
+      "Total": 600
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/cresselia/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "488:standard"
+  },
+  {
+    "name": "Victini",
+    "number": 494,
+    "dataName": "Victini",
+    "selectedBy": "assistant",
+    "artId": "legend60_victini",
+    "artPath": "src/card-set/art/victini.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 100,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 100,
+      "Speed": 100,
+      "Total": 600
+    },
+    "types": [
+      "Psychic",
+      "Fire"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Flare Blitz",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/victini/moves/8",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "494:standard"
+  },
+  {
+    "name": "Cobalion",
+    "number": 638,
+    "dataName": "Cobalion",
+    "selectedBy": "assistant",
+    "artId": "legend60_cobalion",
+    "artPath": "src/card-set/art/cobalion.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 91,
+      "Attack": 90,
+      "Defense": 129,
+      "Sp. Atk": 90,
+      "Sp. Def": 72,
+      "Speed": 108,
+      "Total": 580
+    },
+    "types": [
+      "Steel",
+      "Fighting"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Sacred Sword",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/cobalion/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "638:standard"
+  },
+  {
+    "name": "Terrakion",
+    "number": 639,
+    "dataName": "Terrakion",
+    "selectedBy": "assistant",
+    "artId": "legend60_terrakion",
+    "artPath": "src/card-set/art/terrakion.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 91,
+      "Attack": 129,
+      "Defense": 90,
+      "Sp. Atk": 72,
+      "Sp. Def": 90,
+      "Speed": 108,
+      "Total": 580
+    },
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Sacred Sword",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/terrakion/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "639:standard"
+  },
+  {
+    "name": "Virizion",
+    "number": 640,
+    "dataName": "Virizion",
+    "selectedBy": "assistant",
+    "artId": "legend60_virizion",
+    "artPath": "src/card-set/art/virizion.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 91,
+      "Attack": 90,
+      "Defense": 72,
+      "Sp. Atk": 90,
+      "Sp. Def": 129,
+      "Speed": 108,
+      "Total": 580
+    },
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Sacred Sword",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Solar Beam",
+        "type": "Grass"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/virizion/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "640:standard"
+  },
+  {
+    "name": "Tornadus",
+    "number": 641,
+    "dataName": "TornadusIncarnate Forme",
+    "selectedBy": "assistant",
+    "artId": "legend60_tornadus",
+    "artPath": "src/card-set/art/tornadus.webp",
+    "form": "Incarnate Forme",
+    "stats": {
+      "HP": 79,
+      "Attack": 115,
+      "Defense": 70,
+      "Sp. Atk": 125,
+      "Sp. Def": 80,
+      "Speed": 111,
+      "Total": 580
+    },
+    "types": [
+      "Flying"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Air Slash",
+        "type": "Flying"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/tornadus/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "641:incarnate-forme"
+  },
+  {
+    "name": "Thundurus",
+    "number": 642,
+    "dataName": "ThundurusIncarnate Forme",
+    "selectedBy": "assistant",
+    "artId": "legend60_thundurus",
+    "artPath": "src/card-set/art/thundurus.webp",
+    "form": "Incarnate Forme",
+    "stats": {
+      "HP": 79,
+      "Attack": 115,
+      "Defense": 70,
+      "Sp. Atk": 125,
+      "Sp. Def": 80,
+      "Speed": 111,
+      "Total": 580
+    },
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Wild Charge",
+        "type": "Electric"
+      },
+      "special": {
+        "name": "Thunderbolt",
+        "type": "Electric"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/thundurus/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "642:incarnate-forme"
+  },
+  {
+    "name": "Landorus",
+    "number": 645,
+    "dataName": "LandorusIncarnate Forme",
+    "selectedBy": "assistant",
+    "artId": "legend60_landorus",
+    "artPath": "src/card-set/art/landorus.webp",
+    "form": "Incarnate Forme",
+    "stats": {
+      "HP": 89,
+      "Attack": 125,
+      "Defense": 90,
+      "Sp. Atk": 115,
+      "Sp. Def": 80,
+      "Speed": 101,
+      "Total": 600
+    },
+    "types": [
+      "Ground",
+      "Flying"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Outrage",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/landorus/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "645:incarnate-forme"
+  },
+  {
+    "name": "Diancie",
+    "number": 719,
+    "dataName": "Diancie",
+    "selectedBy": "assistant",
+    "artId": "legend60_diancie",
+    "artPath": "src/card-set/art/diancie.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 50,
+      "Attack": 100,
+      "Defense": 150,
+      "Sp. Atk": 100,
+      "Sp. Def": 150,
+      "Speed": 50,
+      "Total": 600
+    },
+    "types": [
+      "Rock",
+      "Fairy"
+    ],
+    "generation": 6,
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/diancie/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "719:standard"
+  },
+  {
+    "name": "Hoopa",
+    "number": 720,
+    "dataName": "HoopaHoopa Confined",
+    "selectedBy": "assistant",
+    "artId": "legend60_hoopa",
+    "artPath": "src/card-set/art/hoopa.webp",
+    "form": "Confined",
+    "stats": {
+      "HP": 80,
+      "Attack": 110,
+      "Defense": 60,
+      "Sp. Atk": 150,
+      "Sp. Def": 130,
+      "Speed": 70,
+      "Total": 600
+    },
+    "types": [
+      "Psychic",
+      "Ghost"
+    ],
+    "generation": 6,
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/hoopa/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "720:confined"
+  },
+  {
+    "name": "Genesect",
+    "number": 649,
+    "dataName": "Genesect",
+    "selectedBy": "assistant",
+    "artId": "legend60_genesect",
+    "artPath": "src/card-set/art/genesect.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 71,
+      "Attack": 120,
+      "Defense": 95,
+      "Sp. Atk": 120,
+      "Sp. Def": 95,
+      "Speed": 99,
+      "Total": 600
+    },
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "X-Scissor",
+        "type": "Bug"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/genesect/moves/8",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "649:standard"
+  },
+  {
+    "name": "Shaymin",
+    "number": 492,
+    "dataName": "ShayminLand Forme",
+    "selectedBy": "assistant",
+    "artId": "legend60_shaymin",
+    "artPath": "src/card-set/art/shaymin.webp",
+    "form": "Land Forme",
+    "stats": {
+      "HP": 100,
+      "Attack": 100,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 100,
+      "Speed": 100,
+      "Total": 600
+    },
+    "types": [
+      "Grass"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Seed Bomb",
+        "type": "Grass"
+      },
+      "special": {
+        "name": "Solar Beam",
+        "type": "Grass"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/shaymin/moves/9",
+    "status": "rendered",
+    "legendary": true,
+    "uid": "492:land-forme"
+  },
+  {
+    "name": "Mega Mewtwo X",
+    "number": 150,
+    "dataName": "MewtwoMega Mewtwo X",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_mewtwo_x",
+    "artPath": "src/card-set/art/mega_mewtwo_x.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 106,
+      "Attack": 190,
+      "Defense": 100,
+      "Sp. Atk": 154,
+      "Sp. Def": 100,
+      "Speed": 130,
+      "Total": 780
+    },
+    "types": [
+      "Psychic",
+      "Fighting"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Psycho Cut",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psystrike",
+        "type": "Psychic"
+      }
+    },
+    "legendary": true,
+    "uid": "150:mega_mewtwo_x",
+    "voiceKey": "mega_mewtwo_x",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Rayquaza",
+    "number": 384,
+    "dataName": "RayquazaMega Rayquaza",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_rayquaza",
+    "artPath": "src/card-set/art/mega_rayquaza.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 105,
+      "Attack": 180,
+      "Defense": 100,
+      "Sp. Atk": 180,
+      "Sp. Def": 100,
+      "Speed": 115,
+      "Total": 780
+    },
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Dragon Ascent",
+        "type": "Flying"
+      },
+      "special": {
+        "name": "Dragon Pulse",
+        "type": "Dragon"
+      }
+    },
+    "legendary": true,
+    "uid": "384:mega_rayquaza",
+    "voiceKey": "mega_rayquaza",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Latias",
+    "number": 380,
+    "dataName": "LatiasMega Latias",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_latias",
+    "artPath": "src/card-set/art/mega_latias.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 80,
+      "Attack": 100,
+      "Defense": 120,
+      "Sp. Atk": 140,
+      "Sp. Def": 150,
+      "Speed": 110,
+      "Total": 700
+    },
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Mist Ball",
+        "type": "Psychic"
+      }
+    },
+    "legendary": true,
+    "uid": "380:mega_latias",
+    "voiceKey": "mega_latias",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Venusaur",
+    "number": 3,
+    "dataName": "VenusaurMega Venusaur",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_venusaur",
+    "artPath": "src/card-set/art/mega_venusaur.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 80,
+      "Attack": 100,
+      "Defense": 123,
+      "Sp. Atk": 122,
+      "Sp. Def": 120,
+      "Speed": 80,
+      "Total": 625
+    },
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Seed Bomb",
+        "type": "Grass"
+      },
+      "special": {
+        "name": "Solar Beam",
+        "type": "Grass"
+      }
+    },
+    "legendary": false,
+    "uid": "3:mega_venusaur",
+    "voiceKey": "mega_venusaur",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Charizard X",
+    "number": 6,
+    "dataName": "CharizardMega Charizard X",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_charizard_x",
+    "artPath": "src/card-set/art/mega_charizard_x.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 78,
+      "Attack": 130,
+      "Defense": 111,
+      "Sp. Atk": 130,
+      "Sp. Def": 85,
+      "Speed": 100,
+      "Total": 634
+    },
+    "types": [
+      "Fire",
+      "Dragon"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Flare Blitz",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Dragon Pulse",
+        "type": "Dragon"
+      }
+    },
+    "legendary": false,
+    "uid": "6:mega_charizard_x",
+    "voiceKey": "mega_charizard_x",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Blastoise",
+    "number": 9,
+    "dataName": "BlastoiseMega Blastoise",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_blastoise",
+    "artPath": "src/card-set/art/mega_blastoise.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 79,
+      "Attack": 103,
+      "Defense": 120,
+      "Sp. Atk": 135,
+      "Sp. Def": 115,
+      "Speed": 78,
+      "Total": 630
+    },
+    "types": [
+      "Water"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Aqua Tail",
+        "type": "Water"
+      },
+      "special": {
+        "name": "Hydro Pump",
+        "type": "Water"
+      }
+    },
+    "legendary": false,
+    "uid": "9:mega_blastoise",
+    "voiceKey": "mega_blastoise",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Sceptile",
+    "number": 254,
+    "dataName": "SceptileMega Sceptile",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_sceptile",
+    "artPath": "src/card-set/art/mega_sceptile.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 70,
+      "Attack": 110,
+      "Defense": 75,
+      "Sp. Atk": 145,
+      "Sp. Def": 85,
+      "Speed": 145,
+      "Total": 630
+    },
+    "types": [
+      "Grass",
+      "Dragon"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Dragon Claw",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Dragon Pulse",
+        "type": "Dragon"
+      }
+    },
+    "legendary": false,
+    "uid": "254:mega_sceptile",
+    "voiceKey": "mega_sceptile",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Blaziken",
+    "number": 257,
+    "dataName": "BlazikenMega Blaziken",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_blaziken",
+    "artPath": "src/card-set/art/mega_blaziken.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 80,
+      "Attack": 160,
+      "Defense": 80,
+      "Sp. Atk": 130,
+      "Sp. Def": 80,
+      "Speed": 100,
+      "Total": 630
+    },
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Flare Blitz",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Flamethrower",
+        "type": "Fire"
+      }
+    },
+    "legendary": false,
+    "uid": "257:mega_blaziken",
+    "voiceKey": "mega_blaziken",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Swampert",
+    "number": 260,
+    "dataName": "SwampertMega Swampert",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_swampert",
+    "artPath": "src/card-set/art/mega_swampert.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 100,
+      "Attack": 150,
+      "Defense": 110,
+      "Sp. Atk": 95,
+      "Sp. Def": 110,
+      "Speed": 70,
+      "Total": 635
+    },
+    "types": [
+      "Water",
+      "Ground"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Aqua Tail",
+        "type": "Water"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "legendary": false,
+    "uid": "260:mega_swampert",
+    "voiceKey": "mega_swampert",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Beedrill",
+    "number": 15,
+    "dataName": "BeedrillMega Beedrill",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_beedrill",
+    "artPath": "src/card-set/art/mega_beedrill.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 65,
+      "Attack": 150,
+      "Defense": 40,
+      "Sp. Atk": 15,
+      "Sp. Def": 80,
+      "Speed": 145,
+      "Total": 495
+    },
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "X-Scissor",
+        "type": "Bug"
+      },
+      "special": {
+        "name": "Sludge Bomb",
+        "type": "Poison"
+      }
+    },
+    "legendary": false,
+    "uid": "15:mega_beedrill",
+    "voiceKey": "mega_beedrill",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Gengar",
+    "number": 94,
+    "dataName": "GengarMega Gengar",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_gengar",
+    "artPath": "src/card-set/art/mega_gengar.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 60,
+      "Attack": 65,
+      "Defense": 80,
+      "Sp. Atk": 170,
+      "Sp. Def": 95,
+      "Speed": 130,
+      "Total": 600
+    },
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Sucker Punch",
+        "type": "Dark"
+      },
+      "special": {
+        "name": "Dark Pulse",
+        "type": "Dark"
+      }
+    },
+    "legendary": false,
+    "uid": "94:mega_gengar",
+    "voiceKey": "mega_gengar",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Manectric",
+    "number": 310,
+    "dataName": "ManectricMega Manectric",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_manectric",
+    "artPath": "src/card-set/art/mega_manectric.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 70,
+      "Attack": 75,
+      "Defense": 80,
+      "Sp. Atk": 135,
+      "Sp. Def": 80,
+      "Speed": 135,
+      "Total": 575
+    },
+    "types": [
+      "Electric"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Wild Charge",
+        "type": "Electric"
+      },
+      "special": {
+        "name": "Thunderbolt",
+        "type": "Electric"
+      }
+    },
+    "legendary": false,
+    "uid": "310:mega_manectric",
+    "voiceKey": "mega_manectric",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Lucario",
+    "number": 448,
+    "dataName": "LucarioMega Lucario",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_lucario",
+    "artPath": "src/card-set/art/mega_lucario.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 70,
+      "Attack": 145,
+      "Defense": 88,
+      "Sp. Atk": 140,
+      "Sp. Def": 70,
+      "Speed": 112,
+      "Total": 625
+    },
+    "types": [
+      "Fighting",
+      "Steel"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Close Combat",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Aura Sphere",
+        "type": "Fighting"
+      }
+    },
+    "legendary": false,
+    "uid": "448:mega_lucario",
+    "voiceKey": "mega_lucario",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Steelix",
+    "number": 208,
+    "dataName": "SteelixMega Steelix",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_steelix",
+    "artPath": "src/card-set/art/mega_steelix.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 75,
+      "Attack": 125,
+      "Defense": 230,
+      "Sp. Atk": 55,
+      "Sp. Def": 95,
+      "Speed": 30,
+      "Total": 610
+    },
+    "types": [
+      "Steel",
+      "Ground"
+    ],
+    "generation": 2,
+    "moves": {
+      "physical": {
+        "name": "Iron Tail",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "legendary": false,
+    "uid": "208:mega_steelix",
+    "voiceKey": "mega_steelix",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Scizor",
+    "number": 212,
+    "dataName": "ScizorMega Scizor",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_scizor",
+    "artPath": "src/card-set/art/mega_scizor.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 70,
+      "Attack": 150,
+      "Defense": 140,
+      "Sp. Atk": 65,
+      "Sp. Def": 100,
+      "Speed": 75,
+      "Total": 600
+    },
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "generation": 2,
+    "moves": {
+      "physical": {
+        "name": "X-Scissor",
+        "type": "Bug"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "legendary": false,
+    "uid": "212:mega_scizor",
+    "voiceKey": "mega_scizor",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Metagross",
+    "number": 376,
+    "dataName": "MetagrossMega Metagross",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_metagross",
+    "artPath": "src/card-set/art/mega_metagross.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 80,
+      "Attack": 145,
+      "Defense": 150,
+      "Sp. Atk": 105,
+      "Sp. Def": 110,
+      "Speed": 110,
+      "Total": 700
+    },
+    "types": [
+      "Steel",
+      "Psychic"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "legendary": false,
+    "uid": "376:mega_metagross",
+    "voiceKey": "mega_metagross",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Gyarados",
+    "number": 130,
+    "dataName": "GyaradosMega Gyarados",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_gyarados",
+    "artPath": "src/card-set/art/mega_gyarados.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 95,
+      "Attack": 155,
+      "Defense": 109,
+      "Sp. Atk": 70,
+      "Sp. Def": 130,
+      "Speed": 81,
+      "Total": 640
+    },
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Aqua Tail",
+        "type": "Water"
+      },
+      "special": {
+        "name": "Hydro Pump",
+        "type": "Water"
+      }
+    },
+    "legendary": false,
+    "uid": "130:mega_gyarados",
+    "voiceKey": "mega_gyarados",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Tyranitar",
+    "number": 248,
+    "dataName": "TyranitarMega Tyranitar",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_tyranitar",
+    "artPath": "src/card-set/art/mega_tyranitar.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 100,
+      "Attack": 164,
+      "Defense": 150,
+      "Sp. Atk": 95,
+      "Sp. Def": 120,
+      "Speed": 71,
+      "Total": 700
+    },
+    "types": [
+      "Rock",
+      "Dark"
+    ],
+    "generation": 2,
+    "moves": {
+      "physical": {
+        "name": "Ice Fang",
+        "type": "Ice"
+      },
+      "special": {
+        "name": "Dark Pulse",
+        "type": "Dark"
+      }
+    },
+    "legendary": false,
+    "uid": "248:mega_tyranitar",
+    "voiceKey": "mega_tyranitar",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Gardevoir",
+    "number": 282,
+    "dataName": "GardevoirMega Gardevoir",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_gardevoir",
+    "artPath": "src/card-set/art/mega_gardevoir.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 68,
+      "Attack": 85,
+      "Defense": 65,
+      "Sp. Atk": 165,
+      "Sp. Def": 135,
+      "Speed": 100,
+      "Total": 618
+    },
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "legendary": false,
+    "uid": "282:mega_gardevoir",
+    "voiceKey": "mega_gardevoir",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Abomasnow",
+    "number": 460,
+    "dataName": "AbomasnowMega Abomasnow",
+    "selectedBy": "user",
+    "artId": "rift_film_mega_abomasnow",
+    "artPath": "src/card-set/art/mega_abomasnow.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 90,
+      "Attack": 132,
+      "Defense": 105,
+      "Sp. Atk": 132,
+      "Sp. Def": 105,
+      "Speed": 30,
+      "Total": 594
+    },
+    "types": [
+      "Grass",
+      "Ice"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Ice Punch",
+        "type": "Ice"
+      },
+      "special": {
+        "name": "Ice Beam",
+        "type": "Ice"
+      }
+    },
+    "legendary": false,
+    "uid": "460:mega_abomasnow",
+    "voiceKey": "mega_abomasnow",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Pidgeot",
+    "number": 18,
+    "dataName": "PidgeotMega Pidgeot",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_pidgeot",
+    "artPath": "src/card-set/art/mega_pidgeot.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 83,
+      "Attack": 80,
+      "Defense": 80,
+      "Sp. Atk": 135,
+      "Sp. Def": 80,
+      "Speed": 121,
+      "Total": 579
+    },
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Sky Attack",
+        "type": "Flying"
+      },
+      "special": {
+        "name": "Air Slash",
+        "type": "Flying"
+      }
+    },
+    "legendary": false,
+    "uid": "18:mega_pidgeot",
+    "voiceKey": "mega_pidgeot",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Alakazam",
+    "number": 65,
+    "dataName": "AlakazamMega Alakazam",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_alakazam",
+    "artPath": "src/card-set/art/mega_alakazam.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 55,
+      "Attack": 50,
+      "Defense": 65,
+      "Sp. Atk": 175,
+      "Sp. Def": 95,
+      "Speed": 150,
+      "Total": 590
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Psycho Cut",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "legendary": false,
+    "uid": "65:mega_alakazam",
+    "voiceKey": "mega_alakazam",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Slowbro",
+    "number": 80,
+    "dataName": "SlowbroMega Slowbro",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_slowbro",
+    "artPath": "src/card-set/art/mega_slowbro.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 95,
+      "Attack": 75,
+      "Defense": 180,
+      "Sp. Atk": 130,
+      "Sp. Def": 80,
+      "Speed": 30,
+      "Total": 590
+    },
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Aqua Tail",
+        "type": "Water"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "legendary": false,
+    "uid": "80:mega_slowbro",
+    "voiceKey": "mega_slowbro",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Kangaskhan",
+    "number": 115,
+    "dataName": "KangaskhanMega Kangaskhan",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_kangaskhan",
+    "artPath": "src/card-set/art/mega_kangaskhan.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 105,
+      "Attack": 125,
+      "Defense": 100,
+      "Sp. Atk": 60,
+      "Sp. Def": 100,
+      "Speed": 100,
+      "Total": 590
+    },
+    "types": [
+      "Normal"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Ice Beam",
+        "type": "Ice"
+      }
+    },
+    "legendary": false,
+    "uid": "115:mega_kangaskhan",
+    "voiceKey": "mega_kangaskhan",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Pinsir",
+    "number": 127,
+    "dataName": "PinsirMega Pinsir",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_pinsir",
+    "artPath": "src/card-set/art/mega_pinsir.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 65,
+      "Attack": 155,
+      "Defense": 120,
+      "Sp. Atk": 65,
+      "Sp. Def": 90,
+      "Speed": 105,
+      "Total": 600
+    },
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "X-Scissor",
+        "type": "Bug"
+      },
+      "special": {
+        "name": "Hyper Beam",
+        "type": "Normal"
+      }
+    },
+    "legendary": false,
+    "uid": "127:mega_pinsir",
+    "voiceKey": "mega_pinsir",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Aerodactyl",
+    "number": 142,
+    "dataName": "AerodactylMega Aerodactyl",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_aerodactyl",
+    "artPath": "src/card-set/art/mega_aerodactyl.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 80,
+      "Attack": 135,
+      "Defense": 85,
+      "Sp. Atk": 70,
+      "Sp. Def": 95,
+      "Speed": 150,
+      "Total": 615
+    },
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Iron Head",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "legendary": false,
+    "uid": "142:mega_aerodactyl",
+    "voiceKey": "mega_aerodactyl",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Ampharos",
+    "number": 181,
+    "dataName": "AmpharosMega Ampharos",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_ampharos",
+    "artPath": "src/card-set/art/mega_ampharos.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 90,
+      "Attack": 95,
+      "Defense": 105,
+      "Sp. Atk": 165,
+      "Sp. Def": 110,
+      "Speed": 45,
+      "Total": 610
+    },
+    "types": [
+      "Electric",
+      "Dragon"
+    ],
+    "generation": 2,
+    "moves": {
+      "physical": {
+        "name": "Thunder Punch",
+        "type": "Electric"
+      },
+      "special": {
+        "name": "Dragon Pulse",
+        "type": "Dragon"
+      }
+    },
+    "legendary": false,
+    "uid": "181:mega_ampharos",
+    "voiceKey": "mega_ampharos",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Heracross",
+    "number": 214,
+    "dataName": "HeracrossMega Heracross",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_heracross",
+    "artPath": "src/card-set/art/mega_heracross.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 80,
+      "Attack": 185,
+      "Defense": 115,
+      "Sp. Atk": 40,
+      "Sp. Def": 105,
+      "Speed": 75,
+      "Total": 600
+    },
+    "types": [
+      "Bug",
+      "Fighting"
+    ],
+    "generation": 2,
+    "moves": {
+      "physical": {
+        "name": "Close Combat",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Focus Blast",
+        "type": "Fighting"
+      }
+    },
+    "legendary": false,
+    "uid": "214:mega_heracross",
+    "voiceKey": "mega_heracross",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Houndoom",
+    "number": 229,
+    "dataName": "HoundoomMega Houndoom",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_houndoom",
+    "artPath": "src/card-set/art/mega_houndoom.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 75,
+      "Attack": 90,
+      "Defense": 90,
+      "Sp. Atk": 140,
+      "Sp. Def": 90,
+      "Speed": 115,
+      "Total": 600
+    },
+    "types": [
+      "Dark",
+      "Fire"
+    ],
+    "generation": 2,
+    "moves": {
+      "physical": {
+        "name": "Fire Fang",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Flamethrower",
+        "type": "Fire"
+      }
+    },
+    "legendary": false,
+    "uid": "229:mega_houndoom",
+    "voiceKey": "mega_houndoom",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Sableye",
+    "number": 302,
+    "dataName": "SableyeMega Sableye",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_sableye",
+    "artPath": "src/card-set/art/mega_sableye.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 50,
+      "Attack": 85,
+      "Defense": 125,
+      "Sp. Atk": 85,
+      "Sp. Def": 115,
+      "Speed": 20,
+      "Total": 480
+    },
+    "types": [
+      "Dark",
+      "Ghost"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Sucker Punch",
+        "type": "Dark"
+      },
+      "special": {
+        "name": "Dark Pulse",
+        "type": "Dark"
+      }
+    },
+    "legendary": false,
+    "uid": "302:mega_sableye",
+    "voiceKey": "mega_sableye",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Mawile",
+    "number": 303,
+    "dataName": "MawileMega Mawile",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_mawile",
+    "artPath": "src/card-set/art/mega_mawile.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 50,
+      "Attack": 105,
+      "Defense": 125,
+      "Sp. Atk": 55,
+      "Sp. Def": 95,
+      "Speed": 50,
+      "Total": 480
+    },
+    "types": [
+      "Steel",
+      "Fairy"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Iron Head",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "legendary": false,
+    "uid": "303:mega_mawile",
+    "voiceKey": "mega_mawile",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Aggron",
+    "number": 306,
+    "dataName": "AggronMega Aggron",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_aggron",
+    "artPath": "src/card-set/art/mega_aggron.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 70,
+      "Attack": 140,
+      "Defense": 230,
+      "Sp. Atk": 60,
+      "Sp. Def": 80,
+      "Speed": 50,
+      "Total": 630
+    },
+    "types": [
+      "Steel"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Iron Tail",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "legendary": false,
+    "uid": "306:mega_aggron",
+    "voiceKey": "mega_aggron",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Altaria",
+    "number": 334,
+    "dataName": "AltariaMega Altaria",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_altaria",
+    "artPath": "src/card-set/art/mega_altaria.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 75,
+      "Attack": 110,
+      "Defense": 110,
+      "Sp. Atk": 110,
+      "Sp. Def": 105,
+      "Speed": 80,
+      "Total": 590
+    },
+    "types": [
+      "Dragon",
+      "Fairy"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Dragon Rush",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "legendary": false,
+    "uid": "334:mega_altaria",
+    "voiceKey": "mega_altaria",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Absol",
+    "number": 359,
+    "dataName": "AbsolMega Absol",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_absol",
+    "artPath": "src/card-set/art/mega_absol.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 65,
+      "Attack": 150,
+      "Defense": 60,
+      "Sp. Atk": 115,
+      "Sp. Def": 60,
+      "Speed": 115,
+      "Total": 565
+    },
+    "types": [
+      "Dark"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Sucker Punch",
+        "type": "Dark"
+      },
+      "special": {
+        "name": "Dark Pulse",
+        "type": "Dark"
+      }
+    },
+    "legendary": false,
+    "uid": "359:mega_absol",
+    "voiceKey": "mega_absol",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Salamence",
+    "number": 373,
+    "dataName": "SalamenceMega Salamence",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_salamence",
+    "artPath": "src/card-set/art/mega_salamence.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 95,
+      "Attack": 145,
+      "Defense": 130,
+      "Sp. Atk": 120,
+      "Sp. Def": 90,
+      "Speed": 120,
+      "Total": 700
+    },
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Dragon Claw",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Dragon Pulse",
+        "type": "Dragon"
+      }
+    },
+    "legendary": false,
+    "uid": "373:mega_salamence",
+    "voiceKey": "mega_salamence",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Lopunny",
+    "number": 428,
+    "dataName": "LopunnyMega Lopunny",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_lopunny",
+    "artPath": "src/card-set/art/mega_lopunny.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 65,
+      "Attack": 136,
+      "Defense": 94,
+      "Sp. Atk": 54,
+      "Sp. Def": 96,
+      "Speed": 135,
+      "Total": 580
+    },
+    "types": [
+      "Normal",
+      "Fighting"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Close Combat",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Focus Blast",
+        "type": "Fighting"
+      }
+    },
+    "legendary": false,
+    "uid": "428:mega_lopunny",
+    "voiceKey": "mega_lopunny",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Garchomp",
+    "number": 445,
+    "dataName": "GarchompMega Garchomp",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_garchomp",
+    "artPath": "src/card-set/art/mega_garchomp.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 108,
+      "Attack": 170,
+      "Defense": 115,
+      "Sp. Atk": 120,
+      "Sp. Def": 95,
+      "Speed": 92,
+      "Total": 700
+    },
+    "types": [
+      "Dragon",
+      "Ground"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Dragon Claw",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "legendary": false,
+    "uid": "445:mega_garchomp",
+    "voiceKey": "mega_garchomp",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Gallade",
+    "number": 475,
+    "dataName": "GalladeMega Gallade",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_gallade",
+    "artPath": "src/card-set/art/mega_gallade.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 68,
+      "Attack": 165,
+      "Defense": 95,
+      "Sp. Atk": 65,
+      "Sp. Def": 115,
+      "Speed": 110,
+      "Total": 618
+    },
+    "types": [
+      "Psychic",
+      "Fighting"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Psycho Cut",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "legendary": false,
+    "uid": "475:mega_gallade",
+    "voiceKey": "mega_gallade",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Latios",
+    "number": 381,
+    "dataName": "LatiosMega Latios",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_latios",
+    "artPath": "src/card-set/art/mega_latios.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 80,
+      "Attack": 130,
+      "Defense": 100,
+      "Sp. Atk": 160,
+      "Sp. Def": 120,
+      "Speed": 110,
+      "Total": 700
+    },
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Luster Purge",
+        "type": "Psychic"
+      }
+    },
+    "legendary": true,
+    "uid": "381:mega_latios",
+    "voiceKey": "mega_latios",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Diancie",
+    "number": 719,
+    "dataName": "DiancieMega Diancie",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_diancie",
+    "artPath": "src/card-set/art/mega_diancie.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 50,
+      "Attack": 160,
+      "Defense": 110,
+      "Sp. Atk": 160,
+      "Sp. Def": 110,
+      "Speed": 110,
+      "Total": 700
+    },
+    "types": [
+      "Rock",
+      "Fairy"
+    ],
+    "generation": 6,
+    "moves": {
+      "physical": {
+        "name": "Diamond Storm",
+        "type": "Rock"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "legendary": true,
+    "uid": "719:mega_diancie",
+    "voiceKey": "mega_diancie",
+    "status": "rendered"
+  },
+  {
+    "name": "Eternamax Eternatus",
+    "number": 890,
+    "dataName": "EternatusEternamax",
+    "selectedBy": "assistant",
+    "artId": "rift_form_eternamax_eternatus",
+    "artPath": "src/card-set/art/form_eternamax_eternatus.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 255,
+      "Attack": 115,
+      "Defense": 250,
+      "Sp. Atk": 125,
+      "Sp. Def": 250,
+      "Speed": 130,
+      "Total": 1125
+    },
+    "types": [
+      "Poison",
+      "Dragon"
+    ],
+    "generation": 8,
+    "moves": {
+      "physical": {
+        "name": "Dragon Tail",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Sludge Bomb",
+        "type": "Poison"
+      }
+    },
+    "legendary": true,
+    "uid": "890:form_eternamax_eternatus",
+    "voiceKey": "form_eternamax_eternatus",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Mewtwo Y",
+    "number": 150,
+    "dataName": "MewtwoMega Mewtwo Y",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_mewtwo_y",
+    "artPath": "src/card-set/art/form_mega_mewtwo_y.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 106,
+      "Attack": 150,
+      "Defense": 70,
+      "Sp. Atk": 194,
+      "Sp. Def": 120,
+      "Speed": 140,
+      "Total": 780
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Psycho Cut",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psystrike",
+        "type": "Psychic"
+      }
+    },
+    "legendary": true,
+    "uid": "150:form_mega_mewtwo_y",
+    "voiceKey": "form_mega_mewtwo_y",
+    "status": "rendered"
+  },
+  {
+    "name": "Primal Kyogre",
+    "number": 382,
+    "dataName": "KyogrePrimal Kyogre",
+    "selectedBy": "assistant",
+    "artId": "rift_form_primal_kyogre",
+    "artPath": "src/card-set/art/form_primal_kyogre.webp",
+    "form": "Primal Reversion",
+    "stats": {
+      "HP": 100,
+      "Attack": 150,
+      "Defense": 90,
+      "Sp. Atk": 180,
+      "Sp. Def": 160,
+      "Speed": 90,
+      "Total": 770
+    },
+    "types": [
+      "Water"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Aqua Tail",
+        "type": "Water"
+      },
+      "special": {
+        "name": "Origin Pulse",
+        "type": "Water"
+      }
+    },
+    "legendary": true,
+    "uid": "382:form_primal_kyogre",
+    "voiceKey": "form_primal_kyogre",
+    "status": "rendered"
+  },
+  {
+    "name": "Primal Groudon",
+    "number": 383,
+    "dataName": "GroudonPrimal Groudon",
+    "selectedBy": "assistant",
+    "artId": "rift_form_primal_groudon",
+    "artPath": "src/card-set/art/form_primal_groudon.webp",
+    "form": "Primal Reversion",
+    "stats": {
+      "HP": 100,
+      "Attack": 180,
+      "Defense": 160,
+      "Sp. Atk": 150,
+      "Sp. Def": 90,
+      "Speed": 90,
+      "Total": 770
+    },
+    "types": [
+      "Ground",
+      "Fire"
+    ],
+    "generation": 3,
+    "moves": {
+      "physical": {
+        "name": "Precipice Blades",
+        "type": "Ground"
+      },
+      "special": {
+        "name": "Flamethrower",
+        "type": "Fire"
+      }
+    },
+    "legendary": true,
+    "uid": "383:form_primal_groudon",
+    "voiceKey": "form_primal_groudon",
+    "status": "rendered"
+  },
+  {
+    "name": "Ultra Necrozma",
+    "number": 800,
+    "dataName": "NecrozmaUltra Necrozma",
+    "selectedBy": "assistant",
+    "artId": "rift_form_ultra_necrozma",
+    "artPath": "src/card-set/art/form_ultra_necrozma.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 97,
+      "Attack": 167,
+      "Defense": 97,
+      "Sp. Atk": 167,
+      "Sp. Def": 97,
+      "Speed": 129,
+      "Total": 754
+    },
+    "types": [
+      "Psychic",
+      "Dragon"
+    ],
+    "generation": 7,
+    "moves": {
+      "physical": {
+        "name": "Psycho Cut",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Photon Geyser",
+        "type": "Psychic"
+      }
+    },
+    "legendary": true,
+    "uid": "800:form_ultra_necrozma",
+    "voiceKey": "form_ultra_necrozma",
+    "status": "rendered"
+  },
+  {
+    "name": "Black Kyurem",
+    "number": 646,
+    "dataName": "KyuremBlack Kyurem",
+    "selectedBy": "assistant",
+    "artId": "rift_form_black_kyurem",
+    "artPath": "src/card-set/art/form_black_kyurem.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 125,
+      "Attack": 170,
+      "Defense": 100,
+      "Sp. Atk": 120,
+      "Sp. Def": 90,
+      "Speed": 95,
+      "Total": 700
+    },
+    "types": [
+      "Dragon",
+      "Ice"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Freeze Shock",
+        "type": "Ice"
+      },
+      "special": {
+        "name": "Ice Beam",
+        "type": "Ice"
+      }
+    },
+    "legendary": true,
+    "uid": "646:form_black_kyurem",
+    "voiceKey": "form_black_kyurem",
+    "status": "rendered"
+  },
+  {
+    "name": "White Kyurem",
+    "number": 646,
+    "dataName": "KyuremWhite Kyurem",
+    "selectedBy": "assistant",
+    "artId": "rift_form_white_kyurem",
+    "artPath": "src/card-set/art/form_white_kyurem.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 125,
+      "Attack": 120,
+      "Defense": 90,
+      "Sp. Atk": 170,
+      "Sp. Def": 100,
+      "Speed": 95,
+      "Total": 700
+    },
+    "types": [
+      "Dragon",
+      "Ice"
+    ],
+    "generation": 5,
+    "moves": {
+      "physical": {
+        "name": "Dragon Claw",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Ice Burn",
+        "type": "Ice"
+      }
+    },
+    "legendary": true,
+    "uid": "646:form_white_kyurem",
+    "voiceKey": "form_white_kyurem",
+    "status": "rendered"
+  },
+  {
+    "name": "Crowned Sword Zacian",
+    "number": 888,
+    "dataName": "ZacianCrowned Sword",
+    "selectedBy": "assistant",
+    "artId": "rift_form_crowned_sword_zacian",
+    "artPath": "src/card-set/art/form_crowned_sword_zacian.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 92,
+      "Attack": 150,
+      "Defense": 115,
+      "Sp. Atk": 80,
+      "Sp. Def": 115,
+      "Speed": 148,
+      "Total": 700
+    },
+    "types": [
+      "Fairy",
+      "Steel"
+    ],
+    "generation": 8,
+    "moves": {
+      "physical": {
+        "name": "Behemoth Blade",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "legendary": true,
+    "uid": "888:form_crowned_sword_zacian",
+    "voiceKey": "form_crowned_sword_zacian",
+    "status": "rendered"
+  },
+  {
+    "name": "Crowned Shield Zamazenta",
+    "number": 889,
+    "dataName": "ZamazentaCrowned Shield",
+    "selectedBy": "assistant",
+    "artId": "rift_form_crowned_shield_zamazenta",
+    "artPath": "src/card-set/art/form_crowned_shield_zamazenta.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 92,
+      "Attack": 120,
+      "Defense": 140,
+      "Sp. Atk": 80,
+      "Sp. Def": 140,
+      "Speed": 128,
+      "Total": 700
+    },
+    "types": [
+      "Fighting",
+      "Steel"
+    ],
+    "generation": 8,
+    "moves": {
+      "physical": {
+        "name": "Behemoth Bash",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "legendary": true,
+    "uid": "889:form_crowned_shield_zamazenta",
+    "voiceKey": "form_crowned_shield_zamazenta",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Baxcalibur",
+    "number": 998,
+    "dataName": "BaxcaliburMega Baxcalibur",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_baxcalibur",
+    "artPath": "src/card-set/art/form_mega_baxcalibur.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 115,
+      "Attack": 175,
+      "Defense": 117,
+      "Sp. Atk": 105,
+      "Sp. Def": 101,
+      "Speed": 87,
+      "Total": 700
+    },
+    "types": [
+      "Dragon",
+      "Ice"
+    ],
+    "generation": 9,
+    "moves": {
+      "physical": {
+        "name": "Glaive Rush",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Ice Beam",
+        "type": "Ice"
+      }
+    },
+    "legendary": false,
+    "uid": "998:form_mega_baxcalibur",
+    "voiceKey": "form_mega_baxcalibur",
+    "status": "rendered"
+  },
+  {
+    "name": "Stellar Form Terapagos",
+    "number": 1024,
+    "dataName": "TerapagosStellar Form",
+    "selectedBy": "assistant",
+    "artId": "rift_form_stellar_form_terapagos",
+    "artPath": "src/card-set/art/form_stellar_form_terapagos.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 160,
+      "Attack": 105,
+      "Defense": 110,
+      "Sp. Atk": 130,
+      "Sp. Def": 110,
+      "Speed": 85,
+      "Total": 700
+    },
+    "types": [
+      "Normal"
+    ],
+    "generation": 9,
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Tera Starstorm",
+        "type": "Normal"
+      }
+    },
+    "legendary": true,
+    "uid": "1024:form_stellar_form_terapagos",
+    "voiceKey": "form_stellar_form_terapagos",
+    "status": "rendered"
+  },
+  {
+    "name": "Origin Forme Giratina",
+    "number": 487,
+    "dataName": "GiratinaOrigin Forme",
+    "selectedBy": "assistant",
+    "artId": "rift_form_origin_forme_giratina",
+    "artPath": "src/card-set/art/form_origin_forme_giratina.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 150,
+      "Attack": 120,
+      "Defense": 100,
+      "Sp. Atk": 120,
+      "Sp. Def": 100,
+      "Speed": 90,
+      "Total": 680
+    },
+    "types": [
+      "Ghost",
+      "Dragon"
+    ],
+    "generation": 4,
+    "moves": {
+      "physical": {
+        "name": "Shadow Force",
+        "type": "Ghost"
+      },
+      "special": {
+        "name": "Aura Sphere",
+        "type": "Fighting"
+      }
+    },
+    "legendary": true,
+    "uid": "487:form_origin_forme_giratina",
+    "voiceKey": "form_origin_forme_giratina",
+    "status": "rendered"
+  },
+  {
+    "name": "Hoopa Unbound",
+    "number": 720,
+    "dataName": "HoopaHoopa Unbound",
+    "selectedBy": "assistant",
+    "artId": "rift_form_hoopa_unbound",
+    "artPath": "src/card-set/art/form_hoopa_unbound.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 80,
+      "Attack": 160,
+      "Defense": 60,
+      "Sp. Atk": 170,
+      "Sp. Def": 130,
+      "Speed": 80,
+      "Total": 680
+    },
+    "types": [
+      "Psychic",
+      "Dark"
+    ],
+    "generation": 6,
+    "moves": {
+      "physical": {
+        "name": "Hyperspace Fury",
+        "type": "Dark"
+      },
+      "special": {
+        "name": "Dark Pulse",
+        "type": "Dark"
+      }
+    },
+    "legendary": true,
+    "uid": "720:form_hoopa_unbound",
+    "voiceKey": "form_hoopa_unbound",
+    "status": "rendered"
+  },
+  {
+    "name": "Dusk Mane Necrozma",
+    "number": 800,
+    "dataName": "NecrozmaDusk Mane Necrozma",
+    "selectedBy": "assistant",
+    "artId": "rift_form_dusk_mane_necrozma",
+    "artPath": "src/card-set/art/form_dusk_mane_necrozma.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 97,
+      "Attack": 157,
+      "Defense": 127,
+      "Sp. Atk": 113,
+      "Sp. Def": 109,
+      "Speed": 77,
+      "Total": 680
+    },
+    "types": [
+      "Psychic",
+      "Steel"
+    ],
+    "generation": 7,
+    "moves": {
+      "physical": {
+        "name": "Sunsteel Strike",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Power Gem",
+        "type": "Rock"
+      }
+    },
+    "legendary": true,
+    "uid": "800:form_dusk_mane_necrozma",
+    "voiceKey": "form_dusk_mane_necrozma",
+    "status": "rendered"
+  },
+  {
+    "name": "Dawn Wings Necrozma",
+    "number": 800,
+    "dataName": "NecrozmaDawn Wings Necrozma",
+    "selectedBy": "assistant",
+    "artId": "rift_form_dawn_wings_necrozma",
+    "artPath": "src/card-set/art/form_dawn_wings_necrozma.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 97,
+      "Attack": 113,
+      "Defense": 109,
+      "Sp. Atk": 157,
+      "Sp. Def": 127,
+      "Speed": 77,
+      "Total": 680
+    },
+    "types": [
+      "Psychic",
+      "Ghost"
+    ],
+    "generation": 7,
+    "moves": {
+      "physical": {
+        "name": "Psycho Cut",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Moongeist Beam",
+        "type": "Ghost"
+      }
+    },
+    "legendary": true,
+    "uid": "800:form_dawn_wings_necrozma",
+    "voiceKey": "form_dawn_wings_necrozma",
+    "status": "rendered"
+  },
+  {
+    "name": "Ice Rider Calyrex",
+    "number": 898,
+    "dataName": "CalyrexIce Rider",
+    "selectedBy": "assistant",
+    "artId": "rift_form_ice_rider_calyrex",
+    "artPath": "src/card-set/art/form_ice_rider_calyrex.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 100,
+      "Attack": 165,
+      "Defense": 150,
+      "Sp. Atk": 85,
+      "Sp. Def": 130,
+      "Speed": 50,
+      "Total": 680
+    },
+    "types": [
+      "Psychic",
+      "Ice"
+    ],
+    "generation": 8,
+    "moves": {
+      "physical": {
+        "name": "Glacial Lance",
+        "type": "Ice"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "legendary": true,
+    "uid": "898:form_ice_rider_calyrex",
+    "voiceKey": "form_ice_rider_calyrex",
+    "status": "rendered"
+  },
+  {
+    "name": "Shadow Rider Calyrex",
+    "number": 898,
+    "dataName": "CalyrexShadow Rider",
+    "selectedBy": "assistant",
+    "artId": "rift_form_shadow_rider_calyrex",
+    "artPath": "src/card-set/art/form_shadow_rider_calyrex.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 100,
+      "Attack": 85,
+      "Defense": 80,
+      "Sp. Atk": 165,
+      "Sp. Def": 100,
+      "Speed": 150,
+      "Total": 680
+    },
+    "types": [
+      "Psychic",
+      "Ghost"
+    ],
+    "generation": 8,
+    "moves": {
+      "physical": {
+        "name": "Seed Bomb",
+        "type": "Grass"
+      },
+      "special": {
+        "name": "Astral Barrage",
+        "type": "Ghost"
+      }
+    },
+    "legendary": true,
+    "uid": "898:form_shadow_rider_calyrex",
+    "voiceKey": "form_shadow_rider_calyrex",
+    "status": "rendered"
+  },
+  {
+    "name": "Hero Form Palafin",
+    "number": 964,
+    "dataName": "PalafinHero Form",
+    "selectedBy": "assistant",
+    "artId": "rift_form_hero_form_palafin",
+    "artPath": "src/card-set/art/form_hero_form_palafin.webp",
+    "form": "Alternate Form",
+    "stats": {
+      "HP": 100,
+      "Attack": 160,
+      "Defense": 97,
+      "Sp. Atk": 106,
+      "Sp. Def": 87,
+      "Speed": 100,
+      "Total": 650
+    },
+    "types": [
+      "Water"
+    ],
+    "generation": 9,
+    "moves": {
+      "physical": {
+        "name": "Jet Punch",
+        "type": "Water"
+      },
+      "special": {
+        "name": "Hydro Pump",
+        "type": "Water"
+      }
+    },
+    "legendary": false,
+    "uid": "964:form_hero_form_palafin",
+    "voiceKey": "form_hero_form_palafin",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Charizard Y",
+    "number": 6,
+    "dataName": "CharizardMega Charizard Y",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_charizard_y",
+    "artPath": "src/card-set/art/form_mega_charizard_y.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 78,
+      "Attack": 104,
+      "Defense": 78,
+      "Sp. Atk": 159,
+      "Sp. Def": 115,
+      "Speed": 100,
+      "Total": 634
+    },
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "generation": 1,
+    "moves": {
+      "physical": {
+        "name": "Flare Blitz",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Solar Beam",
+        "type": "Grass"
+      }
+    },
+    "legendary": false,
+    "uid": "6:form_mega_charizard_y",
+    "voiceKey": "form_mega_charizard_y",
+    "status": "rendered"
+  },
+  {
+    "name": "Mega Glimmora",
+    "number": 970,
+    "dataName": "GlimmoraMega Glimmora",
+    "selectedBy": "assistant",
+    "artId": "rift_film_mega_glimmora",
+    "artPath": "src/card-set/art/form_mega_glimmora.webp",
+    "form": "Mega Evolution",
+    "stats": {
+      "HP": 83,
+      "Attack": 90,
+      "Defense": 105,
+      "Sp. Atk": 150,
+      "Sp. Def": 96,
+      "Speed": 101,
+      "Total": 625
+    },
+    "types": [
+      "Rock",
+      "Poison"
+    ],
+    "generation": 9,
+    "moves": {
+      "physical": {
+        "name": "Rock Slide",
+        "type": "Rock"
+      },
+      "special": {
+        "name": "Power Gem",
+        "type": "Rock"
+      }
+    },
+    "legendary": false,
+    "uid": "970:form_mega_glimmora",
+    "voiceKey": "form_mega_glimmora",
+    "status": "rendered"
+  }
+]

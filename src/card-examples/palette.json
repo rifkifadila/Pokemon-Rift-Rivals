@@ -1,0 +1,33 @@
+{
+  "types": {
+    "Normal": "#B9BDC7",
+    "Fire": "#FF994F",
+    "Water": "#66ADFF",
+    "Electric": "#F4D95B",
+    "Grass": "#88D66B",
+    "Ice": "#8BE2E5",
+    "Fighting": "#D98064",
+    "Poison": "#CB8DE8",
+    "Ground": "#D8B47A",
+    "Flying": "#B1BFFA",
+    "Psychic": "#F58DB9",
+    "Bug": "#B9CE5D",
+    "Rock": "#BAA775",
+    "Ghost": "#9E92D5",
+    "Dragon": "#917BFA",
+    "Dark": "#A2938D",
+    "Steel": "#AAC5D6",
+    "Fairy": "#F4B1D9"
+  },
+  "stats": {
+    "HP": "#FF858D",
+    "Attack": "#FFB15E",
+    "Defense": "#72B6FF",
+    "Sp. Atk": "#C79BFF",
+    "Sp. Def": "#65DDC5",
+    "Speed": "#F5DC69"
+  },
+  "category": {
+    "Legendary": "#D9BC78"
+  }
+}

@@ -1,0 +1,56 @@
+/* Daylight storybook treatment, shared by every screen. */
+:root{--c-shadow:color-mix(in srgb,var(--c-ink) 18%,transparent);--t-surface:var(--t-release)}
+main[data-game-root]{background-color:var(--c-scene);background-image:var(--scene-image);background-size:cover;background-position:center}
+#world:before{border-color:var(--c-paper-line);box-shadow:inset 0 0 0 var(--sp-1) color-mix(in srgb,var(--c-panel) 25%,transparent)}
+.hud{color:var(--c-ink);text-shadow:0 1px 0 var(--c-panel)}
+h1{color:var(--c-ink);text-shadow:0 2px 0 var(--c-panel)}
+h2,h3{color:var(--c-ink)}
+.eyebrow,.hand-heading,.coin-winner,.handoff h2,.trade-arrow,.rank-badge{color:var(--c-secondary)}
+button{background:linear-gradient(var(--c-panel-hi),var(--c-panel));border-color:var(--c-paper-line);color:var(--c-ink);box-shadow:0 var(--sp-1) 0 var(--c-panel-edge);transition:transform var(--t-press),background var(--t-press),box-shadow var(--t-press)}
+button.primary{background:linear-gradient(var(--c-primary-hi),var(--c-primary));color:var(--c-ink);border-color:var(--c-primary-edge);box-shadow:0 var(--sp-1) 0 var(--c-primary-line)}
+button.is-down:not(:disabled){background:var(--c-primary-down);color:var(--c-ink);box-shadow:0 1px 0 var(--c-primary-line);transform:translateY(3px)}
+button:disabled{opacity:.65;box-shadow:none;background:var(--c-panel-edge);color:var(--c-ink)}
+button.chosen,.selected-card{border-color:var(--c-secondary);background:var(--c-panel-hi)}
+.sound-toggle,#arena-pause{background:var(--c-panel);border-color:var(--c-secondary);color:var(--c-secondary)}
+input{background:var(--c-panel-hi);border-color:var(--c-paper-line);color:var(--c-ink)}
+input::placeholder{color:var(--text-muted);opacity:1}
+.panel,.roster-side,.trade-selection,.resolution-summary,.task-cue,.result-rounds>div{background:var(--c-panel);border-color:var(--c-paper-line);box-shadow:0 3px 8px var(--c-shadow)}
+.panel.gold,.round-victory{border:var(--line) solid var(--c-primary-edge);outline:1px dashed var(--c-paper-line);outline-offset:-7px}
+.note,.task-cue{border-left-color:var(--c-secondary)}
+.titlecopy .eyebrow,.titlecopy>p{align-self:center;background:var(--c-panel);padding:var(--sp-2) var(--sp-3);border-radius:var(--r-chip);color:var(--c-ink)}
+.titlecopy>p.small{font-size:var(--fs-min);color:var(--text-muted)}
+.hero img{border-color:var(--c-primary-edge);box-shadow:0 6px 12px var(--c-shadow)}
+.content[data-screen="title"]:not(:has(.titlecopy)){background:var(--c-panel);border:1px solid var(--c-paper-line);border-radius:var(--r-panel);padding:var(--sp-4)}
+#stagebar{background:var(--c-panel);border:1px solid var(--c-paper-line);border-radius:var(--r-chip);padding:var(--sp-1) var(--sp-2) var(--sp-2)}
+.step{color:var(--text-muted)}.step:before{background:var(--c-paper-line)}
+.step span{background:var(--c-panel);border-color:var(--c-paper-line)}
+.step.current{color:var(--c-ink)}.step.current span{background:var(--c-primary);border-color:var(--c-primary-edge);box-shadow:0 0 0 2px var(--c-primary-hi)}
+.step.done,.step.done span{color:var(--c-secondary);border-color:var(--c-secondary)}
+.match-score>strong,.big-score,.score,.deal-dest>strong{color:var(--c-ink)}
+.round-marks i{border-color:var(--text-muted);color:var(--text-muted)}.round-marks i.live{border-color:var(--c-primary-line)}.round-marks i.won{background:var(--c-primary);color:var(--c-ink)}
+.arena-board{background:linear-gradient(var(--c-panel),var(--c-scene));border-color:var(--c-paper-line);box-shadow:0 4px 12px var(--c-shadow)}
+.field-slot{background:var(--c-panel-hi);border-color:var(--c-paper-line);box-shadow:0 3px 0 var(--c-panel-edge)}
+.field-slot.front-slot{background:var(--c-panel);border:2px solid var(--owner)}
+.slot-art,.detail-art{background:var(--c-panel-edge)}
+.field-head{border-bottom-color:var(--c-paper-line)}
+.empty-label,.resolution-wait,.muted{color:var(--text-muted)}
+.hand-card{background:var(--c-panel);border-color:var(--c-paper-line)}
+.hand-types,.slot-element{color:var(--c-ink)}
+.chip{color:color-mix(in srgb,var(--tone) 25%,var(--c-ink));background:var(--c-panel-hi);border:1px solid color-mix(in srgb,var(--tone) 55%,var(--c-panel-edge))}
+.stat{color:color-mix(in srgb,var(--tone) 25%,var(--c-ink))}
+.card-back{background:repeating-linear-gradient(45deg,var(--c-panel),var(--c-panel) 7px,var(--c-scene) 8px,var(--c-scene) 9px);border-color:var(--c-secondary);color:var(--c-secondary);box-shadow:inset 0 0 0 4px var(--c-panel),inset 0 0 0 5px var(--c-paper-line)}
+.coin{background:var(--c-primary-hi);border-color:var(--c-primary-edge);box-shadow:0 8px 18px var(--c-shadow)}
+.combat-caption,.locked-token,.handoff-label{background:var(--c-panel);color:var(--c-ink);border-color:var(--c-paper-line)}
+.resolution-summary strong{color:var(--c-ink)}.resolution-summary p{font-size:var(--fs-body)}
+.field-hp,.rank-progress,.hp{background:var(--c-panel-edge)}
+.field-hp i,.hp i{background:var(--c-secondary)}
+.reward-stars,.result-rounds b{color:var(--c-primary-line)}
+.cinema{background:linear-gradient(color-mix(in srgb,var(--c-panel) 90%,transparent),color-mix(in srgb,var(--c-scene) 85%,transparent)),var(--scene-image) center/cover;border-color:var(--c-paper-line);box-shadow:0 4px 12px var(--c-shadow)}
+.cinema-heading,.cinema-health,.cinema-actor span{background:var(--c-panel-hi);border-color:var(--c-paper-line);color:var(--c-ink)}
+.cinema-heading{border-bottom:2px solid var(--c-primary)}
+.cinema-kicker{color:var(--c-secondary)}
+.cinema-caption{color:var(--c-ink);background:var(--c-panel);border-radius:var(--r-chip);margin:var(--sp-2) 0}
+.cinema-beats{color:var(--text-muted)}.cinema-beats .current{color:var(--c-secondary);border-color:var(--c-secondary)}
+.cinema-health>div{background:var(--c-panel-edge)}.cinema-health i{background:linear-gradient(var(--c-secondary) 0 45%,var(--c-secondary-edge) 45%)}
+.cinema-damage,.damage-float{color:var(--c-danger);-webkit-text-stroke:4px var(--c-panel-hi);paint-order:stroke fill;text-shadow:0 2px 0 var(--c-panel-hi)}
+.tactic.primary .ico{filter:none}

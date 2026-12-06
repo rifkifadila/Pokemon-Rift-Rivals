@@ -1,0 +1,692 @@
+[
+  {
+    "name": "Regirock",
+    "number": 377,
+    "dataName": "Regirock",
+    "selectedBy": "assistant",
+    "artId": "legend60_regirock",
+    "artPath": "src/card-set/art/regirock.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 100,
+      "Defense": 200,
+      "Sp. Atk": 50,
+      "Sp. Def": 100,
+      "Speed": 50,
+      "Total": 580
+    },
+    "types": [
+      "Rock"
+    ],
+    "generation": 3,
+    "cry": "arena_cry_titan",
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/regirock/moves/9"
+  },
+  {
+    "name": "Regice",
+    "number": 378,
+    "dataName": "Regice",
+    "selectedBy": "assistant",
+    "artId": "legend60_regice",
+    "artPath": "src/card-set/art/regice.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 50,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 200,
+      "Speed": 50,
+      "Total": 580
+    },
+    "types": [
+      "Ice"
+    ],
+    "generation": 3,
+    "cry": "arena_cry_titan",
+    "moves": {
+      "physical": {
+        "name": "Ice Punch",
+        "type": "Ice"
+      },
+      "special": {
+        "name": "Ice Beam",
+        "type": "Ice"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/regice/moves/9"
+  },
+  {
+    "name": "Registeel",
+    "number": 379,
+    "dataName": "Registeel",
+    "selectedBy": "assistant",
+    "artId": "legend60_registeel",
+    "artPath": "src/card-set/art/registeel.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 75,
+      "Defense": 150,
+      "Sp. Atk": 75,
+      "Sp. Def": 150,
+      "Speed": 50,
+      "Total": 580
+    },
+    "types": [
+      "Steel"
+    ],
+    "generation": 3,
+    "cry": "arena_cry_titan",
+    "moves": {
+      "physical": {
+        "name": "Iron Head",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/registeel/moves/9"
+  },
+  {
+    "name": "Uxie",
+    "number": 480,
+    "dataName": "Uxie",
+    "selectedBy": "assistant",
+    "artId": "legend60_uxie",
+    "artPath": "src/card-set/art/uxie.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 75,
+      "Attack": 75,
+      "Defense": 130,
+      "Sp. Atk": 75,
+      "Sp. Def": 130,
+      "Speed": 95,
+      "Total": 580
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 4,
+    "cry": "arena_cry_spirit",
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Extrasensory",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/uxie/moves/9"
+  },
+  {
+    "name": "Mesprit",
+    "number": 481,
+    "dataName": "Mesprit",
+    "selectedBy": "assistant",
+    "artId": "legend60_mesprit",
+    "artPath": "src/card-set/art/mesprit.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 80,
+      "Attack": 105,
+      "Defense": 105,
+      "Sp. Atk": 105,
+      "Sp. Def": 105,
+      "Speed": 80,
+      "Total": 580
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 4,
+    "cry": "arena_cry_spirit",
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/mesprit/moves/9"
+  },
+  {
+    "name": "Azelf",
+    "number": 482,
+    "dataName": "Azelf",
+    "selectedBy": "assistant",
+    "artId": "legend60_azelf",
+    "artPath": "src/card-set/art/azelf.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 75,
+      "Attack": 125,
+      "Defense": 70,
+      "Sp. Atk": 125,
+      "Sp. Def": 70,
+      "Speed": 115,
+      "Total": 580
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 4,
+    "cry": "arena_cry_spirit",
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Flamethrower",
+        "type": "Fire"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/azelf/moves/9"
+  },
+  {
+    "name": "Heatran",
+    "number": 485,
+    "dataName": "Heatran",
+    "selectedBy": "assistant",
+    "artId": "legend60_heatran",
+    "artPath": "src/card-set/art/heatran.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 91,
+      "Attack": 90,
+      "Defense": 106,
+      "Sp. Atk": 130,
+      "Sp. Def": 106,
+      "Speed": 77,
+      "Total": 600
+    },
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "generation": 4,
+    "cry": "arena_cry_titan",
+    "moves": {
+      "physical": {
+        "name": "Iron Head",
+        "type": "Steel"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/heatran/moves/9"
+  },
+  {
+    "name": "Regigigas",
+    "number": 486,
+    "dataName": "Regigigas",
+    "selectedBy": "assistant",
+    "artId": "legend60_regigigas",
+    "artPath": "src/card-set/art/regigigas.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 110,
+      "Attack": 160,
+      "Defense": 110,
+      "Sp. Atk": 80,
+      "Sp. Def": 110,
+      "Speed": 100,
+      "Total": 670
+    },
+    "types": [
+      "Normal"
+    ],
+    "generation": 4,
+    "cry": "arena_cry_titan",
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Thunderbolt",
+        "type": "Electric"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/regigigas/moves/9"
+  },
+  {
+    "name": "Cresselia",
+    "number": 488,
+    "dataName": "Cresselia",
+    "selectedBy": "assistant",
+    "artId": "legend60_cresselia",
+    "artPath": "src/card-set/art/cresselia.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 120,
+      "Attack": 70,
+      "Defense": 120,
+      "Sp. Atk": 75,
+      "Sp. Def": 130,
+      "Speed": 85,
+      "Total": 600
+    },
+    "types": [
+      "Psychic"
+    ],
+    "generation": 4,
+    "cry": "arena_cry_spirit",
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/cresselia/moves/9"
+  },
+  {
+    "name": "Victini",
+    "number": 494,
+    "dataName": "Victini",
+    "selectedBy": "assistant",
+    "artId": "legend60_victini",
+    "artPath": "src/card-set/art/victini.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 100,
+      "Attack": 100,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 100,
+      "Speed": 100,
+      "Total": 600
+    },
+    "types": [
+      "Psychic",
+      "Fire"
+    ],
+    "generation": 5,
+    "cry": "arena_cry_spirit",
+    "moves": {
+      "physical": {
+        "name": "Flare Blitz",
+        "type": "Fire"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/victini/moves/8"
+  },
+  {
+    "name": "Cobalion",
+    "number": 638,
+    "dataName": "Cobalion",
+    "selectedBy": "assistant",
+    "artId": "legend60_cobalion",
+    "artPath": "src/card-set/art/cobalion.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 91,
+      "Attack": 90,
+      "Defense": 129,
+      "Sp. Atk": 90,
+      "Sp. Def": 72,
+      "Speed": 108,
+      "Total": 580
+    },
+    "types": [
+      "Steel",
+      "Fighting"
+    ],
+    "generation": 5,
+    "cry": "arena_cry_beast",
+    "moves": {
+      "physical": {
+        "name": "Sacred Sword",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/cobalion/moves/9"
+  },
+  {
+    "name": "Terrakion",
+    "number": 639,
+    "dataName": "Terrakion",
+    "selectedBy": "assistant",
+    "artId": "legend60_terrakion",
+    "artPath": "src/card-set/art/terrakion.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 91,
+      "Attack": 129,
+      "Defense": 90,
+      "Sp. Atk": 72,
+      "Sp. Def": 90,
+      "Speed": 108,
+      "Total": 580
+    },
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "generation": 5,
+    "cry": "arena_cry_beast",
+    "moves": {
+      "physical": {
+        "name": "Sacred Sword",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/terrakion/moves/9"
+  },
+  {
+    "name": "Virizion",
+    "number": 640,
+    "dataName": "Virizion",
+    "selectedBy": "assistant",
+    "artId": "legend60_virizion",
+    "artPath": "src/card-set/art/virizion.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 91,
+      "Attack": 90,
+      "Defense": 72,
+      "Sp. Atk": 90,
+      "Sp. Def": 129,
+      "Speed": 108,
+      "Total": 580
+    },
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "generation": 5,
+    "cry": "arena_cry_beast",
+    "moves": {
+      "physical": {
+        "name": "Sacred Sword",
+        "type": "Fighting"
+      },
+      "special": {
+        "name": "Solar Beam",
+        "type": "Grass"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/virizion/moves/9"
+  },
+  {
+    "name": "Tornadus",
+    "number": 641,
+    "dataName": "Tornadus",
+    "selectedBy": "assistant",
+    "artId": "legend60_tornadus",
+    "artPath": "src/card-set/art/tornadus.webp",
+    "form": "Incarnate Forme",
+    "stats": {
+      "HP": 79,
+      "Attack": 115,
+      "Defense": 70,
+      "Sp. Atk": 125,
+      "Sp. Def": 80,
+      "Speed": 111,
+      "Total": 580
+    },
+    "types": [
+      "Flying"
+    ],
+    "generation": 5,
+    "cry": "arena_cry_avian",
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Air Slash",
+        "type": "Flying"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/tornadus/moves/9"
+  },
+  {
+    "name": "Thundurus",
+    "number": 642,
+    "dataName": "Thundurus",
+    "selectedBy": "assistant",
+    "artId": "legend60_thundurus",
+    "artPath": "src/card-set/art/thundurus.webp",
+    "form": "Incarnate Forme",
+    "stats": {
+      "HP": 79,
+      "Attack": 115,
+      "Defense": 70,
+      "Sp. Atk": 125,
+      "Sp. Def": 80,
+      "Speed": 111,
+      "Total": 580
+    },
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "generation": 5,
+    "cry": "arena_cry_avian",
+    "moves": {
+      "physical": {
+        "name": "Wild Charge",
+        "type": "Electric"
+      },
+      "special": {
+        "name": "Thunderbolt",
+        "type": "Electric"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/thundurus/moves/9"
+  },
+  {
+    "name": "Landorus",
+    "number": 645,
+    "dataName": "Landorus",
+    "selectedBy": "assistant",
+    "artId": "legend60_landorus",
+    "artPath": "src/card-set/art/landorus.webp",
+    "form": "Incarnate Forme",
+    "stats": {
+      "HP": 89,
+      "Attack": 125,
+      "Defense": 90,
+      "Sp. Atk": 115,
+      "Sp. Def": 80,
+      "Speed": 101,
+      "Total": 600
+    },
+    "types": [
+      "Ground",
+      "Flying"
+    ],
+    "generation": 5,
+    "cry": "arena_cry_titan",
+    "moves": {
+      "physical": {
+        "name": "Outrage",
+        "type": "Dragon"
+      },
+      "special": {
+        "name": "Earth Power",
+        "type": "Ground"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/landorus/moves/9"
+  },
+  {
+    "name": "Diancie",
+    "number": 719,
+    "dataName": "Diancie",
+    "selectedBy": "assistant",
+    "artId": "legend60_diancie",
+    "artPath": "src/card-set/art/diancie.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 50,
+      "Attack": 100,
+      "Defense": 150,
+      "Sp. Atk": 100,
+      "Sp. Def": 150,
+      "Speed": 50,
+      "Total": 600
+    },
+    "types": [
+      "Rock",
+      "Fairy"
+    ],
+    "generation": 6,
+    "cry": "arena_cry_spirit",
+    "moves": {
+      "physical": {
+        "name": "Body Slam",
+        "type": "Normal"
+      },
+      "special": {
+        "name": "Moonblast",
+        "type": "Fairy"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/diancie/moves/9"
+  },
+  {
+    "name": "Hoopa",
+    "number": 720,
+    "dataName": "Hoopa",
+    "selectedBy": "assistant",
+    "artId": "legend60_hoopa",
+    "artPath": "src/card-set/art/hoopa.webp",
+    "form": "Confined",
+    "stats": {
+      "HP": 80,
+      "Attack": 110,
+      "Defense": 60,
+      "Sp. Atk": 150,
+      "Sp. Def": 130,
+      "Speed": 70,
+      "Total": 600
+    },
+    "types": [
+      "Psychic",
+      "Ghost"
+    ],
+    "generation": 6,
+    "cry": "arena_cry_spectral",
+    "moves": {
+      "physical": {
+        "name": "Zen Headbutt",
+        "type": "Psychic"
+      },
+      "special": {
+        "name": "Psychic",
+        "type": "Psychic"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/hoopa/moves/9"
+  },
+  {
+    "name": "Genesect",
+    "number": 649,
+    "dataName": "Genesect",
+    "selectedBy": "assistant",
+    "artId": "legend60_genesect",
+    "artPath": "src/card-set/art/genesect.webp",
+    "form": "Standard",
+    "stats": {
+      "HP": 71,
+      "Attack": 120,
+      "Defense": 95,
+      "Sp. Atk": 120,
+      "Sp. Def": 95,
+      "Speed": 99,
+      "Total": 600
+    },
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "generation": 5,
+    "cry": "arena_cry_titan",
+    "moves": {
+      "physical": {
+        "name": "X-Scissor",
+        "type": "Bug"
+      },
+      "special": {
+        "name": "Flash Cannon",
+        "type": "Steel"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/genesect/moves/8"
+  },
+  {
+    "name": "Shaymin",
+    "number": 492,
+    "dataName": "Shaymin",
+    "selectedBy": "assistant",
+    "artId": "legend60_shaymin",
+    "artPath": "src/card-set/art/shaymin.webp",
+    "form": "Land Forme",
+    "stats": {
+      "HP": 100,
+      "Attack": 100,
+      "Defense": 100,
+      "Sp. Atk": 100,
+      "Sp. Def": 100,
+      "Speed": 100,
+      "Total": 600
+    },
+    "types": [
+      "Grass"
+    ],
+    "generation": 4,
+    "cry": "arena_cry_spirit",
+    "moves": {
+      "physical": {
+        "name": "Seed Bomb",
+        "type": "Grass"
+      },
+      "special": {
+        "name": "Solar Beam",
+        "type": "Grass"
+      }
+    },
+    "moveSource": "https://pokemondb.net/pokedex/shaymin/moves/9"
+  }
+]

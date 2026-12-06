@@ -1,0 +1,16 @@
+{
+  "cards": 40,
+  "uniqueSpecies": 40,
+  "userSelections": 34,
+  "assistantSelections": 6,
+  "cardSize": [
+    720,
+    1080
+  ],
+  "statsMatchCsv": true,
+  "typesMatchCsv": true,
+  "zipIntegrity": "passed",
+  "zipBytes": 19965030,
+  "gameplayTested": false,
+  "artwork": "stylized interpretations; not exact official models"
+}

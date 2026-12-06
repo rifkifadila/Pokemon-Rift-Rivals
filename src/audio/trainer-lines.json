@@ -1,0 +1,1774 @@
+[
+  {
+    "id": "trainer0_name_150",
+    "text": "Mewtwo!",
+    "kind": "name",
+    "player": 0,
+    "number": 150
+  },
+  {
+    "id": "trainer0_name_151",
+    "text": "Mew!",
+    "kind": "name",
+    "player": 0,
+    "number": 151
+  },
+  {
+    "id": "trainer0_name_250",
+    "text": "Ho-Oh!",
+    "kind": "name",
+    "player": 0,
+    "number": 250
+  },
+  {
+    "id": "trainer0_name_249",
+    "text": "Lugia!",
+    "kind": "name",
+    "player": 0,
+    "number": 249
+  },
+  {
+    "id": "trainer0_name_251",
+    "text": "Celebi!",
+    "kind": "name",
+    "player": 0,
+    "number": 251
+  },
+  {
+    "id": "trainer0_name_384",
+    "text": "Rayquaza!",
+    "kind": "name",
+    "player": 0,
+    "number": 384
+  },
+  {
+    "id": "trainer0_name_383",
+    "text": "Groudon!",
+    "kind": "name",
+    "player": 0,
+    "number": 383
+  },
+  {
+    "id": "trainer0_name_382",
+    "text": "Kyogre!",
+    "kind": "name",
+    "player": 0,
+    "number": 382
+  },
+  {
+    "id": "trainer0_name_385",
+    "text": "Jirachi!",
+    "kind": "name",
+    "player": 0,
+    "number": 385
+  },
+  {
+    "id": "trainer0_name_483",
+    "text": "Dialga!",
+    "kind": "name",
+    "player": 0,
+    "number": 483
+  },
+  {
+    "id": "trainer0_name_484",
+    "text": "Palkia!",
+    "kind": "name",
+    "player": 0,
+    "number": 484
+  },
+  {
+    "id": "trainer0_name_487",
+    "text": "Giratina!",
+    "kind": "name",
+    "player": 0,
+    "number": 487
+  },
+  {
+    "id": "trainer0_name_493",
+    "text": "Arceus!",
+    "kind": "name",
+    "player": 0,
+    "number": 493
+  },
+  {
+    "id": "trainer0_name_643",
+    "text": "Reshiram!",
+    "kind": "name",
+    "player": 0,
+    "number": 643
+  },
+  {
+    "id": "trainer0_name_644",
+    "text": "Zekrom!",
+    "kind": "name",
+    "player": 0,
+    "number": 644
+  },
+  {
+    "id": "trainer0_name_646",
+    "text": "Kyurem!",
+    "kind": "name",
+    "player": 0,
+    "number": 646
+  },
+  {
+    "id": "trainer0_name_647",
+    "text": "Keldeo!",
+    "kind": "name",
+    "player": 0,
+    "number": 647
+  },
+  {
+    "id": "trainer0_name_721",
+    "text": "Volcanion!",
+    "kind": "name",
+    "player": 0,
+    "number": 721
+  },
+  {
+    "id": "trainer0_name_716",
+    "text": "Xerneas!",
+    "kind": "name",
+    "player": 0,
+    "number": 716
+  },
+  {
+    "id": "trainer0_name_792",
+    "text": "Lunala!",
+    "kind": "name",
+    "player": 0,
+    "number": 792
+  },
+  {
+    "id": "trainer0_name_807",
+    "text": "Zeraora!",
+    "kind": "name",
+    "player": 0,
+    "number": 807
+  },
+  {
+    "id": "trainer0_name_888",
+    "text": "Zacian!",
+    "kind": "name",
+    "player": 0,
+    "number": 888
+  },
+  {
+    "id": "trainer0_name_889",
+    "text": "Zamazenta!",
+    "kind": "name",
+    "player": 0,
+    "number": 889
+  },
+  {
+    "id": "trainer0_name_894",
+    "text": "Regieleki!",
+    "kind": "name",
+    "player": 0,
+    "number": 894
+  },
+  {
+    "id": "trainer0_name_1007",
+    "text": "Koraidon!",
+    "kind": "name",
+    "player": 0,
+    "number": 1007
+  },
+  {
+    "id": "trainer0_name_1008",
+    "text": "Miraidon!",
+    "kind": "name",
+    "player": 0,
+    "number": 1008
+  },
+  {
+    "id": "trainer0_name_1024",
+    "text": "Terapagos!",
+    "kind": "name",
+    "player": 0,
+    "number": 1024
+  },
+  {
+    "id": "trainer0_name_144",
+    "text": "Articuno!",
+    "kind": "name",
+    "player": 0,
+    "number": 144
+  },
+  {
+    "id": "trainer0_name_145",
+    "text": "Zapdos!",
+    "kind": "name",
+    "player": 0,
+    "number": 145
+  },
+  {
+    "id": "trainer0_name_146",
+    "text": "Moltres!",
+    "kind": "name",
+    "player": 0,
+    "number": 146
+  },
+  {
+    "id": "trainer0_name_243",
+    "text": "Raikou!",
+    "kind": "name",
+    "player": 0,
+    "number": 243
+  },
+  {
+    "id": "trainer0_name_244",
+    "text": "Entei!",
+    "kind": "name",
+    "player": 0,
+    "number": 244
+  },
+  {
+    "id": "trainer0_name_245",
+    "text": "Suicune!",
+    "kind": "name",
+    "player": 0,
+    "number": 245
+  },
+  {
+    "id": "trainer0_name_491",
+    "text": "Darkrai!",
+    "kind": "name",
+    "player": 0,
+    "number": 491
+  },
+  {
+    "id": "trainer0_name_380",
+    "text": "Latias!",
+    "kind": "name",
+    "player": 0,
+    "number": 380
+  },
+  {
+    "id": "trainer0_name_381",
+    "text": "Latios!",
+    "kind": "name",
+    "player": 0,
+    "number": 381
+  },
+  {
+    "id": "trainer0_name_386",
+    "text": "Deoxys!",
+    "kind": "name",
+    "player": 0,
+    "number": 386
+  },
+  {
+    "id": "trainer0_name_717",
+    "text": "Yveltal!",
+    "kind": "name",
+    "player": 0,
+    "number": 717
+  },
+  {
+    "id": "trainer0_name_791",
+    "text": "Solgaleo!",
+    "kind": "name",
+    "player": 0,
+    "number": 791
+  },
+  {
+    "id": "trainer0_name_800",
+    "text": "Necrozma!",
+    "kind": "name",
+    "player": 0,
+    "number": 800
+  },
+  {
+    "id": "trainer0_move_aeroblast",
+    "text": "Use Aeroblast!",
+    "kind": "move",
+    "player": 0,
+    "move": "Aeroblast"
+  },
+  {
+    "id": "trainer0_move_aqua_tail",
+    "text": "Use Aqua Tail!",
+    "kind": "move",
+    "player": 0,
+    "move": "Aqua Tail"
+  },
+  {
+    "id": "trainer0_move_aura_sphere",
+    "text": "Use Aura Sphere!",
+    "kind": "move",
+    "player": 0,
+    "move": "Aura Sphere"
+  },
+  {
+    "id": "trainer0_move_blue_flare",
+    "text": "Use Blue Flare!",
+    "kind": "move",
+    "player": 0,
+    "move": "Blue Flare"
+  },
+  {
+    "id": "trainer0_move_body_slam",
+    "text": "Use Body Slam!",
+    "kind": "move",
+    "player": 0,
+    "move": "Body Slam"
+  },
+  {
+    "id": "trainer0_move_bolt_strike",
+    "text": "Use Bolt Strike!",
+    "kind": "move",
+    "player": 0,
+    "move": "Bolt Strike"
+  },
+  {
+    "id": "trainer0_move_close_combat",
+    "text": "Use Close Combat!",
+    "kind": "move",
+    "player": 0,
+    "move": "Close Combat"
+  },
+  {
+    "id": "trainer0_move_collision_course",
+    "text": "Use Collision Course!",
+    "kind": "move",
+    "player": 0,
+    "move": "Collision Course"
+  },
+  {
+    "id": "trainer0_move_dark_pulse",
+    "text": "Use Dark Pulse!",
+    "kind": "move",
+    "player": 0,
+    "move": "Dark Pulse"
+  },
+  {
+    "id": "trainer0_move_dragon_ascent",
+    "text": "Use Dragon Ascent!",
+    "kind": "move",
+    "player": 0,
+    "move": "Dragon Ascent"
+  },
+  {
+    "id": "trainer0_move_dragon_claw",
+    "text": "Use Dragon Claw!",
+    "kind": "move",
+    "player": 0,
+    "move": "Dragon Claw"
+  },
+  {
+    "id": "trainer0_move_dragon_pulse",
+    "text": "Use Dragon Pulse!",
+    "kind": "move",
+    "player": 0,
+    "move": "Dragon Pulse"
+  },
+  {
+    "id": "trainer0_move_dragon_rush",
+    "text": "Use Dragon Rush!",
+    "kind": "move",
+    "player": 0,
+    "move": "Dragon Rush"
+  },
+  {
+    "id": "trainer0_move_drill_peck",
+    "text": "Use Drill Peck!",
+    "kind": "move",
+    "player": 0,
+    "move": "Drill Peck"
+  },
+  {
+    "id": "trainer0_move_earth_power",
+    "text": "Use Earth Power!",
+    "kind": "move",
+    "player": 0,
+    "move": "Earth Power"
+  },
+  {
+    "id": "trainer0_move_electro_drift",
+    "text": "Use Electro Drift!",
+    "kind": "move",
+    "player": 0,
+    "move": "Electro Drift"
+  },
+  {
+    "id": "trainer0_move_extrasensory",
+    "text": "Use Extrasensory!",
+    "kind": "move",
+    "player": 0,
+    "move": "Extrasensory"
+  },
+  {
+    "id": "trainer0_move_extreme_speed",
+    "text": "Use Extreme Speed!",
+    "kind": "move",
+    "player": 0,
+    "move": "Extreme Speed"
+  },
+  {
+    "id": "trainer0_move_flamethrower",
+    "text": "Use Flamethrower!",
+    "kind": "move",
+    "player": 0,
+    "move": "Flamethrower"
+  },
+  {
+    "id": "trainer0_move_flare_blitz",
+    "text": "Use Flare Blitz!",
+    "kind": "move",
+    "player": 0,
+    "move": "Flare Blitz"
+  },
+  {
+    "id": "trainer0_move_glaciate",
+    "text": "Use Glaciate!",
+    "kind": "move",
+    "player": 0,
+    "move": "Glaciate"
+  },
+  {
+    "id": "trainer0_move_horn_leech",
+    "text": "Use Horn Leech!",
+    "kind": "move",
+    "player": 0,
+    "move": "Horn Leech"
+  },
+  {
+    "id": "trainer0_move_hydro_pump",
+    "text": "Use Hydro Pump!",
+    "kind": "move",
+    "player": 0,
+    "move": "Hydro Pump"
+  },
+  {
+    "id": "trainer0_move_ice_beam",
+    "text": "Use Ice Beam!",
+    "kind": "move",
+    "player": 0,
+    "move": "Ice Beam"
+  },
+  {
+    "id": "trainer0_move_ice_fang",
+    "text": "Use Ice Fang!",
+    "kind": "move",
+    "player": 0,
+    "move": "Ice Fang"
+  },
+  {
+    "id": "trainer0_move_ice_shard",
+    "text": "Use Ice Shard!",
+    "kind": "move",
+    "player": 0,
+    "move": "Ice Shard"
+  },
+  {
+    "id": "trainer0_move_iron_head",
+    "text": "Use Iron Head!",
+    "kind": "move",
+    "player": 0,
+    "move": "Iron Head"
+  },
+  {
+    "id": "trainer0_move_iron_tail",
+    "text": "Use Iron Tail!",
+    "kind": "move",
+    "player": 0,
+    "move": "Iron Tail"
+  },
+  {
+    "id": "trainer0_move_judgment",
+    "text": "Use Judgment!",
+    "kind": "move",
+    "player": 0,
+    "move": "Judgment"
+  },
+  {
+    "id": "trainer0_move_luster_purge",
+    "text": "Use Luster Purge!",
+    "kind": "move",
+    "player": 0,
+    "move": "Luster Purge"
+  },
+  {
+    "id": "trainer0_move_mist_ball",
+    "text": "Use Mist Ball!",
+    "kind": "move",
+    "player": 0,
+    "move": "Mist Ball"
+  },
+  {
+    "id": "trainer0_move_moonblast",
+    "text": "Use Moonblast!",
+    "kind": "move",
+    "player": 0,
+    "move": "Moonblast"
+  },
+  {
+    "id": "trainer0_move_moongeist_beam",
+    "text": "Use Moongeist Beam!",
+    "kind": "move",
+    "player": 0,
+    "move": "Moongeist Beam"
+  },
+  {
+    "id": "trainer0_move_oblivion_wing",
+    "text": "Use Oblivion Wing!",
+    "kind": "move",
+    "player": 0,
+    "move": "Oblivion Wing"
+  },
+  {
+    "id": "trainer0_move_origin_pulse",
+    "text": "Use Origin Pulse!",
+    "kind": "move",
+    "player": 0,
+    "move": "Origin Pulse"
+  },
+  {
+    "id": "trainer0_move_outrage",
+    "text": "Use Outrage!",
+    "kind": "move",
+    "player": 0,
+    "move": "Outrage"
+  },
+  {
+    "id": "trainer0_move_phantom_force",
+    "text": "Use Phantom Force!",
+    "kind": "move",
+    "player": 0,
+    "move": "Phantom Force"
+  },
+  {
+    "id": "trainer0_move_plasma_fists",
+    "text": "Use Plasma Fists!",
+    "kind": "move",
+    "player": 0,
+    "move": "Plasma Fists"
+  },
+  {
+    "id": "trainer0_move_power_gem",
+    "text": "Use Power Gem!",
+    "kind": "move",
+    "player": 0,
+    "move": "Power Gem"
+  },
+  {
+    "id": "trainer0_move_precipice_blades",
+    "text": "Use Precipice Blades!",
+    "kind": "move",
+    "player": 0,
+    "move": "Precipice Blades"
+  },
+  {
+    "id": "trainer0_move_psychic",
+    "text": "Use Psychic!",
+    "kind": "move",
+    "player": 0,
+    "move": "Psychic"
+  },
+  {
+    "id": "trainer0_move_psycho_boost",
+    "text": "Use Psycho Boost!",
+    "kind": "move",
+    "player": 0,
+    "move": "Psycho Boost"
+  },
+  {
+    "id": "trainer0_move_psycho_cut",
+    "text": "Use Psycho Cut!",
+    "kind": "move",
+    "player": 0,
+    "move": "Psycho Cut"
+  },
+  {
+    "id": "trainer0_move_roar_of_time",
+    "text": "Use Roar of Time!",
+    "kind": "move",
+    "player": 0,
+    "move": "Roar of Time"
+  },
+  {
+    "id": "trainer0_move_sacred_fire",
+    "text": "Use Sacred Fire!",
+    "kind": "move",
+    "player": 0,
+    "move": "Sacred Fire"
+  },
+  {
+    "id": "trainer0_move_sacred_sword",
+    "text": "Use Sacred Sword!",
+    "kind": "move",
+    "player": 0,
+    "move": "Sacred Sword"
+  },
+  {
+    "id": "trainer0_move_seed_bomb",
+    "text": "Use Seed Bomb!",
+    "kind": "move",
+    "player": 0,
+    "move": "Seed Bomb"
+  },
+  {
+    "id": "trainer0_move_shadow_force",
+    "text": "Use Shadow Force!",
+    "kind": "move",
+    "player": 0,
+    "move": "Shadow Force"
+  },
+  {
+    "id": "trainer0_move_sky_attack",
+    "text": "Use Sky Attack!",
+    "kind": "move",
+    "player": 0,
+    "move": "Sky Attack"
+  },
+  {
+    "id": "trainer0_move_solar_beam",
+    "text": "Use Solar Beam!",
+    "kind": "move",
+    "player": 0,
+    "move": "Solar Beam"
+  },
+  {
+    "id": "trainer0_move_spacial_rend",
+    "text": "Use Spacial Rend!",
+    "kind": "move",
+    "player": 0,
+    "move": "Spacial Rend"
+  },
+  {
+    "id": "trainer0_move_steam_eruption",
+    "text": "Use Steam Eruption!",
+    "kind": "move",
+    "player": 0,
+    "move": "Steam Eruption"
+  },
+  {
+    "id": "trainer0_move_sucker_punch",
+    "text": "Use Sucker Punch!",
+    "kind": "move",
+    "player": 0,
+    "move": "Sucker Punch"
+  },
+  {
+    "id": "trainer0_move_sunsteel_strike",
+    "text": "Use Sunsteel Strike!",
+    "kind": "move",
+    "player": 0,
+    "move": "Sunsteel Strike"
+  },
+  {
+    "id": "trainer0_move_tera_starstorm",
+    "text": "Use Tera Starstorm!",
+    "kind": "move",
+    "player": 0,
+    "move": "Tera Starstorm"
+  },
+  {
+    "id": "trainer0_move_thunder_cage",
+    "text": "Use Thunder Cage!",
+    "kind": "move",
+    "player": 0,
+    "move": "Thunder Cage"
+  },
+  {
+    "id": "trainer0_move_thunder_fang",
+    "text": "Use Thunder Fang!",
+    "kind": "move",
+    "player": 0,
+    "move": "Thunder Fang"
+  },
+  {
+    "id": "trainer0_move_thunderbolt",
+    "text": "Use Thunderbolt!",
+    "kind": "move",
+    "player": 0,
+    "move": "Thunderbolt"
+  },
+  {
+    "id": "trainer0_move_wild_charge",
+    "text": "Use Wild Charge!",
+    "kind": "move",
+    "player": 0,
+    "move": "Wild Charge"
+  },
+  {
+    "id": "trainer0_move_zen_headbutt",
+    "text": "Use Zen Headbutt!",
+    "kind": "move",
+    "player": 0,
+    "move": "Zen Headbutt"
+  },
+  {
+    "id": "trainer0_guard",
+    "text": "Brace yourself!",
+    "kind": "guard",
+    "player": 0
+  },
+  {
+    "id": "trainer0_swap",
+    "text": "Come back! Go!",
+    "kind": "swap",
+    "player": 0
+  },
+  {
+    "id": "trainer0_pierce",
+    "text": "Break through their guard!",
+    "kind": "pierce",
+    "player": 0
+  },
+  {
+    "id": "trainer1_name_150",
+    "text": "Mewtwo!",
+    "kind": "name",
+    "player": 1,
+    "number": 150
+  },
+  {
+    "id": "trainer1_name_151",
+    "text": "Mew!",
+    "kind": "name",
+    "player": 1,
+    "number": 151
+  },
+  {
+    "id": "trainer1_name_250",
+    "text": "Ho-Oh!",
+    "kind": "name",
+    "player": 1,
+    "number": 250
+  },
+  {
+    "id": "trainer1_name_249",
+    "text": "Lugia!",
+    "kind": "name",
+    "player": 1,
+    "number": 249
+  },
+  {
+    "id": "trainer1_name_251",
+    "text": "Celebi!",
+    "kind": "name",
+    "player": 1,
+    "number": 251
+  },
+  {
+    "id": "trainer1_name_384",
+    "text": "Rayquaza!",
+    "kind": "name",
+    "player": 1,
+    "number": 384
+  },
+  {
+    "id": "trainer1_name_383",
+    "text": "Groudon!",
+    "kind": "name",
+    "player": 1,
+    "number": 383
+  },
+  {
+    "id": "trainer1_name_382",
+    "text": "Kyogre!",
+    "kind": "name",
+    "player": 1,
+    "number": 382
+  },
+  {
+    "id": "trainer1_name_385",
+    "text": "Jirachi!",
+    "kind": "name",
+    "player": 1,
+    "number": 385
+  },
+  {
+    "id": "trainer1_name_483",
+    "text": "Dialga!",
+    "kind": "name",
+    "player": 1,
+    "number": 483
+  },
+  {
+    "id": "trainer1_name_484",
+    "text": "Palkia!",
+    "kind": "name",
+    "player": 1,
+    "number": 484
+  },
+  {
+    "id": "trainer1_name_487",
+    "text": "Giratina!",
+    "kind": "name",
+    "player": 1,
+    "number": 487
+  },
+  {
+    "id": "trainer1_name_493",
+    "text": "Arceus!",
+    "kind": "name",
+    "player": 1,
+    "number": 493
+  },
+  {
+    "id": "trainer1_name_643",
+    "text": "Reshiram!",
+    "kind": "name",
+    "player": 1,
+    "number": 643
+  },
+  {
+    "id": "trainer1_name_644",
+    "text": "Zekrom!",
+    "kind": "name",
+    "player": 1,
+    "number": 644
+  },
+  {
+    "id": "trainer1_name_646",
+    "text": "Kyurem!",
+    "kind": "name",
+    "player": 1,
+    "number": 646
+  },
+  {
+    "id": "trainer1_name_647",
+    "text": "Keldeo!",
+    "kind": "name",
+    "player": 1,
+    "number": 647
+  },
+  {
+    "id": "trainer1_name_721",
+    "text": "Volcanion!",
+    "kind": "name",
+    "player": 1,
+    "number": 721
+  },
+  {
+    "id": "trainer1_name_716",
+    "text": "Xerneas!",
+    "kind": "name",
+    "player": 1,
+    "number": 716
+  },
+  {
+    "id": "trainer1_name_792",
+    "text": "Lunala!",
+    "kind": "name",
+    "player": 1,
+    "number": 792
+  },
+  {
+    "id": "trainer1_name_807",
+    "text": "Zeraora!",
+    "kind": "name",
+    "player": 1,
+    "number": 807
+  },
+  {
+    "id": "trainer1_name_888",
+    "text": "Zacian!",
+    "kind": "name",
+    "player": 1,
+    "number": 888
+  },
+  {
+    "id": "trainer1_name_889",
+    "text": "Zamazenta!",
+    "kind": "name",
+    "player": 1,
+    "number": 889
+  },
+  {
+    "id": "trainer1_name_894",
+    "text": "Regieleki!",
+    "kind": "name",
+    "player": 1,
+    "number": 894
+  },
+  {
+    "id": "trainer1_name_1007",
+    "text": "Koraidon!",
+    "kind": "name",
+    "player": 1,
+    "number": 1007
+  },
+  {
+    "id": "trainer1_name_1008",
+    "text": "Miraidon!",
+    "kind": "name",
+    "player": 1,
+    "number": 1008
+  },
+  {
+    "id": "trainer1_name_1024",
+    "text": "Terapagos!",
+    "kind": "name",
+    "player": 1,
+    "number": 1024
+  },
+  {
+    "id": "trainer1_name_144",
+    "text": "Articuno!",
+    "kind": "name",
+    "player": 1,
+    "number": 144
+  },
+  {
+    "id": "trainer1_name_145",
+    "text": "Zapdos!",
+    "kind": "name",
+    "player": 1,
+    "number": 145
+  },
+  {
+    "id": "trainer1_name_146",
+    "text": "Moltres!",
+    "kind": "name",
+    "player": 1,
+    "number": 146
+  },
+  {
+    "id": "trainer1_name_243",
+    "text": "Raikou!",
+    "kind": "name",
+    "player": 1,
+    "number": 243
+  },
+  {
+    "id": "trainer1_name_244",
+    "text": "Entei!",
+    "kind": "name",
+    "player": 1,
+    "number": 244
+  },
+  {
+    "id": "trainer1_name_245",
+    "text": "Suicune!",
+    "kind": "name",
+    "player": 1,
+    "number": 245
+  },
+  {
+    "id": "trainer1_name_491",
+    "text": "Darkrai!",
+    "kind": "name",
+    "player": 1,
+    "number": 491
+  },
+  {
+    "id": "trainer1_name_380",
+    "text": "Latias!",
+    "kind": "name",
+    "player": 1,
+    "number": 380
+  },
+  {
+    "id": "trainer1_name_381",
+    "text": "Latios!",
+    "kind": "name",
+    "player": 1,
+    "number": 381
+  },
+  {
+    "id": "trainer1_name_386",
+    "text": "Deoxys!",
+    "kind": "name",
+    "player": 1,
+    "number": 386
+  },
+  {
+    "id": "trainer1_name_717",
+    "text": "Yveltal!",
+    "kind": "name",
+    "player": 1,
+    "number": 717
+  },
+  {
+    "id": "trainer1_name_791",
+    "text": "Solgaleo!",
+    "kind": "name",
+    "player": 1,
+    "number": 791
+  },
+  {
+    "id": "trainer1_name_800",
+    "text": "Necrozma!",
+    "kind": "name",
+    "player": 1,
+    "number": 800
+  },
+  {
+    "id": "trainer1_move_aeroblast",
+    "text": "Use Aeroblast!",
+    "kind": "move",
+    "player": 1,
+    "move": "Aeroblast"
+  },
+  {
+    "id": "trainer1_move_aqua_tail",
+    "text": "Use Aqua Tail!",
+    "kind": "move",
+    "player": 1,
+    "move": "Aqua Tail"
+  },
+  {
+    "id": "trainer1_move_aura_sphere",
+    "text": "Use Aura Sphere!",
+    "kind": "move",
+    "player": 1,
+    "move": "Aura Sphere"
+  },
+  {
+    "id": "trainer1_move_blue_flare",
+    "text": "Use Blue Flare!",
+    "kind": "move",
+    "player": 1,
+    "move": "Blue Flare"
+  },
+  {
+    "id": "trainer1_move_body_slam",
+    "text": "Use Body Slam!",
+    "kind": "move",
+    "player": 1,
+    "move": "Body Slam"
+  },
+  {
+    "id": "trainer1_move_bolt_strike",
+    "text": "Use Bolt Strike!",
+    "kind": "move",
+    "player": 1,
+    "move": "Bolt Strike"
+  },
+  {
+    "id": "trainer1_move_close_combat",
+    "text": "Use Close Combat!",
+    "kind": "move",
+    "player": 1,
+    "move": "Close Combat"
+  },
+  {
+    "id": "trainer1_move_collision_course",
+    "text": "Use Collision Course!",
+    "kind": "move",
+    "player": 1,
+    "move": "Collision Course"
+  },
+  {
+    "id": "trainer1_move_dark_pulse",
+    "text": "Use Dark Pulse!",
+    "kind": "move",
+    "player": 1,
+    "move": "Dark Pulse"
+  },
+  {
+    "id": "trainer1_move_dragon_ascent",
+    "text": "Use Dragon Ascent!",
+    "kind": "move",
+    "player": 1,
+    "move": "Dragon Ascent"
+  },
+  {
+    "id": "trainer1_move_dragon_claw",
+    "text": "Use Dragon Claw!",
+    "kind": "move",
+    "player": 1,
+    "move": "Dragon Claw"
+  },
+  {
+    "id": "trainer1_move_dragon_pulse",
+    "text": "Use Dragon Pulse!",
+    "kind": "move",
+    "player": 1,
+    "move": "Dragon Pulse"
+  },
+  {
+    "id": "trainer1_move_dragon_rush",
+    "text": "Use Dragon Rush!",
+    "kind": "move",
+    "player": 1,
+    "move": "Dragon Rush"
+  },
+  {
+    "id": "trainer1_move_drill_peck",
+    "text": "Use Drill Peck!",
+    "kind": "move",
+    "player": 1,
+    "move": "Drill Peck"
+  },
+  {
+    "id": "trainer1_move_earth_power",
+    "text": "Use Earth Power!",
+    "kind": "move",
+    "player": 1,
+    "move": "Earth Power"
+  },
+  {
+    "id": "trainer1_move_electro_drift",
+    "text": "Use Electro Drift!",
+    "kind": "move",
+    "player": 1,
+    "move": "Electro Drift"
+  },
+  {
+    "id": "trainer1_move_extrasensory",
+    "text": "Use Extrasensory!",
+    "kind": "move",
+    "player": 1,
+    "move": "Extrasensory"
+  },
+  {
+    "id": "trainer1_move_extreme_speed",
+    "text": "Use Extreme Speed!",
+    "kind": "move",
+    "player": 1,
+    "move": "Extreme Speed"
+  },
+  {
+    "id": "trainer1_move_flamethrower",
+    "text": "Use Flamethrower!",
+    "kind": "move",
+    "player": 1,
+    "move": "Flamethrower"
+  },
+  {
+    "id": "trainer1_move_flare_blitz",
+    "text": "Use Flare Blitz!",
+    "kind": "move",
+    "player": 1,
+    "move": "Flare Blitz"
+  },
+  {
+    "id": "trainer1_move_glaciate",
+    "text": "Use Glaciate!",
+    "kind": "move",
+    "player": 1,
+    "move": "Glaciate"
+  },
+  {
+    "id": "trainer1_move_horn_leech",
+    "text": "Use Horn Leech!",
+    "kind": "move",
+    "player": 1,
+    "move": "Horn Leech"
+  },
+  {
+    "id": "trainer1_move_hydro_pump",
+    "text": "Use Hydro Pump!",
+    "kind": "move",
+    "player": 1,
+    "move": "Hydro Pump"
+  },
+  {
+    "id": "trainer1_move_ice_beam",
+    "text": "Use Ice Beam!",
+    "kind": "move",
+    "player": 1,
+    "move": "Ice Beam"
+  },
+  {
+    "id": "trainer1_move_ice_fang",
+    "text": "Use Ice Fang!",
+    "kind": "move",
+    "player": 1,
+    "move": "Ice Fang"
+  },
+  {
+    "id": "trainer1_move_ice_shard",
+    "text": "Use Ice Shard!",
+    "kind": "move",
+    "player": 1,
+    "move": "Ice Shard"
+  },
+  {
+    "id": "trainer1_move_iron_head",
+    "text": "Use Iron Head!",
+    "kind": "move",
+    "player": 1,
+    "move": "Iron Head"
+  },
+  {
+    "id": "trainer1_move_iron_tail",
+    "text": "Use Iron Tail!",
+    "kind": "move",
+    "player": 1,
+    "move": "Iron Tail"
+  },
+  {
+    "id": "trainer1_move_judgment",
+    "text": "Use Judgment!",
+    "kind": "move",
+    "player": 1,
+    "move": "Judgment"
+  },
+  {
+    "id": "trainer1_move_luster_purge",
+    "text": "Use Luster Purge!",
+    "kind": "move",
+    "player": 1,
+    "move": "Luster Purge"
+  },
+  {
+    "id": "trainer1_move_mist_ball",
+    "text": "Use Mist Ball!",
+    "kind": "move",
+    "player": 1,
+    "move": "Mist Ball"
+  },
+  {
+    "id": "trainer1_move_moonblast",
+    "text": "Use Moonblast!",
+    "kind": "move",
+    "player": 1,
+    "move": "Moonblast"
+  },
+  {
+    "id": "trainer1_move_moongeist_beam",
+    "text": "Use Moongeist Beam!",
+    "kind": "move",
+    "player": 1,
+    "move": "Moongeist Beam"
+  },
+  {
+    "id": "trainer1_move_oblivion_wing",
+    "text": "Use Oblivion Wing!",
+    "kind": "move",
+    "player": 1,
+    "move": "Oblivion Wing"
+  },
+  {
+    "id": "trainer1_move_origin_pulse",
+    "text": "Use Origin Pulse!",
+    "kind": "move",
+    "player": 1,
+    "move": "Origin Pulse"
+  },
+  {
+    "id": "trainer1_move_outrage",
+    "text": "Use Outrage!",
+    "kind": "move",
+    "player": 1,
+    "move": "Outrage"
+  },
+  {
+    "id": "trainer1_move_phantom_force",
+    "text": "Use Phantom Force!",
+    "kind": "move",
+    "player": 1,
+    "move": "Phantom Force"
+  },
+  {
+    "id": "trainer1_move_plasma_fists",
+    "text": "Use Plasma Fists!",
+    "kind": "move",
+    "player": 1,
+    "move": "Plasma Fists"
+  },
+  {
+    "id": "trainer1_move_power_gem",
+    "text": "Use Power Gem!",
+    "kind": "move",
+    "player": 1,
+    "move": "Power Gem"
+  },
+  {
+    "id": "trainer1_move_precipice_blades",
+    "text": "Use Precipice Blades!",
+    "kind": "move",
+    "player": 1,
+    "move": "Precipice Blades"
+  },
+  {
+    "id": "trainer1_move_psychic",
+    "text": "Use Psychic!",
+    "kind": "move",
+    "player": 1,
+    "move": "Psychic"
+  },
+  {
+    "id": "trainer1_move_psycho_boost",
+    "text": "Use Psycho Boost!",
+    "kind": "move",
+    "player": 1,
+    "move": "Psycho Boost"
+  },
+  {
+    "id": "trainer1_move_psycho_cut",
+    "text": "Use Psycho Cut!",
+    "kind": "move",
+    "player": 1,
+    "move": "Psycho Cut"
+  },
+  {
+    "id": "trainer1_move_roar_of_time",
+    "text": "Use Roar of Time!",
+    "kind": "move",
+    "player": 1,
+    "move": "Roar of Time"
+  },
+  {
+    "id": "trainer1_move_sacred_fire",
+    "text": "Use Sacred Fire!",
+    "kind": "move",
+    "player": 1,
+    "move": "Sacred Fire"
+  },
+  {
+    "id": "trainer1_move_sacred_sword",
+    "text": "Use Sacred Sword!",
+    "kind": "move",
+    "player": 1,
+    "move": "Sacred Sword"
+  },
+  {
+    "id": "trainer1_move_seed_bomb",
+    "text": "Use Seed Bomb!",
+    "kind": "move",
+    "player": 1,
+    "move": "Seed Bomb"
+  },
+  {
+    "id": "trainer1_move_shadow_force",
+    "text": "Use Shadow Force!",
+    "kind": "move",
+    "player": 1,
+    "move": "Shadow Force"
+  },
+  {
+    "id": "trainer1_move_sky_attack",
+    "text": "Use Sky Attack!",
+    "kind": "move",
+    "player": 1,
+    "move": "Sky Attack"
+  },
+  {
+    "id": "trainer1_move_solar_beam",
+    "text": "Use Solar Beam!",
+    "kind": "move",
+    "player": 1,
+    "move": "Solar Beam"
+  },
+  {
+    "id": "trainer1_move_spacial_rend",
+    "text": "Use Spacial Rend!",
+    "kind": "move",
+    "player": 1,
+    "move": "Spacial Rend"
+  },
+  {
+    "id": "trainer1_move_steam_eruption",
+    "text": "Use Steam Eruption!",
+    "kind": "move",
+    "player": 1,
+    "move": "Steam Eruption"
+  },
+  {
+    "id": "trainer1_move_sucker_punch",
+    "text": "Use Sucker Punch!",
+    "kind": "move",
+    "player": 1,
+    "move": "Sucker Punch"
+  },
+  {
+    "id": "trainer1_move_sunsteel_strike",
+    "text": "Use Sunsteel Strike!",
+    "kind": "move",
+    "player": 1,
+    "move": "Sunsteel Strike"
+  },
+  {
+    "id": "trainer1_move_tera_starstorm",
+    "text": "Use Tera Starstorm!",
+    "kind": "move",
+    "player": 1,
+    "move": "Tera Starstorm"
+  },
+  {
+    "id": "trainer1_move_thunder_cage",
+    "text": "Use Thunder Cage!",
+    "kind": "move",
+    "player": 1,
+    "move": "Thunder Cage"
+  },
+  {
+    "id": "trainer1_move_thunder_fang",
+    "text": "Use Thunder Fang!",
+    "kind": "move",
+    "player": 1,
+    "move": "Thunder Fang"
+  },
+  {
+    "id": "trainer1_move_thunderbolt",
+    "text": "Use Thunderbolt!",
+    "kind": "move",
+    "player": 1,
+    "move": "Thunderbolt"
+  },
+  {
+    "id": "trainer1_move_wild_charge",
+    "text": "Use Wild Charge!",
+    "kind": "move",
+    "player": 1,
+    "move": "Wild Charge"
+  },
+  {
+    "id": "trainer1_move_zen_headbutt",
+    "text": "Use Zen Headbutt!",
+    "kind": "move",
+    "player": 1,
+    "move": "Zen Headbutt"
+  },
+  {
+    "id": "trainer1_guard",
+    "text": "Brace yourself!",
+    "kind": "guard",
+    "player": 1
+  },
+  {
+    "id": "trainer1_swap",
+    "text": "Come back! Go!",
+    "kind": "swap",
+    "player": 1
+  },
+  {
+    "id": "trainer1_pierce",
+    "text": "Break through their guard!",
+    "kind": "pierce",
+    "player": 1
+  },
+  {
+    "id": "trainer0_name_377",
+    "text": "Regirock!",
+    "kind": "name",
+    "player": 0,
+    "number": 377
+  },
+  {
+    "id": "trainer0_name_378",
+    "text": "Regice!",
+    "kind": "name",
+    "player": 0,
+    "number": 378
+  },
+  {
+    "id": "trainer0_name_379",
+    "text": "Registeel!",
+    "kind": "name",
+    "player": 0,
+    "number": 379
+  },
+  {
+    "id": "trainer0_name_480",
+    "text": "Uxie!",
+    "kind": "name",
+    "player": 0,
+    "number": 480
+  },
+  {
+    "id": "trainer0_name_481",
+    "text": "Mesprit!",
+    "kind": "name",
+    "player": 0,
+    "number": 481
+  },
+  {
+    "id": "trainer0_name_482",
+    "text": "Azelf!",
+    "kind": "name",
+    "player": 0,
+    "number": 482
+  },
+  {
+    "id": "trainer0_name_485",
+    "text": "Heatran!",
+    "kind": "name",
+    "player": 0,
+    "number": 485
+  },
+  {
+    "id": "trainer0_name_486",
+    "text": "Regigigas!",
+    "kind": "name",
+    "player": 0,
+    "number": 486
+  },
+  {
+    "id": "trainer0_name_488",
+    "text": "Cresselia!",
+    "kind": "name",
+    "player": 0,
+    "number": 488
+  },
+  {
+    "id": "trainer0_name_494",
+    "text": "Victini!",
+    "kind": "name",
+    "player": 0,
+    "number": 494
+  },
+  {
+    "id": "trainer0_name_638",
+    "text": "Cobalion!",
+    "kind": "name",
+    "player": 0,
+    "number": 638
+  },
+  {
+    "id": "trainer0_name_639",
+    "text": "Terrakion!",
+    "kind": "name",
+    "player": 0,
+    "number": 639
+  },
+  {
+    "id": "trainer0_name_640",
+    "text": "Virizion!",
+    "kind": "name",
+    "player": 0,
+    "number": 640
+  },
+  {
+    "id": "trainer0_name_641",
+    "text": "Tornadus!",
+    "kind": "name",
+    "player": 0,
+    "number": 641
+  },
+  {
+    "id": "trainer0_name_642",
+    "text": "Thundurus!",
+    "kind": "name",
+    "player": 0,
+    "number": 642
+  },
+  {
+    "id": "trainer0_name_645",
+    "text": "Landorus!",
+    "kind": "name",
+    "player": 0,
+    "number": 645
+  },
+  {
+    "id": "trainer0_name_719",
+    "text": "Diancie!",
+    "kind": "name",
+    "player": 0,
+    "number": 719
+  },
+  {
+    "id": "trainer0_name_720",
+    "text": "Hoopa!",
+    "kind": "name",
+    "player": 0,
+    "number": 720
+  },
+  {
+    "id": "trainer0_name_649",
+    "text": "Genesect!",
+    "kind": "name",
+    "player": 0,
+    "number": 649
+  },
+  {
+    "id": "trainer0_name_492",
+    "text": "Shaymin!",
+    "kind": "name",
+    "player": 0,
+    "number": 492
+  },
+  {
+    "id": "trainer0_move_ice_punch",
+    "text": "Use Ice Punch!",
+    "kind": "move",
+    "player": 0,
+    "name": "Ice Punch"
+  },
+  {
+    "id": "trainer0_move_flash_cannon",
+    "text": "Use Flash Cannon!",
+    "kind": "move",
+    "player": 0,
+    "name": "Flash Cannon"
+  },
+  {
+    "id": "trainer0_move_air_slash",
+    "text": "Use Air Slash!",
+    "kind": "move",
+    "player": 0,
+    "name": "Air Slash"
+  },
+  {
+    "id": "trainer0_move_x_scissor",
+    "text": "Use X-Scissor!",
+    "kind": "move",
+    "player": 0,
+    "name": "X-Scissor"
+  },
+  {
+    "id": "trainer1_name_377",
+    "text": "Regirock!",
+    "kind": "name",
+    "player": 1,
+    "number": 377
+  },
+  {
+    "id": "trainer1_name_378",
+    "text": "Regice!",
+    "kind": "name",
+    "player": 1,
+    "number": 378
+  },
+  {
+    "id": "trainer1_name_379",
+    "text": "Registeel!",
+    "kind": "name",
+    "player": 1,
+    "number": 379
+  },
+  {
+    "id": "trainer1_name_480",
+    "text": "Uxie!",
+    "kind": "name",
+    "player": 1,
+    "number": 480
+  },
+  {
+    "id": "trainer1_name_481",
+    "text": "Mesprit!",
+    "kind": "name",
+    "player": 1,
+    "number": 481
+  },
+  {
+    "id": "trainer1_name_482",
+    "text": "Azelf!",
+    "kind": "name",
+    "player": 1,
+    "number": 482
+  },
+  {
+    "id": "trainer1_name_485",
+    "text": "Heatran!",
+    "kind": "name",
+    "player": 1,
+    "number": 485
+  },
+  {
+    "id": "trainer1_name_486",
+    "text": "Regigigas!",
+    "kind": "name",
+    "player": 1,
+    "number": 486
+  },
+  {
+    "id": "trainer1_name_488",
+    "text": "Cresselia!",
+    "kind": "name",
+    "player": 1,
+    "number": 488
+  },
+  {
+    "id": "trainer1_name_494",
+    "text": "Victini!",
+    "kind": "name",
+    "player": 1,
+    "number": 494
+  },
+  {
+    "id": "trainer1_name_638",
+    "text": "Cobalion!",
+    "kind": "name",
+    "player": 1,
+    "number": 638
+  },
+  {
+    "id": "trainer1_name_639",
+    "text": "Terrakion!",
+    "kind": "name",
+    "player": 1,
+    "number": 639
+  },
+  {
+    "id": "trainer1_name_640",
+    "text": "Virizion!",
+    "kind": "name",
+    "player": 1,
+    "number": 640
+  },
+  {
+    "id": "trainer1_name_641",
+    "text": "Tornadus!",
+    "kind": "name",
+    "player": 1,
+    "number": 641
+  },
+  {
+    "id": "trainer1_name_642",
+    "text": "Thundurus!",
+    "kind": "name",
+    "player": 1,
+    "number": 642
+  },
+  {
+    "id": "trainer1_name_645",
+    "text": "Landorus!",
+    "kind": "name",
+    "player": 1,
+    "number": 645
+  },
+  {
+    "id": "trainer1_name_719",
+    "text": "Diancie!",
+    "kind": "name",
+    "player": 1,
+    "number": 719
+  },
+  {
+    "id": "trainer1_name_720",
+    "text": "Hoopa!",
+    "kind": "name",
+    "player": 1,
+    "number": 720
+  },
+  {
+    "id": "trainer1_name_649",
+    "text": "Genesect!",
+    "kind": "name",
+    "player": 1,
+    "number": 649
+  },
+  {
+    "id": "trainer1_name_492",
+    "text": "Shaymin!",
+    "kind": "name",
+    "player": 1,
+    "number": 492
+  },
+  {
+    "id": "trainer1_move_ice_punch",
+    "text": "Use Ice Punch!",
+    "kind": "move",
+    "player": 1,
+    "name": "Ice Punch"
+  },
+  {
+    "id": "trainer1_move_flash_cannon",
+    "text": "Use Flash Cannon!",
+    "kind": "move",
+    "player": 1,
+    "name": "Flash Cannon"
+  },
+  {
+    "id": "trainer1_move_air_slash",
+    "text": "Use Air Slash!",
+    "kind": "move",
+    "player": 1,
+    "name": "Air Slash"
+  },
+  {
+    "id": "trainer1_move_x_scissor",
+    "text": "Use X-Scissor!",
+    "kind": "move",
+    "player": 1,
+    "name": "X-Scissor"
+  }
+]

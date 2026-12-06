@@ -1,0 +1,762 @@
+[
+  {
+    "slug": "mewtwo",
+    "source": "https://pokemondb.net/pokedex/mewtwo/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Psycho Cut",
+        "type": "Psychic",
+        "category": "physical",
+        "sourceEvidence": "16  | 【79†Psycho Cut】  | 【69†Psychic】  | 【80†Image: Physical†img.pokemondb.net】  | 70  | 100"
+      },
+      {
+        "name": "Psychic",
+        "type": "Psychic",
+        "category": "special",
+        "sourceEvidence": "48  | 【85†Psychic】  | 【69†Psychic】  | 【70†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "mew",
+    "source": "https://pokemondb.net/pokedex/mew/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Zen Headbutt",
+        "type": "Psychic",
+        "category": "physical",
+        "sourceEvidence": "【217†59】  | 【218†Zen Headbutt】  | 【74†Psychic】  | 【70†Image: Physical†img.pokemondb.net】  | 80  | 90"
+      },
+      {
+        "name": "Psychic",
+        "type": "Psychic",
+        "category": "special",
+        "sourceEvidence": "100  | 【88†Psychic】  | 【74†Psychic】  | 【78†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "ho-oh",
+    "source": "https://pokemondb.net/pokedex/ho-oh/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Sacred Fire",
+        "type": "Fire",
+        "category": "physical",
+        "sourceEvidence": "54  | 【83†Sacred Fire】  | 【84†Fire】  | 【85†Image: Physical†img.pokemondb.net】  | 100  | 95"
+      },
+      {
+        "name": "Extrasensory",
+        "type": "Psychic",
+        "category": "special",
+        "sourceEvidence": "36  | 【81†Extrasensory】  | 【80†Psychic】  | 【69†Image: Special†img.pokemondb.net】  | 80  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "lugia",
+    "source": "https://pokemondb.net/pokedex/lugia/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Dragon Rush",
+        "type": "Dragon",
+        "category": "physical",
+        "sourceEvidence": "【90†Dragon Rush】  | 【91†Dragon】  | 【89†Image: Physical†img.pokemondb.net】  | 100  | 75"
+      },
+      {
+        "name": "Aeroblast",
+        "type": "Flying",
+        "category": "special",
+        "sourceEvidence": "54  | 【83†Aeroblast】  | 【71†Flying】  | 【69†Image: Special†img.pokemondb.net】  | 100  | 95"
+      }
+    ]
+  },
+  {
+    "slug": "celebi",
+    "source": "https://pokemondb.net/pokedex/celebi/moves/8",
+    "generation": 8,
+    "moves": [
+      {
+        "name": "Seed Bomb",
+        "type": "Grass",
+        "category": "physical",
+        "sourceEvidence": "【186†59】  | 【187†Seed Bomb】  | 【75†Grass】  | 【90†Image: Physical†img.pokemondb.net】  | 80  | 100"
+      },
+      {
+        "name": "Psychic",
+        "type": "Image: Special†img.pokemondb.net",
+        "category": "special",
+        "sourceEvidence": "【91†Expanding Force】  | 【69†Psychic】  | 【70†Image: Special†img.pokemondb.net】  | 80  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "rayquaza",
+    "source": "https://pokemondb.net/pokedex/rayquaza/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Dragon Ascent",
+        "type": "Flying",
+        "category": "physical",
+        "sourceEvidence": "1  | 【71†Dragon Ascent】  | 【67†Flying】  | 【72†Image: Physical†img.pokemondb.net】  | 120  | 100"
+      },
+      {
+        "name": "Dragon Pulse",
+        "type": "Dragon",
+        "category": "special",
+        "sourceEvidence": "36  | 【82†Dragon Pulse】  | 【77†Dragon】  | 【68†Image: Special†img.pokemondb.net】  | 85  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "groudon",
+    "source": "https://pokemondb.net/pokedex/groudon/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Precipice Blades",
+        "type": "Ground",
+        "category": "physical",
+        "sourceEvidence": "1  | 【73†Precipice Blades】  | 【72†Ground】  | 【74†Image: Physical†img.pokemondb.net】  | 120  | 85"
+      },
+      {
+        "name": "Earth Power",
+        "type": "Ground",
+        "category": "special",
+        "sourceEvidence": "9  | 【78†Earth Power】  | 【72†Ground】  | 【68†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "kyogre",
+    "source": "https://pokemondb.net/pokedex/kyogre/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Aqua Tail",
+        "type": "Water",
+        "category": "physical",
+        "sourceEvidence": "9  | 【77†Aqua Tail】  | 【73†Water】  | 【71†Image: Physical†img.pokemondb.net】  | 90  | 90"
+      },
+      {
+        "name": "Origin Pulse",
+        "type": "Water",
+        "category": "special",
+        "sourceEvidence": "1  | 【72†Origin Pulse】  | 【73†Water】  | 【68†Image: Special†img.pokemondb.net】  | 110  | 85"
+      }
+    ]
+  },
+  {
+    "slug": "jirachi",
+    "source": "https://pokemondb.net/pokedex/jirachi/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Iron Head",
+        "type": "Steel",
+        "category": "physical",
+        "sourceEvidence": "【168†99】  | 【169†Iron Head】  | 【80†Steel】  | 【76†Image: Physical†img.pokemondb.net】  | 80  | 100"
+      },
+      {
+        "name": "Psychic",
+        "type": "Psychic",
+        "category": "special",
+        "sourceEvidence": "42  | 【78†Psychic】  | 【67†Psychic】  | 【68†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "dialga",
+    "source": "https://pokemondb.net/pokedex/dialga/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Iron Tail",
+        "type": "Steel",
+        "category": "physical",
+        "sourceEvidence": "80  | 【85†Iron Tail】  | 【66†Steel】  | 【67†Image: Physical†img.pokemondb.net】  | 100  | 75"
+      },
+      {
+        "name": "Roar of Time",
+        "type": "Dragon",
+        "category": "special",
+        "sourceEvidence": "88  | 【86†Roar of Time】  | 【72†Dragon】  | 【73†Image: Special†img.pokemondb.net】  | 150  | 90"
+      }
+    ]
+  },
+  {
+    "slug": "palkia",
+    "source": "https://pokemondb.net/pokedex/palkia/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Aqua Tail",
+        "type": "Water",
+        "category": "physical",
+        "sourceEvidence": "64  | 【81†Aqua Tail】  | 【69†Water】  | 【76†Image: Physical†img.pokemondb.net】  | 90  | 90"
+      },
+      {
+        "name": "Spacial Rend",
+        "type": "Dragon",
+        "category": "special",
+        "sourceEvidence": "80  | 【84†Spacial Rend】  | 【72†Dragon】  | 【70†Image: Special†img.pokemondb.net】  | 100  | 95"
+      }
+    ]
+  },
+  {
+    "slug": "giratina",
+    "source": "https://pokemondb.net/pokedex/giratina/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Shadow Force",
+        "type": "Ghost",
+        "category": "physical",
+        "sourceEvidence": "77  | 【87†Shadow Force】  | 【69†Ghost】  | 【70†Image: Physical†img.pokemondb.net】  | 120  | 100"
+      },
+      {
+        "name": "Aura Sphere",
+        "type": "Fighting",
+        "category": "special",
+        "sourceEvidence": "56  | 【82†Aura Sphere】  | 【83†Fighting】  | 【73†Image: Special†img.pokemondb.net】  | 80  | ∞"
+      }
+    ]
+  },
+  {
+    "slug": "arceus",
+    "source": "https://pokemondb.net/pokedex/arceus/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Extreme Speed",
+        "type": "Normal",
+        "category": "physical",
+        "sourceEvidence": "40  | 【77†Extreme Speed】  | 【76†Normal】  | 【70†Image: Physical†img.pokemondb.net】  | 80  | 100"
+      },
+      {
+        "name": "Judgment",
+        "type": "Normal",
+        "category": "special",
+        "sourceEvidence": "100  | 【83†Judgment】  | 【76†Normal】  | 【74†Image: Special†img.pokemondb.net】  | 100  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "reshiram",
+    "source": "https://pokemondb.net/pokedex/reshiram/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Dragon Claw",
+        "type": "Dragon",
+        "category": "physical",
+        "sourceEvidence": "【129†78】  | 【130†Dragon Claw】  | 【68†Dragon】  | 【71†Image: Physical†img.pokemondb.net】  | 80  | 100"
+      },
+      {
+        "name": "Blue Flare",
+        "type": "Fire",
+        "category": "special",
+        "sourceEvidence": "88  | 【87†Blue Flare】  | 【70†Fire】  | 【66†Image: Special†img.pokemondb.net】  | 130  | 85"
+      }
+    ]
+  },
+  {
+    "slug": "zekrom",
+    "source": "https://pokemondb.net/pokedex/zekrom/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Bolt Strike",
+        "type": "Electric",
+        "category": "physical",
+        "sourceEvidence": "88  | 【87†Bolt Strike】  | 【73†Electric】  | 【74†Image: Physical†img.pokemondb.net】  | 130  | 85"
+      },
+      {
+        "name": "Dragon Pulse",
+        "type": "Dragon",
+        "category": "special",
+        "sourceEvidence": "【161†115】  | 【162†Dragon Pulse】  | 【68†Dragon】  | 【66†Image: Special†img.pokemondb.net】  | 85  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "kyurem",
+    "source": "https://pokemondb.net/pokedex/kyurem/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Dragon Claw",
+        "type": "Dragon",
+        "category": "physical",
+        "sourceEvidence": "【143†78】  | 【144†Dragon Claw】  | 【71†Dragon】  | 【78†Image: Physical†img.pokemondb.net】  | 80  | 100"
+      },
+      {
+        "name": "Glaciate",
+        "type": "Ice",
+        "category": "special",
+        "sourceEvidence": "80  | 【88†Glaciate】  | 【73†Ice】  | 【69†Image: Special†img.pokemondb.net】  | 65  | 95"
+      }
+    ]
+  },
+  {
+    "slug": "keldeo",
+    "source": "https://pokemondb.net/pokedex/keldeo/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Sacred Sword",
+        "type": "Fighting",
+        "category": "physical",
+        "sourceEvidence": "49  | 【81†Sacred Sword】  | 【72†Fighting】  | 【66†Image: Physical†img.pokemondb.net】  | 90  | 100"
+      },
+      {
+        "name": "Hydro Pump",
+        "type": "Water",
+        "category": "special",
+        "sourceEvidence": "63  | 【83†Hydro Pump】  | 【65†Water】  | 【73†Image: Special†img.pokemondb.net】  | 110  | 80"
+      }
+    ]
+  },
+  {
+    "slug": "volcanion",
+    "source": "https://pokemondb.net/pokedex/volcanion/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Flare Blitz",
+        "type": "Fire",
+        "category": "physical",
+        "sourceEvidence": "78  | 【85†Flare Blitz】  | 【64†Fire】  | 【74†Image: Physical†img.pokemondb.net】  | 120  | 100"
+      },
+      {
+        "name": "Steam Eruption",
+        "type": "Water",
+        "category": "special",
+        "sourceEvidence": "1  | 【66†Steam Eruption】  | 【67†Water】  | 【65†Image: Special†img.pokemondb.net】  | 110  | 95"
+      }
+    ]
+  },
+  {
+    "slug": "xerneas",
+    "source": "https://pokemondb.net/pokedex/xerneas/moves/8",
+    "generation": 8,
+    "moves": [
+      {
+        "name": "Horn Leech",
+        "type": "Grass",
+        "category": "physical",
+        "sourceEvidence": "35  | 【80†Horn Leech】  | 【78†Grass】  | 【69†Image: Physical†img.pokemondb.net】  | 75  | 100"
+      },
+      {
+        "name": "Moonblast",
+        "type": "Fairy",
+        "category": "special",
+        "sourceEvidence": "60  | 【86†Moonblast】  | 【82†Fairy】  | 【73†Image: Special†img.pokemondb.net】  | 95  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "lunala",
+    "source": "https://pokemondb.net/pokedex/lunala/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Phantom Force",
+        "type": "Ghost",
+        "category": "physical",
+        "sourceEvidence": "63  | 【81†Phantom Force】  | 【70†Ghost】  | 【82†Image: Physical†img.pokemondb.net】  | 90  | 100"
+      },
+      {
+        "name": "Moongeist Beam",
+        "type": "Ghost",
+        "category": "special",
+        "sourceEvidence": "【86†Moongeist Beam】  | 【70†Ghost】  | 【64†Image: Special†img.pokemondb.net】  | 100  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "zeraora",
+    "source": "https://pokemondb.net/pokedex/zeraora/moves/8",
+    "generation": 8,
+    "moves": [
+      {
+        "name": "Plasma Fists",
+        "type": "Electric",
+        "category": "physical",
+        "sourceEvidence": "88  | 【87†Plasma Fists】  | 【74†Electric】  | 【65†Image: Physical†img.pokemondb.net】  | 100  | 100"
+      },
+      {
+        "name": "Thunderbolt",
+        "type": "Electric",
+        "category": "special",
+        "sourceEvidence": "【153†08】  | 【154†Thunderbolt】  | 【74†Electric】  | 【72†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "zacian",
+    "source": "https://pokemondb.net/pokedex/zacian/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Sacred Sword",
+        "type": "Fighting",
+        "category": "physical",
+        "sourceEvidence": "1  | 【72†Sacred Sword】  | 【71†Fighting】  | 【63†Image: Physical†img.pokemondb.net】  | 90  | 100"
+      },
+      {
+        "name": "Moonblast",
+        "type": "Fairy",
+        "category": "special",
+        "sourceEvidence": "66  | 【78†Moonblast】  | 【79†Fairy】  | 【80†Image: Special†img.pokemondb.net】  | 95  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "zamazenta",
+    "source": "https://pokemondb.net/pokedex/zamazenta/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Close Combat",
+        "type": "Fighting",
+        "category": "physical",
+        "sourceEvidence": "77  | 【80†Close Combat】  | 【81†Fighting】  | 【63†Image: Physical†img.pokemondb.net】  | 120  | 100"
+      },
+      {
+        "name": "Moonblast",
+        "type": "Fairy",
+        "category": "special",
+        "sourceEvidence": "66  | 【77†Moonblast】  | 【78†Fairy】  | 【79†Image: Special†img.pokemondb.net】  | 95  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "regieleki",
+    "source": "https://pokemondb.net/pokedex/regieleki/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Wild Charge",
+        "type": "Electric",
+        "category": "physical",
+        "sourceEvidence": "【125†147】  | 【126†Wild Charge】  | 【65†Electric】  | 【63†Image: Physical†img.pokemondb.net】  | 90  | 100"
+      },
+      {
+        "name": "Thunder Cage",
+        "type": "Electric",
+        "category": "special",
+        "sourceEvidence": "36  | 【74†Thunder Cage】  | 【65†Electric】  | 【66†Image: Special†img.pokemondb.net】  | 80  | 90"
+      }
+    ]
+  },
+  {
+    "slug": "koraidon",
+    "source": "https://pokemondb.net/pokedex/koraidon/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Collision Course",
+        "type": "Fighting",
+        "category": "physical",
+        "sourceEvidence": "56  | 【77†Collision Course】  | 【67†Fighting】  | 【62†Image: Physical†img.pokemondb.net】  | 100  | 100"
+      },
+      {
+        "name": "Dragon Pulse",
+        "type": "Dragon",
+        "category": "special",
+        "sourceEvidence": "【164†115】  | 【165†Dragon Pulse】  | 【61†Dragon】  | 【70†Image: Special†img.pokemondb.net】  | 85  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "miraidon",
+    "source": "https://pokemondb.net/pokedex/miraidon/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Outrage",
+        "type": "Dragon",
+        "category": "physical",
+        "sourceEvidence": "77  | 【78†Outrage】  | 【61†Dragon】  | 【79†Image: Physical†img.pokemondb.net】  | 120  | 100"
+      },
+      {
+        "name": "Electro Drift",
+        "type": "Electric",
+        "category": "special",
+        "sourceEvidence": "56  | 【74†Electro Drift】  | 【64†Electric】  | 【62†Image: Special†img.pokemondb.net】  | 100  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "terapagos",
+    "source": "https://pokemondb.net/pokedex/terapagos/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Body Slam",
+        "type": "Normal",
+        "category": "physical",
+        "sourceEvidence": "【99†66】  | 【100†Body Slam】  | 【61†Normal】  | 【62†Image: Physical†img.pokemondb.net】  | 85  | 100"
+      },
+      {
+        "name": "Tera Starstorm",
+        "type": "Normal",
+        "category": "special",
+        "sourceEvidence": "60  | 【76†Tera Starstorm】  | 【61†Normal】  | 【64†Image: Special†img.pokemondb.net】  | 120  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "articuno",
+    "source": "https://pokemondb.net/pokedex/articuno/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Ice Shard",
+        "type": "Ice",
+        "category": "physical",
+        "sourceEvidence": "15  | 【79†Ice Shard】  | 【74†Ice】  | 【80†Image: Physical†img.pokemondb.net】  | 40  | 100"
+      },
+      {
+        "name": "Ice Beam",
+        "type": "Ice",
+        "category": "special",
+        "sourceEvidence": "45  | 【87†Ice Beam】  | 【74†Ice】  | 【72†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "zapdos",
+    "source": "https://pokemondb.net/pokedex/zapdos/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Drill Peck",
+        "type": "Flying",
+        "category": "physical",
+        "sourceEvidence": "35  | 【85†Drill Peck】  | 【71†Flying】  | 【72†Image: Physical†img.pokemondb.net】  | 80  | 100"
+      },
+      {
+        "name": "Thunderbolt",
+        "type": "Electric",
+        "category": "special",
+        "sourceEvidence": "【153†126】  | 【154†Thunderbolt】  | 【74†Electric】  | 【77†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "moltres",
+    "source": "https://pokemondb.net/pokedex/moltres/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Sky Attack",
+        "type": "Flying",
+        "category": "physical",
+        "sourceEvidence": "70  | 【93†Sky Attack】  | 【71†Flying】  | 【80†Image: Physical†img.pokemondb.net】  | 140  | 90"
+      },
+      {
+        "name": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "sourceEvidence": "【146†125】  | 【147†Flamethrower】  | 【77†Fire】  | 【72†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "raikou",
+    "source": "https://pokemondb.net/pokedex/raikou/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Thunder Fang",
+        "type": "Electric",
+        "category": "physical",
+        "sourceEvidence": "30  | 【83†Thunder Fang】  | 【68†Electric】  | 【72†Image: Physical†img.pokemondb.net】  | 65  | 95"
+      },
+      {
+        "name": "Extrasensory",
+        "type": "Psychic",
+        "category": "special",
+        "sourceEvidence": "48  | 【86†Extrasensory】  | 【81†Psychic】  | 【76†Image: Special†img.pokemondb.net】  | 80  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "entei",
+    "source": "https://pokemondb.net/pokedex/entei/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Sacred Fire",
+        "type": "Fire",
+        "category": "physical",
+        "sourceEvidence": "【92†Sacred Fire】  | 【68†Fire】  | 【75†Image: Physical†img.pokemondb.net】  | 100  | 95"
+      },
+      {
+        "name": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "sourceEvidence": "【149†125】  | 【150†Flamethrower】  | 【68†Fire】  | 【69†Image: Special†img.pokemondb.net】  | 90  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "suicune",
+    "source": "https://pokemondb.net/pokedex/suicune/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Ice Fang",
+        "type": "Ice",
+        "category": "physical",
+        "sourceEvidence": "30  | 【84†Ice Fang】  | 【74†Ice】  | 【80†Image: Physical†img.pokemondb.net】  | 65  | 95"
+      },
+      {
+        "name": "Hydro Pump",
+        "type": "Water",
+        "category": "special",
+        "sourceEvidence": "72  | 【91†Hydro Pump】  | 【76†Water】  | 【69†Image: Special†img.pokemondb.net】  | 110  | 80"
+      }
+    ]
+  },
+  {
+    "slug": "darkrai",
+    "source": "https://pokemondb.net/pokedex/darkrai/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Sucker Punch",
+        "type": "Dark",
+        "category": "physical",
+        "sourceEvidence": "29  | 【72†Sucker Punch】  | 【73†Dark】  | 【69†Image: Physical†img.pokemondb.net】  | 70  | 100"
+      },
+      {
+        "name": "Dark Pulse",
+        "type": "Dark",
+        "category": "special",
+        "sourceEvidence": "93  | 【83†Dark Pulse】  | 【73†Dark】  | 【76†Image: Special†img.pokemondb.net】  | 80  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "latias",
+    "source": "https://pokemondb.net/pokedex/latias/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Zen Headbutt",
+        "type": "Psychic",
+        "category": "physical",
+        "sourceEvidence": "40  | 【82†Zen Headbutt】  | 【70†Psychic】  | 【83†Image: Physical†img.pokemondb.net】  | 80  | 90"
+      },
+      {
+        "name": "Mist Ball",
+        "type": "Psychic",
+        "category": "special",
+        "sourceEvidence": "35  | 【81†Mist Ball】  | 【70†Psychic】  | 【71†Image: Special†img.pokemondb.net】  | 95  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "latios",
+    "source": "https://pokemondb.net/pokedex/latios/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Dragon Claw",
+        "type": "Dragon",
+        "category": "physical",
+        "sourceEvidence": "【147†78】  | 【148†Dragon Claw】  | 【67†Dragon】  | 【82†Image: Physical†img.pokemondb.net】  | 80  | 100"
+      },
+      {
+        "name": "Luster Purge",
+        "type": "Psychic",
+        "category": "special",
+        "sourceEvidence": "35  | 【80†Luster Purge】  | 【70†Psychic】  | 【71†Image: Special†img.pokemondb.net】  | 95  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "deoxys",
+    "source": "https://pokemondb.net/pokedex/deoxys/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Zen Headbutt",
+        "type": "Psychic",
+        "category": "physical",
+        "sourceEvidence": "49  | 【86†Zen Headbutt】  | 【79†Psychic】  | 【74†Image: Physical†img.pokemondb.net】  | 80  | 90"
+      },
+      {
+        "name": "Psycho Boost",
+        "type": "Psychic",
+        "category": "special",
+        "sourceEvidence": "67  | 【89†Psycho Boost】  | 【79†Psychic】  | 【77†Image: Special†img.pokemondb.net】  | 140  | 90"
+      }
+    ]
+  },
+  {
+    "slug": "yveltal",
+    "source": "https://pokemondb.net/pokedex/yveltal/moves/8",
+    "generation": 8,
+    "moves": [
+      {
+        "name": "Sucker Punch",
+        "type": "Dark",
+        "category": "physical",
+        "sourceEvidence": "20  | 【74†Sucker Punch】  | 【71†Dark】  | 【75†Image: Physical†img.pokemondb.net】  | 70  | 100"
+      },
+      {
+        "name": "Oblivion Wing",
+        "type": "Flying",
+        "category": "special",
+        "sourceEvidence": "50  | 【82†Oblivion Wing】  | 【68†Flying】  | 【69†Image: Special†img.pokemondb.net】  | 80  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "solgaleo",
+    "source": "https://pokemondb.net/pokedex/solgaleo/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Sunsteel Strike",
+        "type": "Steel",
+        "category": "physical",
+        "sourceEvidence": "【89†Sunsteel Strike】  | 【66†Steel】  | 【67†Image: Physical†img.pokemondb.net】  | 100  | 100"
+      },
+      {
+        "name": "Solar Beam",
+        "type": "Grass",
+        "category": "special",
+        "sourceEvidence": "63  | 【82†Solar Beam】  | 【83†Grass】  | 【75†Image: Special†img.pokemondb.net】  | 120  | 100"
+      }
+    ]
+  },
+  {
+    "slug": "necrozma",
+    "source": "https://pokemondb.net/pokedex/necrozma/moves/9",
+    "generation": 9,
+    "moves": [
+      {
+        "name": "Psycho Cut",
+        "type": "Psychic",
+        "category": "physical",
+        "sourceEvidence": "32  | 【80†Psycho Cut】  | 【66†Psychic】  | 【69†Image: Physical†img.pokemondb.net】  | 70  | 100"
+      },
+      {
+        "name": "Power Gem",
+        "type": "Rock",
+        "category": "special",
+        "sourceEvidence": "64  | 【84†Power Gem】  | 【76†Rock】  | 【64†Image: Special†img.pokemondb.net】  | 80  | 100"
+      }
+    ]
+  }
+]

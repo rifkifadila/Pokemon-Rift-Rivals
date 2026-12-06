@@ -1,0 +1,338 @@
+[
+  {
+    "id": "trainer0_name_377",
+    "text": "Regirock!",
+    "kind": "name",
+    "player": 0,
+    "number": 377
+  },
+  {
+    "id": "trainer0_name_378",
+    "text": "Regice!",
+    "kind": "name",
+    "player": 0,
+    "number": 378
+  },
+  {
+    "id": "trainer0_name_379",
+    "text": "Registeel!",
+    "kind": "name",
+    "player": 0,
+    "number": 379
+  },
+  {
+    "id": "trainer0_name_480",
+    "text": "Uxie!",
+    "kind": "name",
+    "player": 0,
+    "number": 480
+  },
+  {
+    "id": "trainer0_name_481",
+    "text": "Mesprit!",
+    "kind": "name",
+    "player": 0,
+    "number": 481
+  },
+  {
+    "id": "trainer0_name_482",
+    "text": "Azelf!",
+    "kind": "name",
+    "player": 0,
+    "number": 482
+  },
+  {
+    "id": "trainer0_name_485",
+    "text": "Heatran!",
+    "kind": "name",
+    "player": 0,
+    "number": 485
+  },
+  {
+    "id": "trainer0_name_486",
+    "text": "Regigigas!",
+    "kind": "name",
+    "player": 0,
+    "number": 486
+  },
+  {
+    "id": "trainer0_name_488",
+    "text": "Cresselia!",
+    "kind": "name",
+    "player": 0,
+    "number": 488
+  },
+  {
+    "id": "trainer0_name_494",
+    "text": "Victini!",
+    "kind": "name",
+    "player": 0,
+    "number": 494
+  },
+  {
+    "id": "trainer0_name_638",
+    "text": "Cobalion!",
+    "kind": "name",
+    "player": 0,
+    "number": 638
+  },
+  {
+    "id": "trainer0_name_639",
+    "text": "Terrakion!",
+    "kind": "name",
+    "player": 0,
+    "number": 639
+  },
+  {
+    "id": "trainer0_name_640",
+    "text": "Virizion!",
+    "kind": "name",
+    "player": 0,
+    "number": 640
+  },
+  {
+    "id": "trainer0_name_641",
+    "text": "Tornadus!",
+    "kind": "name",
+    "player": 0,
+    "number": 641
+  },
+  {
+    "id": "trainer0_name_642",
+    "text": "Thundurus!",
+    "kind": "name",
+    "player": 0,
+    "number": 642
+  },
+  {
+    "id": "trainer0_name_645",
+    "text": "Landorus!",
+    "kind": "name",
+    "player": 0,
+    "number": 645
+  },
+  {
+    "id": "trainer0_name_719",
+    "text": "Diancie!",
+    "kind": "name",
+    "player": 0,
+    "number": 719
+  },
+  {
+    "id": "trainer0_name_720",
+    "text": "Hoopa!",
+    "kind": "name",
+    "player": 0,
+    "number": 720
+  },
+  {
+    "id": "trainer0_name_649",
+    "text": "Genesect!",
+    "kind": "name",
+    "player": 0,
+    "number": 649
+  },
+  {
+    "id": "trainer0_name_492",
+    "text": "Shaymin!",
+    "kind": "name",
+    "player": 0,
+    "number": 492
+  },
+  {
+    "id": "trainer0_move_ice_punch",
+    "text": "Use Ice Punch!",
+    "kind": "move",
+    "player": 0,
+    "name": "Ice Punch"
+  },
+  {
+    "id": "trainer0_move_flash_cannon",
+    "text": "Use Flash Cannon!",
+    "kind": "move",
+    "player": 0,
+    "name": "Flash Cannon"
+  },
+  {
+    "id": "trainer0_move_air_slash",
+    "text": "Use Air Slash!",
+    "kind": "move",
+    "player": 0,
+    "name": "Air Slash"
+  },
+  {
+    "id": "trainer0_move_x_scissor",
+    "text": "Use X-Scissor!",
+    "kind": "move",
+    "player": 0,
+    "name": "X-Scissor"
+  },
+  {
+    "id": "trainer1_name_377",
+    "text": "Regirock!",
+    "kind": "name",
+    "player": 1,
+    "number": 377
+  },
+  {
+    "id": "trainer1_name_378",
+    "text": "Regice!",
+    "kind": "name",
+    "player": 1,
+    "number": 378
+  },
+  {
+    "id": "trainer1_name_379",
+    "text": "Registeel!",
+    "kind": "name",
+    "player": 1,
+    "number": 379
+  },
+  {
+    "id": "trainer1_name_480",
+    "text": "Uxie!",
+    "kind": "name",
+    "player": 1,
+    "number": 480
+  },
+  {
+    "id": "trainer1_name_481",
+    "text": "Mesprit!",
+    "kind": "name",
+    "player": 1,
+    "number": 481
+  },
+  {
+    "id": "trainer1_name_482",
+    "text": "Azelf!",
+    "kind": "name",
+    "player": 1,
+    "number": 482
+  },
+  {
+    "id": "trainer1_name_485",
+    "text": "Heatran!",
+    "kind": "name",
+    "player": 1,
+    "number": 485
+  },
+  {
+    "id": "trainer1_name_486",
+    "text": "Regigigas!",
+    "kind": "name",
+    "player": 1,
+    "number": 486
+  },
+  {
+    "id": "trainer1_name_488",
+    "text": "Cresselia!",
+    "kind": "name",
+    "player": 1,
+    "number": 488
+  },
+  {
+    "id": "trainer1_name_494",
+    "text": "Victini!",
+    "kind": "name",
+    "player": 1,
+    "number": 494
+  },
+  {
+    "id": "trainer1_name_638",
+    "text": "Cobalion!",
+    "kind": "name",
+    "player": 1,
+    "number": 638
+  },
+  {
+    "id": "trainer1_name_639",
+    "text": "Terrakion!",
+    "kind": "name",
+    "player": 1,
+    "number": 639
+  },
+  {
+    "id": "trainer1_name_640",
+    "text": "Virizion!",
+    "kind": "name",
+    "player": 1,
+    "number": 640
+  },
+  {
+    "id": "trainer1_name_641",
+    "text": "Tornadus!",
+    "kind": "name",
+    "player": 1,
+    "number": 641
+  },
+  {
+    "id": "trainer1_name_642",
+    "text": "Thundurus!",
+    "kind": "name",
+    "player": 1,
+    "number": 642
+  },
+  {
+    "id": "trainer1_name_645",
+    "text": "Landorus!",
+    "kind": "name",
+    "player": 1,
+    "number": 645
+  },
+  {
+    "id": "trainer1_name_719",
+    "text": "Diancie!",
+    "kind": "name",
+    "player": 1,
+    "number": 719
+  },
+  {
+    "id": "trainer1_name_720",
+    "text": "Hoopa!",
+    "kind": "name",
+    "player": 1,
+    "number": 720
+  },
+  {
+    "id": "trainer1_name_649",
+    "text": "Genesect!",
+    "kind": "name",
+    "player": 1,
+    "number": 649
+  },
+  {
+    "id": "trainer1_name_492",
+    "text": "Shaymin!",
+    "kind": "name",
+    "player": 1,
+    "number": 492
+  },
+  {
+    "id": "trainer1_move_ice_punch",
+    "text": "Use Ice Punch!",
+    "kind": "move",
+    "player": 1,
+    "name": "Ice Punch"
+  },
+  {
+    "id": "trainer1_move_flash_cannon",
+    "text": "Use Flash Cannon!",
+    "kind": "move",
+    "player": 1,
+    "name": "Flash Cannon"
+  },
+  {
+    "id": "trainer1_move_air_slash",
+    "text": "Use Air Slash!",
+    "kind": "move",
+    "player": 1,
+    "name": "Air Slash"
+  },
+  {
+    "id": "trainer1_move_x_scissor",
+    "text": "Use X-Scissor!",
+    "kind": "move",
+    "player": 1,
+    "name": "X-Scissor"
+  }
+]

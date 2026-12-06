@@ -1,0 +1,14 @@
+{
+  "Mewtwo": {
+    "path": "src/card-examples/mewtwo-art.png",
+    "accent": "#684292"
+  },
+  "Lugia": {
+    "path": "src/card-examples/lugia-art.png",
+    "accent": "#205c85"
+  },
+  "Rayquaza": {
+    "path": "src/card-examples/rayquaza-art.png",
+    "accent": "#246644"
+  }
+}
